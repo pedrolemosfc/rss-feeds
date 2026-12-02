@@ -12,7 +12,7 @@
 	<atom:link href="https://casanaturamusical.com.br/eventos/feed/" rel="self" type="application/rss+xml" />
 	<link>https://casanaturamusical.com.br/eventos/</link>
 	<description>Espelho do RSS nativo de eventos da Casa Natura Musical</description>
-	<lastBuildDate>Tue, 01 Dec 2026 06:59:16 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 02 Dec 2026 05:53:58 +0000</lastBuildDate>
 	<language>pt-BR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,20 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Frequências: Jambu + Bad Luv</title>
+		<link>https://casanaturamusical.com.br/eventos/frequencias-jambu-bad-luv/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=frequencias-jambu-bad-luv</link>
+		
+		<dc:creator><![CDATA[Douglas Silva]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 21:00:00 +0000</pubDate>
+				<guid isPermaLink="false">https://casanaturamusical.com.br/?post_type=eventos&#038;p=17404</guid>
+
+					<description><![CDATA[]]></description>
+										<content:encoded><![CDATA[]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>Frequências: Bixiga 70 + Nomade Orquestra</title>
 		<link>https://casanaturamusical.com.br/eventos/frequencias-bixiga-70-nomade-orquestra/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=frequencias-bixiga-70-nomade-orquestra</link>
 		
@@ -146,20 +160,6 @@
 		<dc:creator><![CDATA[Douglas Silva]]></dc:creator>
 		<pubDate>Thu, 19 Nov 2026 21:00:00 +0000</pubDate>
 				<guid isPermaLink="false">https://casanaturamusical.com.br/?post_type=eventos&#038;p=17359</guid>
-
-					<description><![CDATA[]]></description>
-										<content:encoded><![CDATA[]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
-		<title>Zimbra</title>
-		<link>https://casanaturamusical.com.br/eventos/zimbra-2/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=zimbra-2</link>
-		
-		<dc:creator><![CDATA[Douglas Silva]]></dc:creator>
-		<pubDate>Thu, 19 Nov 2026 14:52:54 +0000</pubDate>
-				<guid isPermaLink="false">https://casanaturamusical.com.br/?post_type=eventos&#038;p=17352</guid>
 
 					<description><![CDATA[]]></description>
 										<content:encoded><![CDATA[]]></content:encoded>
