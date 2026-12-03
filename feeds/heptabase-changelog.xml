@@ -6,7 +6,21 @@
 <link>https://wiki.heptabase.com/changelog</link>
 <description>Heptabase version release notes (per version)</description>
 <language>en</language>
-<lastBuildDate>Wed, 02 Dec 2026 05:56:13 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 07:45:06 +0000</lastBuildDate>
+<item>
+<title>v1.119.0</title>
+<link>https://wiki.heptabase.com/changelog/changelog#v11190</link>
+<guid isPermaLink="true">https://wiki.heptabase.com/changelog/changelog#v11190</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Tag Database: Inline tags</description>
+</item>
+<item>
+<title>Mobile app v1.44.0</title>
+<link>https://wiki.heptabase.com/changelog/changelog#mobile-app-v1440</link>
+<guid isPermaLink="true">https://wiki.heptabase.com/changelog/changelog#mobile-app-v1440</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<description>Heptabase changelog</description>
+</item>
 <item>
 <title>v1.118.2</title>
 <link>https://wiki.heptabase.com/changelog/changelog#v11182</link>
@@ -552,20 +566,6 @@
 <guid isPermaLink="true">https://wiki.heptabase.com/changelog/changelog#v1940</guid>
 <pubDate>Wed, 13 May 2026 00:00:00 +0000</pubDate>
 <description>Heptabase CLI 0.3.0: Tag &amp; Card properties commands What the CLI can do: read a tag database's property schema, read the property values on any card, and edit a card's property values.; What the CLI can't do yet: create new tag databases, add or rename property columns, or add options to Select / Multi-select properties.; Please ask your agent to update/install the Official Heptabase CLI Skills and use heptabase tag -h and heptabase card -h to learn new commands.</description>
-</item>
-<item>
-<title>v1.93.1</title>
-<link>https://wiki.heptabase.com/changelog/changelog#v1931</link>
-<guid isPermaLink="true">https://wiki.heptabase.com/changelog/changelog#v1931</guid>
-<pubDate>Fri, 08 May 2026 00:00:00 +0000</pubDate>
-<description>Auto-compact context when the AI tutor conversation is too long.; Improve AI tutor tool use stability and UX.; Fix the issue where the generated lesson part is sometimes empty.</description>
-</item>
-<item>
-<title>Mobile app v1.35.4</title>
-<link>https://wiki.heptabase.com/changelog/changelog#mobile-app-v1354</link>
-<guid isPermaLink="true">https://wiki.heptabase.com/changelog/changelog#mobile-app-v1354</guid>
-<pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
-<description>Fix the issue where Android highlights are automatically deselected.; Fix the issue where contact support widget cannot be opened.; Fix the issue where Android area highlights clip to the wrong position.</description>
 </item>
 </channel>
 </rss>

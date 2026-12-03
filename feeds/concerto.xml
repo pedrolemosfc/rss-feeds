@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="http://concerto.com.br/">
   <channel>
-<lastBuildDate>Wed, 02 Dec 2026 05:54:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 07:43:25 +0000</lastBuildDate>
     <title>Concerto (revista) — RSS</title>
     <link>https://concerto.com.br/</link>
     <description/>
@@ -67,10 +67,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjgxNCIsImRpc2xpa2VzIjoiMCJ9?token=4EwV2O94IpubFwgFZewj614ARSVLYrroQFrQkgToMGo?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjgyNCIsImRpc2xpa2VzIjoiMCJ9?token=sn8pAUGxFK6XQ_JhZ0BPq0gjzjrIOfAVX7ggZUCSEm4?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;814&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;824&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -82,185 +82,34 @@
     <guid isPermaLink="false">272981 at http://concerto.com.br</guid>
     </item>
 <item>
-  <title>Prezada leitora, prezado leitor,</title>
-  <link>http://concerto.com.br/node/284837</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Prezada leitora, prezado leitor,&lt;/span&gt;
+  <title>Orquestra Sinfônica da Universidade Estadual de Londrina toca obras de Mozart e Mendelssohn</title>
+  <link>http://concerto.com.br/noticias/musica-classica/orquestra-sinfonica-da-universidade-estadual-de-londrina-toca-obras-de</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Sinfônica da Universidade Estadual de Londrina toca obras de Mozart e Mendelssohn&lt;/span&gt;
 
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p data-pm-slice="1 1 []"&gt;Dezembro é mês de Natal, e mês de Natal é mês de &lt;em&gt;O quebra-nozes&lt;/em&gt;! O fantástico conto natalino escrito por E. T. A. Hoffmann e transformado em balé com música de Tchaikovsky emociona plateias em todo o mundo. Assim também no Brasil, onde a obra será apresentada neste mês no Theatro Municipal do Rio de Janeiro, em São Paulo, em Belo Horizonte e em Piracicaba. Para a capa desta edição da Revista CONCERTO, a jornalista Amanda Queirós escreve a matéria “Reino encantado”, que recupera a história de &lt;em&gt;O quebra-nozes&lt;/em&gt; e fala das novas produções. &lt;/p&gt;
-&lt;p&gt;A entrevista do mês é com Ricardo Ballestero, refinado pianista que tem construído carreira em aclamadas colaborações com cantores. O jornalista Irineu Franco Perpetuo conversou com Ballestero, que, entre outros assuntos, contou sobre o recital que realiza no Theatro São Pedro de São Paulo com a soprano Carla Cottini e o clarinetista Bruno Ghirardi. &lt;/p&gt;
-&lt;p&gt;O pianista Leonardo Hilsdorf, que toca com a Ospa a &lt;em&gt;Rapsódia sobre um tema de Paganini&lt;/em&gt;, de Rachmaninov, é o artista que ocupa a seção &lt;em&gt;Fermata&lt;/em&gt; desta edição, em reportagem da jornalista Luciana Medeiros. Além de falar da obra, “uma das mais difíceis que já toquei”, Hilsdorf conta do Horizonte Musical, associação cultural sem fins lucrativos que criou em Lisboa, onde reside. &lt;/p&gt;
-&lt;p&gt;Outro destacado pianista brasileiro radicado na Europa, Luís Rabello, estará no Rio de Janeiro neste mês para solar, junto à Orquestra Petrobras Sinfônica, o &lt;em&gt;Concerto nº 2&lt;/em&gt; de Radamés Gnattali, como escreve o editor executivo João Luiz Sampaio na seção &lt;em&gt;Acontece&lt;/em&gt;. O genial Gnattali, que em 2026 completaria 120 anos, também terá um concerto especial da Orquestra Furiosa Portátil, na Casa do Choro. &lt;/p&gt;
-&lt;p&gt;Na seção &lt;em&gt;Repertório&lt;/em&gt;, a jornalista Ana Cursino Guariglia escreve sobre a &lt;em&gt;Sinfonia nº 9&lt;/em&gt; de Gustav Mahler, que encerra a temporada da Osesp na Sala São Paulo. &lt;/p&gt;
-&lt;p&gt;Como em todos os meses, publicamos os artigos dos colunistas Camila Fresca (“Para que serve a música?”), João Marcos Coelho (“Keith Jarrett”), Jorge Coli (“Música e art noveau”) e Júlio Medaglia (“Lobo de Mesquita e padre José Maurício”). Na seção &lt;em&gt;Temporadas 2027&lt;/em&gt;, seguimos com a divulgação das novas programações já anunciadas para o ano que vem, agora da série infantojuvenil da Tucca, Aprendiz de Maestro, da Orquestra Sinfônica da USP e da Orquestra de Câmara da USP. &lt;/p&gt;
-&lt;p&gt;Consulte, ainda, o &lt;em&gt;Roteiro Musical&lt;/em&gt; ilustrado da Revista CONCERTO, com dezenas de atrações em diversas cidades do país, e participe com a gente da temporada musical.  &lt;/p&gt;
-&lt;p&gt;Desejamos a todos boas festas, paz e muita música! &lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Nelson Rubens Kunze&lt;/strong&gt; &lt;br /&gt;
-&lt;em&gt;diretor-editor&lt;/em&gt;&lt;/p&gt;
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/user/15347" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Nelson Rubens Kunze&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 01/12/2026 - 23:16&lt;/span&gt;
-
-  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/editorial" hreflang="pt-br"&gt;Editorial&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-Imagemdedestaque_33.jpg" width="307" height="169" alt="" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-magazine-cover field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Foto de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-fotodedestaque_33.jpg" width="1900" height="600" alt="" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-hat field--type-string field--label-above"&gt;
-    &lt;div class="field__label"&gt;Chapéu&lt;/div&gt;
-              &lt;div class="field__item"&gt;Editorial&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-revista field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Revista&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/dezembro-2026" hreflang="pt-br"&gt;Dezembro 2026&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Tue, 01 Dec 2026 23:16:35 +0000</pubDate>
-    <dc:creator>Nelson Rubens Kunze</dc:creator>
-    <guid isPermaLink="false">284837 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Paróquia Sagrado Coração de Maria</title>
-  <link>http://concerto.com.br/node/284951</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Paróquia Sagrado Coração de Maria&lt;/span&gt;
-
-  &lt;div class="field field--name-field-roteiro-address field--type-string field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro Endereço&lt;/div&gt;
-              &lt;div class="field__item"&gt;Av. Anna Costa, 74 - Vila Mathias - Tel. (13) 3223-7381 - https://www.coracaodemaria.org.br/&lt;/div&gt;
-          &lt;/div&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 01/12/2026 - 22:48&lt;/span&gt;
-
-  &lt;div class="field field--name-field-place-city field--type-string field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;Santos, SP&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-places field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-</description>
-  <pubDate>Tue, 01 Dec 2026 22:48:44 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">284951 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Coro Amabile </title>
-  <link>http://concerto.com.br/roteiros/coro-amabile</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Coro Amabile &lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 01/12/2026 - 22:45&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Estúdio M.A.B.E. – Música, Arte e Bem-Estar. Denise Yamaoka - direção artística e produção. Ásafe Soler - regente. Andressa Thiemi, Denise Yamaoka, Michele Tomaz e Yohana Granatta - solistas e Arthur Nesrala - piano. Programa: Vivaldi - Glória; e obras de Stravinsky, Bruckner e Fauré. &lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-19T17:30:00Z" class="datetime"&gt;sab, 19/12/2026 - 17:30&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1431" hreflang="pt-br"&gt;Santos, SP&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/node/284951" hreflang="pt-br"&gt;Paróquia Sagrado Coração de Maria&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Tue, 01 Dec 2026 22:45:19 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">284952 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Filarmônica de Minas Gerais convida a violinista Elizabeth Fayette</title>
-  <link>http://concerto.com.br/noticias/musica-classica/filarmonica-de-minas-gerais-convida-violinista-elizabeth-fayette</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Filarmônica de Minas Gerais convida a violinista Elizabeth Fayette&lt;/span&gt;
-
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Na quinta-feira, 3, a Orquestra Filarmônica de Minas Gerais recebe a violinista Elizabeth Fayette, na Sala Minas Gerais, em Belo Horizonte. Sob regência de Fabio Mechetti, a orquestra toca o &lt;em&gt;Concerto para violino e orquestra em dó maior&lt;/em&gt; de Haydn. A &lt;em&gt;Sinfonia nº 4&lt;/em&gt; de Brahms e a&lt;em&gt; Sinfonia de câmara nº 1&lt;/em&gt; de Schoenberg completam o programa.&lt;/p&gt;
-&lt;p&gt;Haydn compôs o &lt;em&gt;Concerto para violino e orquestra em dó maior&lt;/em&gt; quando trabalhava na corte dos Esterházy. À época, a orquestra mantinha o violinista italiano Luigi Tomasini, talento para quem o compositor dedicou o concerto. A obra de três movimentos foi estruturada para valorizar as habilidades do solista, desde o cantabile no Adagio ao virtuosismo no Finale.&lt;/p&gt;
-&lt;p&gt;A peça faz parte das memórias de Elizabeth Fayette. A violinista norte-americana apresentou a obra aos 10 anos nas audições para o curso preparatório da Juilliard School, em Nova York. A aprovação deu continuidade aos estudos da jovem, que retornou à instituição na vida adulta para o mestrado e para o Artist Diploma.&lt;/p&gt;
-&lt;p&gt;Fayette direcionou a carreira para a performance na música de câmara. Foi membro fundador do Sheridan Piano Trio e integrou os trios Vega e Ad Libitum, ainda fazendo parte do último. Como solista, seus concertos são marcados por performances em salas como o Carnegie Hall.&lt;/p&gt;
-&lt;p&gt;Veja&lt;span style="color:#7f0000;"&gt; &lt;/span&gt;&lt;a href="https://www.concerto.com.br/roteiros/2026-12-03" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;&lt;u&gt;mais detalhes&lt;/u&gt;&lt;/span&gt;&lt;/a&gt;&lt;span style="color:#7f0000;"&gt; &lt;/span&gt;no Roteiro do Site CONCERTO&lt;/p&gt;
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Na sexta-feira, 4, a Orquestra Sinfônica da Universidade Estadual de Londrina toca no Cine Teatro Ouro Verde. Regida por Rossini Parucci, a orquestra convida Marcus Julius Lander para o&lt;em&gt; Concerto para clarinete, K. 622&lt;/em&gt;, de Mozart. A&lt;em&gt; Sinfonia nº 5&lt;/em&gt; de Mendelssohn completa o programa.&lt;/p&gt;
+&lt;p&gt;O &lt;em&gt;Concerto para clarinete, K. 622&lt;/em&gt;, registra os experimentos de Mozart com o instrumento. Na segunda metade do século XVIII, o clarinete começava a se consolidar como parte da orquestra e intérpretes como Anton Stadler ganharam destaque, que alongou o instrumento para valorizar o registro grave. Em 1791, Mozart aproveitou a habilidade do amigo e as modificações de seu clarinete para desenvolver o concerto. Entretanto, os manuscritos se perderam com o tempo e as versões mais antigas da partitura foram adaptadas para a extensão padrão do instrumento. O solista convidado, Marcus Julius Lander, é clarinetista principal da Filarmônica de Minas Gerais.&lt;/p&gt;
+&lt;p&gt;A &lt;em&gt;Sinfonia nº 5 &lt;/em&gt;de Mendelssohn simboliza a Reforma Protestante. Composta em 1830, a obra celebra o tricentenário da Confissão de Augsburgo, um dos documentos mais importantes do protestantismo, apresentado por Lutero e Melanchthon ao imperador Carlos V. Parte da inspiração da obra surgiu da crença do compositor e de sua admiração por Bach, de quem havia recuperado a Paixão segundo São Mateus no ano anterior.&lt;/p&gt;
+&lt;p&gt;Veja &lt;a href="https://www.concerto.com.br/roteiros/2026-12-04" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;&lt;u&gt;mais detalhes&lt;/u&gt;&lt;/span&gt;&lt;/a&gt; no Roteiro do Site CONCERTO&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Leia também&lt;br /&gt;
 Notícias&lt;u&gt; &lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/musica-classica/prepare-se-os-destaques-da-semana-da-agenda-de-concertos-e-operas-3" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Prepare-se: os destaques da semana da agenda de concertos e óperas&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
 &lt;strong&gt;Notícias&lt;/strong&gt;&lt;u&gt; &lt;a href="https://www.concerto.com.br/noticias/musica-classica/carlos-moreno-lanca-album-dedicado-suas-composicoes" tabindex="-1" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;Carlos Moreno lança álbum dedicado a suas composições&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias&lt;u&gt;&lt;span style="color:#7f0000;"&gt; &lt;/span&gt;&lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/reportagem/carlos-moreno-vence-premio-ibermusicas-de-composicao-orquestral" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Carlos Moreno vence Prêmio Ibermúsicas de composição orquestral&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/musica-classica/orquestra-filarmonica-catarinense-se-apresenta-na-philharmonie-de-berlim" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Orquestra Filarmônica Catarinense se apresenta na Philharmonie de Berlim&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/manfredo-schmiedt-deixa-direcao-da-orquestra-sinfonica-de-porto-alegre" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Manfredo Schmiedt deixa direção da Orquestra Sinfônica de Porto Alegre&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;/p&gt;
+&lt;strong&gt;Notícias&lt;u&gt; &lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/reportagem/carlos-moreno-vence-premio-ibermusicas-de-composicao-orquestral" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Carlos Moreno vence Prêmio Ibermúsicas de composição orquestral&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
+&lt;strong&gt;Notícias&lt;u&gt;&lt;span style="color:#7f0000;"&gt; &lt;/span&gt;&lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/musica-classica/orquestra-filarmonica-catarinense-se-apresenta-na-philharmonie-de-berlim" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Orquestra Filarmônica Catarinense se apresenta na Philharmonie de Berlim&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
+&lt;strong&gt;Notícias&lt;span style="color:#7f0000;"&gt;&lt;u&gt; &lt;/u&gt;&lt;/span&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/manfredo-schmiedt-deixa-direcao-da-orquestra-sinfonica-de-porto-alegre" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Manfredo Schmiedt deixa direção da Orquestra Sinfônica de Porto Alegre&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
+&lt;strong&gt;Reportagem&lt;/strong&gt;&lt;span style="color:#7f0000;"&gt; &lt;/span&gt;&lt;a href="https://www.concerto.com.br/textos/reportagem/uma-vida-dedicada-musica" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;&lt;u&gt;Uma vida dedicada à música&lt;/u&gt;&lt;/span&gt;&lt;/a&gt;, por Nelson Rubens Kunze&lt;br /&gt;
+&lt;strong&gt;Crítica&lt;u&gt; &lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/textos/critica/montagem-de-os-pescadores-de-perolas-molda-clima-de-fantasia-embalar-afetos-dos" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Montagem de ‘Os pescadores de pérolas’ molda clima de fantasia a embalar afetos dos personagens&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;, por Irineu Franco Perpetuo&lt;/p&gt;
 &lt;figure role="group" class="caption caption-img"&gt;
-&lt;img alt="Elizabeth Fayette [Divulgação/ Margeaux Maloney]" data-entity-type="file" data-entity-uuid="7de4fc10-cd26-4d11-9ed8-ac97a897cf4e" src="http://concerto.com.br/sites/default/files/inline-images/w-fayette_0.jpg" /&gt;
-&lt;figcaption&gt;Elizabeth Fayette [Divulgação/ Margeaux Maloney]&lt;/figcaption&gt;
+&lt;img alt="Marcus Julius Lander  [Divulgação/ Vinícius Correia]" data-entity-type="file" data-entity-uuid="1775b4ca-6193-4bf2-b813-914e82f70c5a" src="http://concerto.com.br/sites/default/files/inline-images/w-lander.jpg" /&gt;
+&lt;figcaption&gt;Marcus Julius Lander  [Divulgação/ Vinícius Correia]&lt;/figcaption&gt;
 &lt;/figure&gt;
 &lt;p&gt; &lt;/p&gt;
 &lt;/div&gt;
       &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 01/12/2026 - 22:22&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qua, 02/12/2026 - 20:51&lt;/span&gt;
 
   &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
     &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-fayette.jpg" width="900" height="528" alt="Elizabeth Fayette [Divulgação/ Margeaux Maloney]" typeof="foaf:Image" /&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-lander.jpg" width="900" height="599" alt="Marcus Julius Lander  [Divulgação/ Vinícius Correia]" typeof="foaf:Image" /&gt;
 
 &lt;/div&gt;
           &lt;/div&gt;
@@ -295,49 +144,51 @@ Notícias&lt;u&gt; &lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.co
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5NTAiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjE1IiwiZGlzbGlrZXMiOiIwIn0%3D?token=CKEiHamaU6hMWSstof6wHrZWErwCEMdsgzLfbdObnUQ?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5NjYiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjE0IiwiZGlzbGlrZXMiOiIwIn0%3D?token=a9G91khDV-DJGjoycUc0KXhbQXsJIJ5Do0nKK9LkgkY?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;15&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;14&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
 &lt;/div&gt;
           &lt;/div&gt;
 </description>
-  <pubDate>Tue, 01 Dec 2026 22:22:37 +0000</pubDate>
+  <pubDate>Wed, 02 Dec 2026 20:51:01 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">284950 at http://concerto.com.br</guid>
+    <guid isPermaLink="false">284966 at http://concerto.com.br</guid>
     </item>
 <item>
-  <title>Maíra Ferreira rege o Coral Paulistano em concerto natalino</title>
-  <link>http://concerto.com.br/noticias/musica-classica/maira-ferreira-rege-o-coral-paulistano-em-concerto-natalino</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Maíra Ferreira rege o Coral Paulistano em concerto natalino&lt;/span&gt;
+  <title>Zoe Zeniodi rege a Orquestra Sinfônica de Porto Alegre em ‘Don Quixote’ de Strauss</title>
+  <link>http://concerto.com.br/noticias/musica-classica/zoe-zeniodi-rege-orquestra-sinfonica-de-porto-alegre-em-don-quixote-de</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Zoe Zeniodi rege a Orquestra Sinfônica de Porto Alegre em ‘Don Quixote’ de Strauss&lt;/span&gt;
 
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Na quinta-feira, 3, na Praça das Artes, o Coral Paulistano realiza o concerto &lt;em&gt;Natività del Signore&lt;/em&gt;. Maíra Ferreira rege &lt;em&gt;Lauda per la natività del Signore&lt;/em&gt;, de Respighi, e &lt;em&gt;Seis provérbios, op. 79&lt;/em&gt;, de Mendelssohn. O Magnum Mysterium, de Gabrieli, e canções natalinas tradicionais também fazem parte do repertório.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Lauda per la natività del Signore&lt;/em&gt; (&lt;em&gt;Louvor pelo nascimento do Senhor&lt;/em&gt;) representa musicalmente a passagem do dia de Natal. Inspirada no poema medieval do monge franciscano Jacopone da Todi, a obra de 1930 começa com um anjo anunciando o nascimento de Jesus e segue com a vinda dos pastores, que celebram a vinda do Salvador bíblico. O coro, que representa tanto o conjunto de anjos quanto o grupo de pastores, alterna entre a polifonia e o arranjo em acordes, além de explorar seções a cappella. O tratamento das melodias e a riqueza de detalhes na escrita vocal fazem com que o trabalho seja um dos mais reconhecidos do compositor. &lt;/p&gt;
-&lt;p&gt;Mendelssohn também aborda as festvidades cristãs em &lt;em&gt;Seis provérbios, op. 79&lt;/em&gt;. A peça, composta em 1848, foi arranjada para coro misto a oito vozes, sem acompanhamento instrumental. Ao longo deseus movimentos a obra representa o Natal, o Ano-Novo, a Ascensão de Cristo, a Quaresma, o Advento e a Sexta-feira Santa.&lt;/p&gt;
-&lt;p&gt;Veja &lt;a href="https://www.concerto.com.br/roteiros/2026-12-03"&gt;&lt;span style="color:#7f0000;"&gt;&lt;u&gt;mais detalhes&lt;/u&gt;&lt;/span&gt;&lt;/a&gt; no Roteiro do Site CONCERTO&lt;/p&gt;
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Na sexta-feira, 4, a Orquestra Sinfônica de Porto Alegre realiza concerto no Complexo Cultural Casa da Ospa, em Porto Alegre. A maestrina Zoe Zeniodi toca com o violoncelista Rafael Cesário o poema sinfônico &lt;em&gt;Don Quixote, op. 35&lt;/em&gt;, de Richard Strauss.&lt;/p&gt;
+&lt;p&gt;Zoe Zeniodi é uma  regente grega reconhecida internacionalmente. Em 2024, tornou-se a primeira mulher a assumir a direção da Filarmônica de Buenos Aires, do Teatro Colón. Zeniodi atua também como diretora artística do El Sistema na Grécia, que promove educação musical gratuita para crianças e jovens.&lt;/p&gt;
+&lt;p&gt;Richard Strauss compôs &lt;em&gt;Don Quixote, op. 35&lt;/em&gt; em 1898. O poema sinfônico constrói um tema e dez variações sobre o romance de Miguel de Cervantes, que narra as aventuras e as alucinações do cavaleiro medieval. O tema do protagonista é introduzido pelo violoncelo e o desenvolvimento da obra remete a passagens do enredo permeadas pela confusão mental do protagonista, como a paixão por Dulcineia e a luta contra o Cavaleiro da Lua Branca.&lt;/p&gt;
+&lt;p&gt;O solista Rafael Cesário é um dos destaques da cena musical brasileira. O mais jovem membro do Quarteto de Cordas da Cidade de São Paulo graduou-se pelo conservatório parisiense de Val de Bièvre e tornou-se mestre pela Universidade de São Paulo. Além de tocar com orquestras brasileiras e estrangeiras, atua como um dos membros fundadores da SP Chamber Soloists.   &lt;/p&gt;
+&lt;p&gt;Veja &lt;a href="https://www.concerto.com.br/roteiros/2026-12-04"&gt;&lt;u&gt;&lt;span style="color:#7f0000;"&gt;mais detalhes&lt;/span&gt;&lt;/u&gt;&lt;/a&gt; no Roteiro do Site CONCERTO&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Leia também&lt;br /&gt;
-Notícias&lt;u&gt;&lt;span style="color:#7f0000;"&gt; &lt;/span&gt;&lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/musica-classica/prepare-se-os-destaques-da-semana-da-agenda-de-concertos-e-operas-3" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Prepare-se: os destaques da semana da agenda de concertos e óperas&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias&lt;/strong&gt;&lt;u&gt;&lt;span style="color:#7f0000;"&gt; &lt;/span&gt;&lt;a href="https://www.concerto.com.br/noticias/musica-classica/carlos-moreno-lanca-album-dedicado-suas-composicoes" tabindex="-1" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;Carlos Moreno lança álbum dedicado a suas composições&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/reportagem/carlos-moreno-vence-premio-ibermusicas-de-composicao-orquestral" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Carlos Moreno vence Prêmio Ibermúsicas de composição orquestral&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
+Notícias&lt;u&gt; &lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/musica-classica/prepare-se-os-destaques-da-semana-da-agenda-de-concertos-e-operas-3" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Prepare-se: os destaques da semana da agenda de concertos e óperas&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
+&lt;strong&gt;Notícias&lt;/strong&gt;&lt;u&gt; &lt;a href="https://www.concerto.com.br/noticias/musica-classica/carlos-moreno-lanca-album-dedicado-suas-composicoes" tabindex="-1" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;Carlos Moreno lança álbum dedicado a suas composições&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
+&lt;strong&gt;Notícias&lt;span style="color:#7f0000;"&gt;&lt;u&gt; &lt;/u&gt;&lt;/span&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/reportagem/carlos-moreno-vence-premio-ibermusicas-de-composicao-orquestral" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Carlos Moreno vence Prêmio Ibermúsicas de composição orquestral&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
 &lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/musica-classica/orquestra-filarmonica-catarinense-se-apresenta-na-philharmonie-de-berlim" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Orquestra Filarmônica Catarinense se apresenta na Philharmonie de Berlim&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/manfredo-schmiedt-deixa-direcao-da-orquestra-sinfonica-de-porto-alegre" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Manfredo Schmiedt deixa direção da Orquestra Sinfônica de Porto Alegre&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;/p&gt;
+&lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/manfredo-schmiedt-deixa-direcao-da-orquestra-sinfonica-de-porto-alegre" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Manfredo Schmiedt deixa direção da Orquestra Sinfônica de Porto Alegre&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
+&lt;strong&gt;Reportagem&lt;/strong&gt;&lt;u&gt; &lt;/u&gt;&lt;a href="https://www.concerto.com.br/textos/reportagem/uma-vida-dedicada-musica" hreflang="pt-br" tabindex="-1"&gt;&lt;u&gt;&lt;span style="color:#7f0000;"&gt;Uma vida dedicada à música&lt;/span&gt;&lt;/u&gt;&lt;/a&gt;, por Nelson Rubens Kunze&lt;br /&gt;
+&lt;strong&gt;Crítica&lt;span style="color:#7f0000;"&gt;&lt;u&gt; &lt;/u&gt;&lt;/span&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/textos/critica/montagem-de-os-pescadores-de-perolas-molda-clima-de-fantasia-embalar-afetos-dos" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Montagem de ‘Os pescadores de pérolas’ molda clima de fantasia a embalar afetos dos personagens&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;, por Irineu Franco Perpetuo&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
 &lt;figure role="group" class="caption caption-img"&gt;
-&lt;img alt="Maíra Ferreira [Reprodução/ Instagram/ Íris Zanetti]" data-entity-type="file" data-entity-uuid="c3e50587-63ca-4b92-87fc-16d43e638491" src="http://concerto.com.br/sites/default/files/inline-images/w-mairaferreira_0.jpg" /&gt;
-&lt;figcaption&gt;Maíra Ferreira [Reprodução/ Instagram/ Íris Zanetti]&lt;/figcaption&gt;
+&lt;img alt="Zoe Zeniodi [Reprodução/ Instagram/ Stavros Habakis]" data-entity-type="file" data-entity-uuid="78e83f12-407a-4087-a086-473f088d0c01" src="http://concerto.com.br/sites/default/files/inline-images/w-Zeniodi.jpg" /&gt;
+&lt;figcaption&gt;Zoe Zeniodi [Reprodução/ Instagram/ Stavros Habakis]&lt;/figcaption&gt;
 &lt;/figure&gt;
 &lt;p&gt; &lt;/p&gt;
-&lt;p&gt;
- &lt;/p&gt;
 &lt;/div&gt;
       &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 01/12/2026 - 20:50&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qua, 02/12/2026 - 20:36&lt;/span&gt;
 
   &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
     &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-mairaferreira_0.jpg" width="900" height="711" alt="Maíra Ferreira [Reprodução/ Instagram/ Íris Zanetti]" typeof="foaf:Image" /&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-Zeniodi.jpg" width="900" height="661" alt="Zoe Zeniodi [Reprodução/ Instagram/ Stavros Habakis]" typeof="foaf:Image" /&gt;
 
 &lt;/div&gt;
           &lt;/div&gt;
@@ -372,35 +223,212 @@ Notícias&lt;u&gt;&lt;span style="color:#7f0000;"&gt; &lt;/span&gt;&lt;/u&gt;&l
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5NDkiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjE1IiwiZGlzbGlrZXMiOiIwIn0%3D?token=3Ev6Sc61YvS9TZAK_Obx_ecGh1u_viNNa2qvKtrTBIw?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5NjUiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjE0IiwiZGlzbGlrZXMiOiIwIn0%3D?token=P92_Gb105XQ-fKbGCtF56V6GwNMhY-YlEU_y783a28g?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;15&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;14&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
 &lt;/div&gt;
           &lt;/div&gt;
 </description>
-  <pubDate>Tue, 01 Dec 2026 20:50:41 +0000</pubDate>
+  <pubDate>Wed, 02 Dec 2026 20:36:22 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">284949 at http://concerto.com.br</guid>
+    <guid isPermaLink="false">284965 at http://concerto.com.br</guid>
     </item>
 <item>
-  <title>Coral RéP</title>
-  <link>http://concerto.com.br/roteiros/coral-rep</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Coral RéP&lt;/span&gt;
+  <title>2026_OficinaCuritiba_03dez_03jan_FB</title>
+  <link>http://concerto.com.br/node/284964</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;2026_OficinaCuritiba_03dez_03jan_FB&lt;/span&gt;
+
+  &lt;div class="field field--name-field-banner field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Banner&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/banner/2026-12/2026_OficinaCuritiba_03dez_03jan_FB.gif" width="728" height="90" alt="Fullbanner 44 Oficina de Musica de Curitiba Dezembro 2026" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/guilhermelukesic" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Luiza&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qua, 02/12/2026 - 19:00&lt;/span&gt;
+
+  &lt;div class="field field--name-field-banner-link field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Link&lt;/div&gt;
+              &lt;div class="field__item"&gt;https://oficinademusica.curitiba.pr.gov.br/&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-visualizacoes-publicidade field--type-integer field--label-above"&gt;
+    &lt;div class="field__label"&gt;Visualizações&lt;/div&gt;
+              &lt;div class="field__item"&gt;766&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-cliques-publicidade field--type-integer field--label-above"&gt;
+    &lt;div class="field__label"&gt;Cliques&lt;/div&gt;
+              &lt;div class="field__item"&gt;1&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-controle-banner field--type-list-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Controle Banner&lt;/div&gt;
+              &lt;div class="field__item"&gt;Nenhuma Opção&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-flag-publicidade field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Não exibir flag de Publicidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 02 Dec 2026 19:00:50 +0000</pubDate>
+    <dc:creator>Luiza</dc:creator>
+    <guid isPermaLink="false">284964 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>1226_ConcertoNatal-Curitiba_ROT (Todas as Datas)</title>
+  <link>http://concerto.com.br/node/284962</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;1226_ConcertoNatal-Curitiba_ROT (Todas as Datas)&lt;/span&gt;
+
+  &lt;div class="field field--name-field-imagem-publicidade-roteiro field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/2026-12/1226_ConcertoNatal-Curitiba_ROT.jpg" width="380" height="490" alt="Banner Grande Concerto de Natal de Curitiba Dezembro 2026" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/guilhermelukesic" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Luiza&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qua, 02/12/2026 - 17:24&lt;/span&gt;
+
+  &lt;div class="field field--name-field-link-publicidade-roteiro field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Link&lt;/div&gt;
+              &lt;div class="field__item"&gt;https://www.diskingressos.com.br/evento/4404/2026-12-22/pr/curitiba/grande-concerto-de-natal-de-curitiba-2026&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-roteiro-todas-datas field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Todas as Datas&lt;/div&gt;
+              &lt;div class="field__item"&gt;Habilitado&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-visualizacoes-publicidade field--type-integer field--label-above"&gt;
+    &lt;div class="field__label"&gt;Visualizações&lt;/div&gt;
+              &lt;div class="field__item"&gt;16&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-controle-banner field--type-list-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Controle Banner&lt;/div&gt;
+              &lt;div class="field__item"&gt;Nenhuma Opção&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-flag-publicidade field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Não exibir flag de Publicidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 02 Dec 2026 17:24:28 +0000</pubDate>
+    <dc:creator>Luiza</dc:creator>
+    <guid isPermaLink="false">284962 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>1226_ConcertoNatal-Curitiba_HOME</title>
+  <link>http://concerto.com.br/node/284961</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;1226_ConcertoNatal-Curitiba_HOME&lt;/span&gt;
+
+  &lt;div class="field field--name-field-imagem-card field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/2026-12/1226_ConcertoNatal-Curitiba_HOME.jpg" width="380" height="490" alt="Banner Grande Concerto de Natal de Curitiba Dezembro 2026" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/guilhermelukesic" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Luiza&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qua, 02/12/2026 - 17:23&lt;/span&gt;
+
+  &lt;div class="field field--name-field-link-card field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Link&lt;/div&gt;
+              &lt;div class="field__item"&gt;https://www.diskingressos.com.br/evento/4404/2026-12-22/pr/curitiba/grande-concerto-de-natal-de-curitiba-2026&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-posicao-card field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Posição&lt;/div&gt;
+              &lt;div class="field__item"&gt;2&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-visualizacoes-publicidade field--type-integer field--label-above"&gt;
+    &lt;div class="field__label"&gt;Visualizações&lt;/div&gt;
+              &lt;div class="field__item"&gt;5&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-controle-banner field--type-list-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Controle Banner&lt;/div&gt;
+              &lt;div class="field__item"&gt;Nenhuma Opção&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-flag-publicidade field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Não exibir flag de Publicidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 02 Dec 2026 17:23:23 +0000</pubDate>
+    <dc:creator>Luiza</dc:creator>
+    <guid isPermaLink="false">284961 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>1226_ConcertoNatal-Curitiba_pos05_RC</title>
+  <link>http://concerto.com.br/node/284960</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;1226_ConcertoNatal-Curitiba_pos05_RC&lt;/span&gt;
+
+  &lt;div class="field field--name-field-imagem-card field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/2026-12/1226_ConcertoNatal-Curitiba_pos05_RC.jpg" width="380" height="490" alt="Banner Grande Concerto de Natal de Curitiba Dezembro 2026" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/guilhermelukesic" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Luiza&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qua, 02/12/2026 - 17:19&lt;/span&gt;
+
+  &lt;div class="field field--name-field-link-card field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Link&lt;/div&gt;
+              &lt;div class="field__item"&gt;https://www.diskingressos.com.br/evento/4404/2026-12-22/pr/curitiba/grande-concerto-de-natal-de-curitiba-2026&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-posicao-card field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Posição&lt;/div&gt;
+              &lt;div class="field__item"&gt;05&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-revista-concerto field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Revista Concerto&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/dezembro-2026" hreflang="pt-br"&gt;Dezembro 2026&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-visualizacoes-publicidade field--type-integer field--label-above"&gt;
+    &lt;div class="field__label"&gt;Visualizações&lt;/div&gt;
+              &lt;div class="field__item"&gt;6&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-controle-banner field--type-list-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Controle Banner&lt;/div&gt;
+              &lt;div class="field__item"&gt;Nenhuma Opção&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-flag-publicidade field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Não exibir flag de Publicidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 02 Dec 2026 17:19:29 +0000</pubDate>
+    <dc:creator>Luiza</dc:creator>
+    <guid isPermaLink="false">284960 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Ópera Estúdio Brasil</title>
+  <link>http://concerto.com.br/roteiros/opera-estudio-brasil</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Ópera Estúdio Brasil&lt;/span&gt;
 &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 01/12/2026 - 20:43&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qua, 02/12/2026 - 14:15&lt;/span&gt;
 
   &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
     &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Formado por pessoas em situação de rua. Projeto Recomeçar é possível. Ricardo Branco - regente. Boulevard.&lt;/div&gt;
+              &lt;div class="field__item"&gt;Conosco Coletivo. André Vidal - direção musical, repertório e montagem. Monica Monteiro - coordenação geral. Martha Freitas, Vinícius de Oliveira, Nicolly Cardoso, Luli Carvalho, Amanda Véras, Helena Albarello, Carol Araujo, ⁠Alane Faleiro, ⁠Luiza Lacava, Alexandre Gruber, Demetrio D'Olivier, Lucas Manassés, Gabriela Ribeiro, Eliane Timm, Cecília Costa, Natalia Carvalho, Aida Kellen, Claudia Pepper, Suelen de Azevedo, Luciana Henrique, João Roberto, Isabelle Sara,  Arthur Felix -  cantores. Participação: Alberto Almeida Jr. e Iury Pinheiro - professores . Prograna: obras de Carlos Gomes, Nepomuceno e Tim Rescala. Aldo Bellingrodt - iluminação. Cinema Cego - audiodescrição ao vivo. Barbara Querubina - tradução simultânea em libras. Indiara Góes - produção.&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
     &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-04T17:00:00Z" class="datetime"&gt;sex, 04/12/2026 - 17:00&lt;/time&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-12T14:00:00Z" class="datetime"&gt;sab, 12/12/2026 - 14:00&lt;/time&gt;
 &lt;/div&gt;
           &lt;/div&gt;
 
@@ -411,7 +439,7 @@ Notícias&lt;u&gt;&lt;span style="color:#7f0000;"&gt; &lt;/span&gt;&lt;/u&gt;&l
 
   &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
     &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1382" hreflang="pt-br"&gt;Rio de Janeiro, RJ&lt;/a&gt;&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1400" hreflang="pt-br"&gt;Brasília, DF&lt;/a&gt;&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
@@ -432,12 +460,12 @@ Notícias&lt;u&gt;&lt;span style="color:#7f0000;"&gt; &lt;/span&gt;&lt;/u&gt;&l
 
   &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
     &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/theatro-municipal-1" hreflang="pt-br"&gt;Theatro Municipal (2361 lugares)&lt;/a&gt;&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/teatro-levino-de-alcantara-escola-de-musica" hreflang="und"&gt;Teatro Levino de Alcântara - Escola de Música &lt;/a&gt;&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
     &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;Entrada franca.&lt;/div&gt;
+              &lt;div class="field__item"&gt;Entrada franca, retirada de ingressos no foyer do teatro.&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
@@ -445,26 +473,64 @@ Notícias&lt;u&gt;&lt;span style="color:#7f0000;"&gt; &lt;/span&gt;&lt;/u&gt;&l
               &lt;div class="field__item"&gt;Não&lt;/div&gt;
           &lt;/div&gt;
 </description>
-  <pubDate>Tue, 01 Dec 2026 20:43:24 +0000</pubDate>
+  <pubDate>Wed, 02 Dec 2026 14:15:44 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">284948 at http://concerto.com.br</guid>
+    <guid isPermaLink="false">284958 at http://concerto.com.br</guid>
     </item>
 <item>
-  <title>Escola de Música da UEMG</title>
-  <link>http://concerto.com.br/roteiros/escola-de-musica-da-uemg</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Escola de Música da UEMG&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 01/12/2026 - 20:41&lt;/span&gt;
+  <title>Uma vida dedicada à música</title>
+  <link>http://concerto.com.br/textos/reportagem/uma-vida-dedicada-musica</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Uma vida dedicada à música&lt;/span&gt;
 
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Rádio Inconfidência: 90 anos. Espetáculo Sintonizando Minas: Um tributo às nossas frequências. Participação: Saulo Laranjeira.&lt;/div&gt;
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;Aos 95 anos, Cidinha Mahle, cofundadora da Escola de Música de Piracicaba, segue tocando e reunindo as pessoas em torno da música&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Fui à Piracicaba na quarta-feira, dia 25 de novembro, para visitar a professora Cidinha Mahle e assistir a seu “Concerto ao cair da tarde”, a série mensal que ela realiza há muitos anos. Antigamente, a programação acontecia na própria Escola de Música de Piracicaba. Mas já faz algum tempo que d. Cidinha a realiza no Lar Escola Coração de Maria Nossa Mãe. “Eles têm espaço lá, e nos recebem bem”, comentou. É um salão grande, em que são dispostas cerca de 80 cadeiras de plástico. E a apresentação ficou lotada por um público fiel, que se conhece e que gosta de se encontrar ali. Um clima de sarau, que reúne uma grande família amante da música.&lt;/p&gt;
+&lt;p&gt;A professora e pianista Maria Apparecida Romera Pinto Mahle, a dona Cidinha, havia completado 95 anos na semana anterior. No início da década de 1950, ela frequentava a Escola Livre de Música da Pró-Arte, em São Paulo, onde conheceu o alemão Ernst Mahle. Os dois se apaixonaram e, com o incentivo de Hans-Joachim Koellreutter, que era o diretor da Escola Livre de Música, acabaram por criar uma filial da Pró-Arte em Piracicaba, cidade natal de Cidinha. Foi o início da Escola de Música de Piracicaba, que nas décadas seguintes, sob a direção do casal Mahle, tornou-se referência para o ensino musical no país.&lt;/p&gt;
+&lt;p&gt;Nós combinamos de nos encontrar antes do concerto, no próprio Lar Escola Coração de Maria Nossa Mãe. O carro que a trouxe encostou, ela desembarcou e nós nos cumprimentamos – dona Cidinha está com o corpo bem curvado para o lado, consequência natural dos anos. Mas assim que entramos, dispensou qualquer ajuda e foi sozinha, em passos curtos, em direção ao piano, para verificar se tudo estava no lugar. Aí voltou, apontou a primeira fileira das cadeiras de plástico e disse: “Vamos sentar, aqui podemos conversar”.&lt;/p&gt;
+&lt;p&gt;E o primeiro assunto, como não poderia deixar de ser, foi o da Escola de Música de Piracicaba, a Empem. “É muito triste o que aconteceu com a escola, as autoridades não fizeram nada”, diz, em relação à da venda do prédio e ao encerramento dos cursos. “O Mahle também estava bem triste com isso.” &lt;/p&gt;
+&lt;p&gt;Mas foi breve o lamento. Com olhos vivos e muita disposição, “eu completei 95 anos na semana passada – Mahle morreu com 97!”, ela gosta mesmo é de falar do passado, da família e, sobretudo, de música.&lt;/p&gt;
+&lt;p&gt;“Vínhamos de carro de São Paulo, com o Koellreutter. Acho que Koellreutter nem sabia dirigir, quem dirigia era o Mahle, ele gostava. O pai do Mahle era engenheiro, então acho que ele tinha também este gosto. Teria sido o caminho natural ele ter sido engenheiro também, mas, por causa da guerra, ele se decidiu pela música. Ele acreditava que a música une as pessoas e contribui para a paz.”&lt;/p&gt;
+&lt;p&gt;Contou da família Mahle, da Alemanha e dos sogros, “eu gostava deles e eles gostavam de mim – minha sogra ficou muito contente que aprendi alemão”, ela disse. “Ich spreche Deutsch!”, completou orgulhosa. &lt;/p&gt;
+&lt;p&gt;Depois perguntou-me se eu era casado e se eu tinha filhos – sim, tenho uma filha e um filho, eu afirmei –, para então me contar de sua família. Tiveram 5 filhos, uma era Cecília, falecida precocemente, ainda adolescente. “Ela tinha muita aptidão para a música. Ainda criança ficava inventando melodias. O Mahle adorava. Ele podia estar muito ocupado, mas quando ela chegava e falava que tinha ‘inventado uma música’, ele parava tudo para ouvir. Depois, começou a anotar as melodias em um caderno, tinha mais de mil. E muitas dessas melodias Mahle usou nos métodos de iniciação musical, que depois foram publicados pela Vitale.”&lt;/p&gt;
+&lt;p&gt;Dona Cidinha falou da enorme facilidade que Mahle tinha com a música. “Era impressionante, ele pegava um instrumento nas mãos e logo mais já sabia tocar. E escrevia música toda hora.” [Mahle criou centenas de obras, entre composições próprias para os mais diversos instrumentos e formações – solos, orquestra de cordas, orquestra sinfônica, concertos para solistas, balé, canto, música sacra e quatro óperas – até arranjos e material didático.]&lt;/p&gt;
+&lt;p&gt;Voltamos a falar de antigamente, e ela contou de sua primeira professora de piano, Maria Dirce de Camargo – “ela foi muito importante para mim” –, e de alguns dos mestres que depois também trabalharam na Escola de Música, como Fritz Jank, Tatiana Braunwieser, o próprio Koellreutter e Damiano Cozzella. “Nunca mais ouvi falar do Cozzella, ele já morreu?” “Sim, d. Cidinha, ele já morreu faz alguns anos...”&lt;/p&gt;
+&lt;p&gt;“E a senhora, continua tocando piano?”, pergunto. E ela responde, animada: “Ah, sim, vou tocar agora no concerto! Toco todos os dias.” &lt;/p&gt;
+&lt;p&gt;Nesse meio tempo, algumas pessoas já tinham chegado e iam ocupando as cadeiras de plástico. Na frente, ao lado do piano, alguns músicos preparavam seus instrumentos. Do outro lado, um grupo de coralistas aquecia a voz em vocalises. &lt;/p&gt;
+&lt;p&gt;Despedi-me de dona Cidinha e fui me sentar mais para trás. Conversei um pouco com alguns músicos – ex-professores da escola, alguns músicos da Orquestra Sinfônica de Piracicaba e alguns músicos amadores –, todos indignados e inconformados com o fim da Escola de Música de Piracicaba. As queixas iam de incompetência e má-fé dos metodistas até o desinteresse da sociedade piracicabana. Todos queriam saber de mim, que tinha entrado na Empem de manhã, se a escola tinha sido mesmo esvaziada. “Só o órgão ainda está lá”, confirmei o que todos já suspeitavam.&lt;/p&gt;
+&lt;p&gt;Finalmente, um pouco após às 18h30, começou a apresentação. O programa tinha o título “Preparando o Natal” e, à exceção de uma peça para piano, todas as obras eram de Ernst Mahle: uma composição original, para quarteto vocal e piano sobre letra de Vinicius de Moraes, e vários arranjos de peças natalinas.&lt;/p&gt;
+&lt;p&gt;Durante toda a primeira parte da apresentação, dona Cidinha acompanhou ao piano. E, na segunda parte, ela se juntou ao naipe de sopranos do coro, para dez canções de Natal. Assim terminava o programa, todos felizes em um clima de encontro e confraternização.&lt;/p&gt;
+&lt;p&gt;Aos 95 anos, tocando piano e cantando, dona Cidinha segue fazendo aquilo que fez a vida inteira: reunindo as pessoas em torno da música.&lt;/p&gt;
+&lt;p&gt;Que venham ainda muitos concertos ao cair da tarde. Viva d. Cidinha!&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;Leia também&lt;/strong&gt;&lt;br /&gt;
+&lt;u&gt;&lt;a href="https://www.concerto.com.br/textos/opiniao/fim-liquidacao-da-escola-de-musica-de-piracicaba" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;Fim! A liquidação da Escola de Música de Piracicaba&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;, por Nelson Rubens Kunze&lt;br /&gt;
+&lt;u&gt;&lt;a href="https://www.concerto.com.br/textos/opiniao/escola-de-musica-de-piracicaba-acabou-cidinha-mahle-nao" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;A Escola de Música de Piracicaba acabou. Cidinha Mahle, não&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;, por Beatriz Vicentini&lt;br /&gt;
+&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/reportagem/rede-metodista-responde-sobre-encerramento-da-escola-de-musica-de-piracicaba" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;Rede Metodista responde sobre encerramento da Escola de Música de Piracicaba&lt;/span&gt;&lt;/a&gt;&lt;/u&gt; &lt;br /&gt;
+&lt;u&gt;&lt;a href="https://www.concerto.com.br/textos/opiniao/primeiro-morrem-escolas-de-musica-depois-morremos-nos" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;“Primeiro morrem as escolas de música, depois morremos nós...”&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;, por Nelson Rubens Kunze&lt;/p&gt;
+&lt;hr /&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="A professora e pianista Cidinha Mahle (Revista CONCERTO, dez 2026)" data-entity-type="file" data-entity-uuid="20b00ec3-b7b8-40c5-a5b4-ec5ee0d75bc8" src="http://concerto.com.br/sites/default/files/inline-images/w-CidinhaMahle_1_dez2026.jpg" /&gt;
+&lt;figcaption&gt;A professora e pianista Cidinha Mahle (Revista CONCERTO, dez 2026)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Músicos posam para foto; ao centro, sentada, d. Cidinha Mahle (Revista CONCERTO, dez 2026)" data-entity-type="file" data-entity-uuid="865a52ee-f4dc-49ff-92d3-8ab0a88e1b5b" src="http://concerto.com.br/sites/default/files/inline-images/w-CidinhaMahle_concerto_dez26.jpg" /&gt;
+&lt;figcaption&gt;Músicos posam para foto; ao centro, sentada, d. Cidinha Mahle (Revista CONCERTO, dez 2026)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/user/15347" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Nelson Rubens Kunze&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qua, 02/12/2026 - 14:00&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-CidinhaMahle_1_dez2026.jpg" width="900" height="585" alt="A professora e pianista Cidinha Mahle (Revista CONCERTO, dez 2026)" title="A professora e pianista Cidinha Mahle (Revista CONCERTO, dez 2026)" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
           &lt;/div&gt;
 
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-08T18:30:00Z" class="datetime"&gt;ter, 08/12/2026 - 18:30&lt;/time&gt;
-&lt;/div&gt;
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/reportagem" hreflang="pt-br"&gt;Reportagem&lt;/a&gt;&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
@@ -472,87 +538,48 @@ Notícias&lt;u&gt;&lt;span style="color:#7f0000;"&gt; &lt;/span&gt;&lt;/u&gt;&l
               &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
           &lt;/div&gt;
 
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1406" hreflang="pt-br"&gt;Belo Horizonte, MG&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
+  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Tags&lt;/div&gt;
+          &lt;div class="field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/2511" hreflang="pt-br"&gt;Ernst Mahle&lt;/a&gt;&lt;/div&gt;
+          &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/3082" hreflang="pt-br"&gt;Escola de Música de Piracicaba&lt;/a&gt;&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
 
   &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
     &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
               &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
           &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
+&lt;section class="field field--name-comment-node-concerto-texts field--type-comment field--label-hidden comment-wrapper"&gt;
   
   
 
   
 &lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/sala-minas-gerais" hreflang="und"&gt;Sala Minas Gerais (1477 lugares)&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;Entrada franca, retirada de ingressos: https://www.sympla.com.br/evento/sintonizando-minas-um-tributo-as-nossas-frequencias/3654616.&lt;/div&gt;
-          &lt;/div&gt;
 
   &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
     &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
               &lt;div class="field__item"&gt;Não&lt;/div&gt;
           &lt;/div&gt;
-</description>
-  <pubDate>Tue, 01 Dec 2026 20:41:11 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">284947 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Dezembro 2026</title>
-  <link>http://concerto.com.br/content/dezembro-2026</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Dezembro 2026&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 01/12/2026 - 19:12&lt;/span&gt;
 
-  &lt;div class="field field--name-field-cover field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Capa&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/12_2026.jpg" width="200" height="262" alt="" typeof="foaf:Image" /&gt;
+  &lt;div class="field field--name-field-curtir-texts field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5NTkiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX3RleHRzIiwibGlrZXMiOiIxOSIsImRpc2xpa2VzIjoiMCJ9?token=9aLRdffaWppOipmDWyRD0EwM2oKKka95_KVlmtL3_zk?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
 
+          &lt;span id="like" class="spanLike"&gt;19&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
 &lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-revista-pdf field--type-file field--label-above"&gt;
-    &lt;div class="field__label"&gt;Arquivo Revista&lt;/div&gt;
-              &lt;div class="field__item"&gt;
-&lt;span class="file file--mime-application-pdf file--application-pdf"&gt; &lt;a href="http://concerto.com.br/system/files/revistas/CardFlipbook-dez26.pdf" type="application/pdf; length=367132"&gt;CardFlipbook-dez26.pdf&lt;/a&gt;&lt;/span&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-publish-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data de publicação&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-01T12:00:00Z" class="datetime"&gt;ter, 01/12/2026 - 12:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-concerto-revista field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Sim&lt;/div&gt;
           &lt;/div&gt;
 </description>
-  <pubDate>Tue, 01 Dec 2026 19:12:39 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">284835 at http://concerto.com.br</guid>
+  <pubDate>Wed, 02 Dec 2026 14:00:41 +0000</pubDate>
+    <dc:creator>Nelson Rubens Kunze</dc:creator>
+    <guid isPermaLink="false">284959 at http://concerto.com.br</guid>
+    <comments>http://concerto.com.br/textos/reportagem/uma-vida-dedicada-musica#comments</comments>
     </item>
 
   </channel>

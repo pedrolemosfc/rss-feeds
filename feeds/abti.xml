@@ -12,7 +12,7 @@
 	<atom:link href="https://www.abti.org.br/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.abti.org.br/</link>
 	<description>Espelho do RSS nativo da ABTI (Associação Brasileira de Transporte Internacional). WordPress /feed/ — notícias, comunicados e eventos do setor.</description>
-	<lastBuildDate>Wed, 02 Dec 2026 05:54:02 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 03 Dec 2026 07:43:29 +0000</lastBuildDate>
 	<language>pt-BR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -59,6 +59,49 @@ Conforme as orientações da nova versão do manual, o transportador deverá obs
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://www.abti.org.br/uruguaiana-receita-atualiza-sistema-vai-e-disponibiliza-versao-3-0-do-manual-do-transportador/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>CCT Importação: ABTI pede revisão das exigências de seguros e CITV</title>
+		<link>https://www.abti.org.br/cct-importacao-abti-pede-revisao-das-exigencias-de-seguros-e-citv/</link>
+					<comments>https://www.abti.org.br/cct-importacao-abti-pede-revisao-das-exigencias-de-seguros-e-citv/#respond</comments>
+		
+		<dc:creator><![CDATA[Manuel Marques]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 20:07:28 +0000</pubDate>
+				<category><![CDATA[Atuação Institucional]]></category>
+		<category><![CDATA[Comunicado]]></category>
+		<guid isPermaLink="false">https://www.abti.org.br/?p=1621</guid>
+
+					<description><![CDATA[<p>Orientações transitórias para preenchimento dos campos foram apresentadas para atender situações não aplicáveis A ABTI recebeu recentemente um retorno da Agência Nacional de Transportes Terrestres (ANTT) acerca dos questionamentos encaminhados pela Associação, relacionados à obrigatoriedade de preenchimento dos campos referentes aos seguros e ao Certificado de Inspeção Técnica Veicular (CITV) no módulo Controle de Carga [&#8230;]</p>
+<p>O post <a href="https://www.abti.org.br/cct-importacao-abti-pede-revisao-das-exigencias-de-seguros-e-citv/">CCT Importação: ABTI pede revisão das exigências de seguros e CITV</a> apareceu primeiro em <a href="https://www.abti.org.br">ABTI</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><em>Orientações transitórias para preenchimento dos campos foram apresentadas para atender situações não aplicáveis</em></p>
+<p>A ABTI recebeu recentemente um retorno da Agência Nacional de Transportes Terrestres (ANTT) acerca dos questionamentos encaminhados pela Associação, relacionados à obrigatoriedade de preenchimento dos campos referentes aos seguros e ao Certificado de Inspeção Técnica Veicular (CITV) no módulo Controle de Carga e Trânsito (CCT Importação).</p>
+<p>Em resposta às demandas do setor transportador, a ANTT realizou tratativas junto à Receita Federal, inclusive solicitando formalmente a suspensão da obrigatoriedade de preenchimento e das validações impeditivas associadas a esses campos.</p>
+<p>Como resultado dessas tratativas, foi reconhecida a necessidade de adequação das regras implementadas no sistema às particularidades do Transporte Rodoviário Internacional de Cargas (TRIC), com convergência quanto à conveniência de tornar opcionais os campos relacionados aos seguros e ao CITV.</p>
+<p><b>Orientações transitórias para preenchimento</b></p>
+<p>Enquanto não são implementadas as alterações no sistema, a Receita Federal apresentou uma alternativa temporária, comunicada pela ANTT por meio de Ofício Circular.</p>
+<p><b>Nas situações em que os respectivos documentos não sejam exigíveis para a operação de transporte internacional, deverão ser observadas as seguintes orientações:</b></p>
+<ul>
+<li><b>Número do CITV, números das apólices de seguros e nome da seguradora:</b> utilização do valor <b>“99999”</b> nos campos;</li>
+<li><b>Datas de vencimento do CITV e dos seguros:</b> utilização da data <b>“01/01/2050”</b> quando o documento não for exigível.</li>
+</ul>
+<p>Cabe destacar que essas orientações não afastam a necessidade de cumprimento das exigências documentais efetivamente aplicáveis a cada operação de transporte internacional.</p>
+<p>Durante <a href="https://www.youtube.com/live/eQewNkwHn9E" target="_blank" rel="noopener">evento de tira-dúvidas</a> promovido junto ao setor privado nesta quarta-feira (2/12), a Receita Federal informou que está prevista, para o <b>próximo dia 6 de dezembro</b>, uma atualização do CCT Importação que <b>tornará opcionais os campos referentes aos seguros e ao CITV</b>.</p>
+<p><b>Questionamentos apresentados pela ABTI</b></p>
+<p>Em 16 de outubro, por meio de Ofício, a ABTI encaminhou à ANTT questionamentos sobre a fundamentação normativa da obrigatoriedade de preenchimento dos campos relativos aos seguros e ao CITV como condição para a manifestação do MIC/DTA, considerando a divergência entre as orientações do Manual do CCT Importação e as validações implementadas no sistema.</p>
+<p>Além da inserção repetitiva de informações já constantes em documentos oficiais e sujeitas ao controle dos órgãos competentes, a ABTI manifestou preocupação com a aplicação de regras uniformes de validação que desconsideram as particularidades normativas do transporte internacional.</p>
+<p>Entre os exemplos apresentados estão a possibilidade de extensão da validade do CITV por até 30 dias em situações de caso fortuito ou força maior e a inexistência de exigência específica desse certificado entre Brasil e Bolívia nos mesmos termos estabelecidos no Mercosul. A desconsideração dessas particularidades pelo sistema poderá resultar em bloqueios de operações regularmente amparadas pela legislação e pelos acordos internacionais.</p>
+<p>Já nesta terça-feira (1º/12), a ABTI encaminhou novo ofício à ANTT, agradecendo a mobilização da Agência junto à Receita Federal na busca por uma solução emergencial, mas também apontando questões que necessitam de esclarecimentos e formalização.</p>
+<p>Uma das principais preocupações da Associação diz respeito à segurança jurídica dos transportadores ao inserir números e datas que não correspondem às informações reais de documentos.  Por isso, pediu-se um reconhecimento formal de que os valores utilizados representam exclusivamente a condição “não aplicável” e a avaliação da integração entre as bases de dados da Receita Federal e da ANTT, permitindo a verificação da regularidade documental sem a necessidade de inserção repetitiva das informações.</p>
+<p>Desde o início da homologação do CCT Importação, a ABTI tem acompanhado o desenvolvimento do sistema, contribuindo com a identificação de dificuldades operacionais, a apresentação de demandas às autoridades e a preparação das transportadoras para a transição ao novo processo de importação.</p>
+<p>A ABTI agradece à ANTT pelo retorno, pela atenção às demandas do setor e pela disposição em construir soluções. A Associação seguirá acompanhando as tratativas e comunicará ao setor novas atualizações assim que recebidas.</p>
+<p>O post <a href="https://www.abti.org.br/cct-importacao-abti-pede-revisao-das-exigencias-de-seguros-e-citv/">CCT Importação: ABTI pede revisão das exigências de seguros e CITV</a> apareceu primeiro em <a href="https://www.abti.org.br">ABTI</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.abti.org.br/cct-importacao-abti-pede-revisao-das-exigencias-de-seguros-e-citv/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
@@ -393,186 +436,6 @@ Conforme as orientações da nova versão do manual, o transportador deverá obs
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://www.abti.org.br/jaguarao-novo-procedimento-altera-fluxo-de-senhas-e-liberacoes-no-porto-seco/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>Mercosul avança na harmonização das dimensões veiculares: Uma conquista histórica para o transporte internacional</title>
-		<link>https://www.abti.org.br/mercosul-avanca-na-harmonizacao-das-dimensoes-veiculares-uma-conquista-historica-para-o-transporte-internacional/</link>
-					<comments>https://www.abti.org.br/mercosul-avanca-na-harmonizacao-das-dimensoes-veiculares-uma-conquista-historica-para-o-transporte-internacional/#respond</comments>
-		
-		<dc:creator><![CDATA[abtiorg]]></dc:creator>
-		<pubDate>Fri, 13 Nov 2026 20:52:49 +0000</pubDate>
-				<category><![CDATA[ANTT]]></category>
-		<category><![CDATA[ATIT]]></category>
-		<category><![CDATA[Comunicado]]></category>
-		<category><![CDATA[Legislação]]></category>
-		<category><![CDATA[TRIC]]></category>
-		<guid isPermaLink="false">https://www.abti.org.br/?p=1580</guid>
-
-					<description><![CDATA[<p>A Associação Brasileira de Transportadores Internacionais (ABTI) comunica aos seus associados uma grande conquista para o setor de transporte rodoviário internacional: foi aprovada hoje, no âmbito das discussões técnicas do Mercosul, a proposta de atualização das dimensões máximas permitidas para veículos de transporte de cargas e passageiros. A decisão representa um avanço significativo em uma [&#8230;]</p>
-<p>O post <a href="https://www.abti.org.br/mercosul-avanca-na-harmonizacao-das-dimensoes-veiculares-uma-conquista-historica-para-o-transporte-internacional/">Mercosul avança na harmonização das dimensões veiculares: Uma conquista histórica para o transporte internacional</a> apareceu primeiro em <a href="https://www.abti.org.br">ABTI</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<p class="x_MsoNormal" data-olk-copy-source="MessageBody">A Associação Brasileira de Transportadores Internacionais (ABTI) comunica aos seus associados uma grande conquista para o setor de transporte rodoviário internacional: <b>foi aprovada hoje, no âmbito das discussões técnicas do Mercosul, a proposta de atualização das dimensões máximas permitidas para veículos de transporte de cargas e passageiros.</b></p>
-<p class="x_MsoNormal">A decisão representa um avanço significativo em uma pauta defendida há muitos anos pelo setor, especialmente pelas transportadoras brasileiras, que convivem com diferenças entre os limites estabelecidos pela <a href="https://www.abti.org.br/anexos/Res_GMCn%C2%BA65_2008_n%C2%BA14_2014Pesos_Dimens%C3%B5es_Ve%C3%ADculos_TRC.pdf" target="_blank" rel="noopener"><b>Resolução GMC nº 65/08</b></a>, vigente no Mercosul, e aqueles previstos na legislação nacional, particularmente na <a href="https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf/@@display-file/file" target="_blank" rel="noopener"><b>Resolução CONTRAN nº 882/2021 e suas alterações</b>.</a></p>
-<p class="x_MsoNormal">Essas divergências representam obstáculos à operação internacional, impondo limitações ao aproveitamento das configurações veiculares autorizadas no Brasil, com reflexos sobre a eficiência operacional, a competitividade e os custos logísticos.</p>
-<p class="x_MsoNormal"><b>A harmonização das dimensões constitui, portanto, muito mais do que uma atualização normativa. Representa o reconhecimento da necessidade de aproximar as regras regionais da realidade operacional do transporte internacional.</b></p>
-<p class="x_MsoNormal"><b>Próximas etapas para a entrada em vigor</b></p>
-<p class="x_MsoNormal">A proposta de Resolução aprovada será encaminhada ao Grupo Mercado Comum (GMC), cuja reunião está prevista para o final de novembro de 2026, ocasião em que deverá ser submetida à aprovação e assinatura dos representantes dos Estados Partes.</p>
-<p class="x_MsoNormal">Após essa etapa, será necessário cumprir os procedimentos de incorporação da norma aos ordenamentos jurídicos da Argentina, Brasil, Paraguai e Uruguai, observadas as condições para sua entrada em vigor no Mercosul.</p>
-<p class="x_MsoNormal">Concluído esse processo, passarão a ser aplicáveis as seguintes dimensões máximas:</p>
-<p class="x_MsoNormal"><b>Novas dimensões máximas previstas</b></p>
-<div class="R1UVb">
-<div class="qF8_5"></div>
-<table class="x_MsoNormalTable" style="height: 505px;" border="0" width="677" cellpadding="0">
-<tbody>
-<tr>
-<td>
-<p class="x_MsoNormal"><b>Tipo de veículo / configuração</b></p>
-</td>
-<td>
-<p class="x_MsoNormal"><b>Comprimento máximo</b></p>
-</td>
-<td>
-<p class="x_MsoNormal"><b>Largura máxima</b></p>
-</td>
-<td>
-<p class="x_MsoNormal"><b>Altura máxima</b></p>
-</td>
-</tr>
-<tr>
-<td>
-<p class="x_MsoNormal">Caminhão simples</p>
-</td>
-<td>
-<p class="x_MsoNormal">14,00 m</p>
-</td>
-<td>
-<p class="x_MsoNormal">2,60 m</p>
-</td>
-<td>
-<p class="x_MsoNormal">4,30 m</p>
-</td>
-</tr>
-<tr>
-<td>
-<p class="x_MsoNormal">Caminhão com reboque</p>
-</td>
-<td>
-<p class="x_MsoNormal">20,50 m</p>
-</td>
-<td>
-<p class="x_MsoNormal">2,60 m</p>
-</td>
-<td>
-<p class="x_MsoNormal">4,30 m</p>
-</td>
-</tr>
-<tr>
-<td>
-<p class="x_MsoNormal">Caminhão-trator com semirreboque</p>
-</td>
-<td>
-<p class="x_MsoNormal">19,30 m</p>
-</td>
-<td>
-<p class="x_MsoNormal">2,60 m</p>
-</td>
-<td>
-<p class="x_MsoNormal">4,30 m</p>
-</td>
-</tr>
-<tr>
-<td>
-<p class="x_MsoNormal">CTV*</p>
-</td>
-<td>
-<p class="x_MsoNormal"><b>23,00 m</b></p>
-</td>
-<td>
-<p class="x_MsoNormal">2,60 m</p>
-</td>
-<td>
-<p class="x_MsoNormal">4,30 m</p>
-</td>
-</tr>
-<tr>
-<td>
-<p class="x_MsoNormal">Ônibus de longa distância</p>
-</td>
-<td>
-<p class="x_MsoNormal">15,00 m</p>
-</td>
-<td>
-<p class="x_MsoNormal">2,60 m</p>
-</td>
-<td>
-<p class="x_MsoNormal">4,10 m</p>
-</td>
-</tr>
-<tr>
-<td>
-<p class="x_MsoNormal">Reboque (plataforma de carga)</p>
-</td>
-<td>
-<p class="x_MsoNormal">10,50 m</p>
-</td>
-<td>
-<p class="x_MsoNormal">2,60 m</p>
-</td>
-<td>
-<p class="x_MsoNormal">4,30 m</p>
-</td>
-</tr>
-<tr>
-<td>
-<p class="x_MsoNormal">Semirreboque (plataforma de carga)</p>
-</td>
-<td>
-<p class="x_MsoNormal">15,60 m</p>
-</td>
-<td>
-<p class="x_MsoNormal">2,60 m</p>
-</td>
-<td>
-<p class="x_MsoNormal">4,30 m</p>
-</td>
-</tr>
-<tr>
-<td>
-<p class="x_MsoNormal">CTV* (plataforma de carga)</p>
-</td>
-<td>
-<p class="x_MsoNormal">19,65 m</p>
-</td>
-<td>
-<p class="x_MsoNormal">2,60 m</p>
-</td>
-<td>
-<p class="x_MsoNormal">4,30 m</p>
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<p class="x_MsoNormal"><i>CTV: Combinações para o Transporte de Veículos, constituídas por caminhão-trator e semirreboque destinados ao transporte de veículos, máquinas em geral, chassis de ônibus e caminhões, equipamentos industriais e máquinas agrícolas, abrangendo cegonheiras, plataformas e outros implementos utilizados nessas operações.</i></p>
-<p class="x_MsoNormal"><b>Uma conquista construída com persistência e compromisso institucional</b></p>
-<p class="x_MsoNormal">A ABTI destaca que esse resultado é fruto de um longo processo de discussões técnicas, negociações e articulação institucional, no qual a participação do setor privado foi fundamental para demonstrar os impactos concretos das divergências regulatórias sobre o transporte internacional.</p>
-<p class="x_MsoNormal"><b>Foram muitos os momentos em que as negociações pareciam não avançar. Entretanto, a convicção de que a harmonização era necessária, aliada à persistência de todos os envolvidos, foi decisiva para transformar uma reivindicação histórica em uma proposta finalmente aprovada.</b></p>
-<p class="x_MsoNormal">Nesse contexto, a ABTI manifesta seu especial reconhecimento e agradecimento à <b>Agência Nacional de Transportes Terrestres (ANTT)</b>, pelo trabalho técnico desenvolvido, pela dedicação de seus representantes e, sobretudo, pela disposição permanente ao diálogo e à construção de soluções que conciliem a segurança viária, a integração regional e a competitividade das transportadoras brasileiras.</p>
-<p class="x_MsoNormal">A atuação da ANTT foi determinante para sustentar tecnicamente a proposta e manter o tema na agenda de negociações do Mercosul, mesmo diante das dificuldades enfrentadas ao longo do processo.</p>
-<p class="x_MsoNormal">A Associação também reconhece a contribuição das delegações dos demais Estados Partes e das entidades representativas do transporte internacional, cuja participação permitiu avançar na construção do consenso regional.</p>
-<p class="x_MsoNormal"><b>Esta conquista reafirma uma convicção que acompanha a trajetória da ABTI: a integração regional não se consolida apenas por meio de acordos, mas pela capacidade de transformar compromissos em condições efetivas para que o transporte internacional opere com regras harmonizadas, segurança jurídica e eficiência.</b></p>
-<p class="x_MsoNormal">A ABTI continuará acompanhando as próximas etapas de aprovação e internalização da nova Resolução, trabalhando para que os avanços alcançados se traduzam, no menor prazo possível, em benefícios concretos para as empresas transportadoras.</p>
-<p class="x_MsoNormal"><b>A persistência fez a diferença. O diálogo construiu o consenso. E o resultado representa uma vitória para todo o transporte rodoviário internacional.</b></p>
-<blockquote>
-<p class="x_MsoNormal"><i>Há conquistas que exigem tempo. As mais importantes exigem também a determinação de não desistir.</i></p>
-</blockquote>
-<p>O post <a href="https://www.abti.org.br/mercosul-avanca-na-harmonizacao-das-dimensoes-veiculares-uma-conquista-historica-para-o-transporte-internacional/">Mercosul avança na harmonização das dimensões veiculares: Uma conquista histórica para o transporte internacional</a> apareceu primeiro em <a href="https://www.abti.org.br">ABTI</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.abti.org.br/mercosul-avanca-na-harmonizacao-das-dimensoes-veiculares-uma-conquista-historica-para-o-transporte-internacional/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
