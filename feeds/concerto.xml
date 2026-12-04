@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="http://concerto.com.br/">
   <channel>
-<lastBuildDate>Fri, 04 Dec 2026 06:52:41 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 17:06:50 +0000</lastBuildDate>
     <title>Concerto (revista) — RSS</title>
     <link>https://concerto.com.br/</link>
     <description/>
@@ -67,10 +67,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjgyOSIsImRpc2xpa2VzIjoiMCJ9?token=tpjyqFKUG1FFiF9Pq3Rp0rE6jAdwJ3QDOJzOSahZsc0?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjgzMSIsImRpc2xpa2VzIjoiMCJ9?token=RZL2gTu0U-eBAhnOR3yH1sdbCEfgg9RRNeLeSkkTG7U?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;829&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;831&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -151,7 +151,7 @@
   <link>http://concerto.com.br/noticias/musica-classica/programacao-de-concertos-de-natal-confira-uma-selecao</link>
   <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Programação de concertos de Natal; confira uma seleção&lt;/span&gt;
 
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Dezembro traz concertos orquestrais, recitais de música de câmara e apresentações corais por todo o Brasil. Em São Paulo, João Carlos Martins rege a Bachiana Filarmônica Sesi-SP e Ira Levin dirige a Orquestra Eco. A programação conta também com o elenco da Companhia de Ópera do Rio Grande do Sul. A Orquestra Sinfônica de Porto Alegre interpreta a &lt;em&gt;Nona sinfonia &lt;/em&gt;de Beethoven.&lt;/p&gt;
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;Dezembro traz concertos orquestrais, recitais de música de câmara e apresentações corais natalinas por todo o Brasil; em São Paulo, João Carlos Martins rege a Bachiana Filarmônica Sesi-SP e Ira Levin dirige a Orquestra Eco; programação conta também com o elenco da Companhia de Ópera do Rio Grande do Sul; a Orquestra Sinfônica de Porto Alegre interpreta a &lt;em&gt;Nona sinfonia &lt;/em&gt;de Beethoven.&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;No dia 11, o Coral Jovem do Estado realiza o concerto Natal Coral, no Theatro São Pedro. Com Thiago Pinheiro na regência e Juliana Ripke ao piano, o grupo apresenta obras de Juan Céspedes, Matteo Flecha, Louis Lambillotte, Milton Nascimento e Juliana Ripke. Clássicos de Bach e Bruckner integram o programa.&lt;/p&gt;
 &lt;p&gt;A Orquestra Sinfônica da USP e a Orquestra de Câmara da ECA/USP se apresentam sob regência do maestro Ricardo Bologna, que é o diretor artístico dos conjuntos. No dia 13, a Ocam toca, pela manhã, na série de concertos da Fundação Maria Luisa e Oscar Americano, com a participação do Coro Infantil São Carlo Acutis e do Coro da Diocese de Santo Amaro. Antes, dia 5, o grupo se une à Osusp para apresentação no Centro Cultural Camargo Guarnieri, na Cidade Universitária, com outro programa.&lt;/p&gt;
 &lt;p&gt;A Camerata de Cordas do Mozarteum Brasileiro toca no dia 13, no Club Transatlântico, sob regência de Gesiel Vilarubia, com a participação do Coro Infantojuvenil de São Paulo, regido por Regina Kinjo. Participam como solistas, em canções tradicionais de Natal, a soprano Raquel Paulin e a mezzo-soprano Juliana Taino.&lt;/p&gt;
@@ -217,10 +217,10 @@ Notícias&lt;u&gt; &lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.co
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5ODUiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjE2IiwiZGlzbGlrZXMiOiIwIn0%3D?token=9chkMyneIJUQnjek0zbChYDJODdpYuWSNp_Xex-oIIY?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5ODUiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjIzIiwiZGlzbGlrZXMiOiIwIn0%3D?token=b5bzd3DXiaKgTxH0_pFx9lqXO8SwiR_Pwkq9X6MwP74?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;16&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;23&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -232,9 +232,9 @@ Notícias&lt;u&gt; &lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.co
     <guid isPermaLink="false">284985 at http://concerto.com.br</guid>
     </item>
 <item>
-  <title>Carla Cottini, Bruno Hgirardi e Ricardo Ballestero se apresentam no Theatro São Pedro</title>
-  <link>http://concerto.com.br/noticias/musica-classica/carla-cottini-bruno-hgirardi-e-ricardo-ballestero-se-apresentam-no-theatro</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Carla Cottini, Bruno Hgirardi e Ricardo Ballestero se apresentam no Theatro São Pedro&lt;/span&gt;
+  <title>Carla Cottini, Bruno Ghirardi e Ricardo Ballestero se apresentam no Theatro São Pedro</title>
+  <link>http://concerto.com.br/noticias/musica-classica/carla-cottini-bruno-ghirardi-e-ricardo-ballestero-se-apresentam-no-theatro</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Carla Cottini, Bruno Ghirardi e Ricardo Ballestero se apresentam no Theatro São Pedro&lt;/span&gt;
 
             &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;No domingo, 6, a soprano Carla Cottini, o clarinetista Bruno Ghirardi e o pianista Ricardo Ballestero integram a temporada de música de câmara do Theatro São Pedro. O grupo interpreta obras de Helza Camêu, Eunice Katunda, Clara Schumann, Francisco Mignone, Gustav Mahler e outros. &lt;/p&gt;
 &lt;p&gt;O conjunto é formado por três músicos de destaque. A soprano ítalo-brasileira Carla Cottini, mestre em ópera pelo conservatório Joaquín Rodrigo, em Valencia, participa como solista em montagens operísticas e concertos, sob a regência de nomes como Marin Alsop, Fabio Mechetti, Alexander Liebreich e Isaac Karabtchevsky. &lt;/p&gt;
@@ -298,10 +298,10 @@ Notícias&lt;u&gt; &lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.co
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5ODQiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjEzIiwiZGlzbGlrZXMiOiIwIn0%3D?token=a8r3-IBwkwJL8ZbjtGiNO_BlW_ulBb6Osq4excFdW88?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5ODQiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjMzIiwiZGlzbGlrZXMiOiIwIn0%3D?token=sH6HK_Z9SvImJaNDQoMS5JMpPPWSgbkQ_X0q0HBKKVc?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;13&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;33&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
