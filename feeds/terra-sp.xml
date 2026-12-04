@@ -12,7 +12,7 @@
 	<atom:link href="https://terrasp.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://terrasp.com/</link>
 	<description>Espelho do RSS nativo do Terra SP</description>
-	<lastBuildDate>Thu, 03 Dec 2026 07:43:11 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 04 Dec 2026 06:52:32 +0000</lastBuildDate>
 	<language>pt-BR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -133,7 +133,7 @@
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-22dc62d elementor-widget elementor-widget-wwp-elementor-static-breadcrumbs" data-id="22dc62d" data-element_type="widget" data-widget_type="wwp-elementor-static-breadcrumbs.default">
 				<div class="elementor-widget-container">
-			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b111d8b91402"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>CPM 22 – 30 Anos</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
+			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b12632ccd4f7"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>CPM 22 – 30 Anos</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
 				</div>
 					</div>
 				</div>
@@ -207,7 +207,7 @@
 											</span>
 				</p>
 									<p class="elementor-icon-box-description">
-						<b>Início do Show:</b> 17h 
+						<b>Previsão de Início do Show:</b> 17h 
 					</p>
 							</div>
 		</div>
@@ -508,7 +508,11 @@ color: rgba(255, 255, 255, 0.8);
 /* Start custom CSS for container, class: .elementor-element-790b315 */.elementor-497 .elementor-element.elementor-element-790b315
 {
 max-width: 230px;
-}/* End custom CSS */</style>		<div data-elementor-type="loop-item" data-elementor-id="497" class="elementor elementor-497 swiper-slide e-loop-item e-loop-item-9605 post-9605 post type-post status-publish format-standard has-post-thumbnail hentry category-sem-categoria" data-elementor-post-type="elementor_library" role="group" aria-roledescription="slide" data-custom-edit-handle="1">
+}
+/* Cards com a mesma altura */
+.e-loop-item.elementor-497{display:flex;flex-direction:column;height:auto}
+.e-loop-item.elementor-497 > .elementor-section-wrap{flex:1 1 auto;display:flex;flex-direction:column}
+.elementor-497 .elementor-element.elementor-element-790b315{flex:1 1 auto}/* End custom CSS */</style>		<div data-elementor-type="loop-item" data-elementor-id="497" class="elementor elementor-497 swiper-slide e-loop-item e-loop-item-9605 post-9605 post type-post status-publish format-standard has-post-thumbnail hentry category-sem-categoria" data-elementor-post-type="elementor_library" role="group" aria-roledescription="slide" data-custom-edit-handle="1">
 					<div class="elementor-section-wrap">
 						<div class="elementor-element elementor-element-790b315 e-flex e-con-boxed e-con e-parent" data-id="790b315" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}" data-core-v316-plus="true">
 					<div class="e-con-inner">
@@ -907,7 +911,7 @@ max-width: 230px;
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-22dc62d elementor-widget elementor-widget-wwp-elementor-static-breadcrumbs" data-id="22dc62d" data-element_type="widget" data-widget_type="wwp-elementor-static-breadcrumbs.default">
 				<div class="elementor-widget-container">
-			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b111d8bf2fbd"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>Tarja Turunen</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
+			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b12632d7ec1a"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>Tarja Turunen</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
 				</div>
 					</div>
 				</div>
@@ -961,13 +965,13 @@ max-width: 230px;
 											</span>
 				</p>
 									<p class="elementor-icon-box-description">
-						<b>Abertura da Casa:</b> 22h
+						<b>Abertura da Casa:</b> 20h
 					</p>
 							</div>
 		</div>
 				</div>
 				</div>
-				<div class="elementor-element elementor-element-40bc418 elementor-position-left elementor-mobile-position-left elementor-vertical-align-middle elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-view-default elementor-widget elementor-widget-icon-box" data-id="40bc418" data-element_type="widget" data-widget_type="icon-box.default">
+				<div class="elementor-element elementor-element-40bc418 elementor-position-left elementor-mobile-position-left elementor-vertical-align-middle elementor-view-default elementor-widget elementor-widget-icon-box" data-id="40bc418" data-element_type="widget" data-widget_type="icon-box.default">
 				<div class="elementor-widget-container">
 					<div class="elementor-icon-box-wrapper">
 						<div class="elementor-icon-box-icon">
@@ -980,7 +984,7 @@ max-width: 230px;
 											</span>
 				</p>
 									<p class="elementor-icon-box-description">
-						<b>Início do Show:</b> 17h 
+						<b>Previsão de Início do Show:</b> 22h
 					</p>
 							</div>
 		</div>
@@ -1004,7 +1008,7 @@ max-width: 230px;
 		</div>
 				</div>
 				</div>
-				<div class="elementor-element elementor-element-7326c23 elementor-position-left elementor-mobile-position-left elementor-vertical-align-middle elementor-view-default elementor-widget elementor-widget-icon-box" data-id="7326c23" data-element_type="widget" data-widget_type="icon-box.default">
+				<div class="elementor-element elementor-element-7326c23 elementor-position-left elementor-mobile-position-left elementor-vertical-align-middle elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-view-default elementor-widget elementor-widget-icon-box" data-id="7326c23" data-element_type="widget" data-widget_type="icon-box.default">
 				<div class="elementor-widget-container">
 					<div class="elementor-icon-box-wrapper">
 						<div class="elementor-icon-box-icon">
@@ -1667,7 +1671,7 @@ max-width: 230px;
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-22dc62d elementor-widget elementor-widget-wwp-elementor-static-breadcrumbs" data-id="22dc62d" data-element_type="widget" data-widget_type="wwp-elementor-static-breadcrumbs.default">
 				<div class="elementor-widget-container">
-			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b111d8c4c839"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>Belo Exclusive</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
+			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b12632de8eb3"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>Belo Exclusive</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
 				</div>
 					</div>
 				</div>
@@ -1739,7 +1743,7 @@ max-width: 230px;
 											</span>
 				</p>
 									<p class="elementor-icon-box-description">
-						<b>Início do Show:</b> 00h15
+						<b>Previsão de Início do Show:</b> 00h15
 					</p>
 							</div>
 		</div>
@@ -2426,7 +2430,7 @@ max-width: 230px;
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-22dc62d elementor-widget elementor-widget-wwp-elementor-static-breadcrumbs" data-id="22dc62d" data-element_type="widget" data-widget_type="wwp-elementor-static-breadcrumbs.default">
 				<div class="elementor-widget-container">
-			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b111d8c9c3c3"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>Rodox – Originals Tour</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
+			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b12632e41e86"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>Rodox – Originals Tour</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
 				</div>
 					</div>
 				</div>
@@ -2442,7 +2446,7 @@ max-width: 230px;
 				</div>
 				<div class="elementor-element elementor-element-79d1e2b elementor-widget elementor-widget-text-editor" data-id="79d1e2b" data-element_type="widget" data-widget_type="text-editor.default">
 				<div class="elementor-widget-container">
-							<p>No dia <strong>12 de dezembro</strong>, São Paulo recebe uma noite que vai entrar para a história da <strong>Rodox Originals Tour.</strong></p><p> </p><p>A banda sobe ao palco para uma gravação ao vivo especial, reunindo em um único show o maior repertório apresentado durante a turnê. Uma oportunidade de <strong>reviver as músicas que marcaram essa trajetória e fazer parte do registro oficial da Rodox Originals.</strong></p><p> </p><p>Mais do que um show, será uma noite construída para ficar registrada para sempre. Quem acompanhou essa volta vai poder viver de perto um dos momentos mais importantes da turnê, e quem ainda não viveu, terá uma oportunidade especial de fazer parte dessa história.</p><p> </p><p><strong>INGRESSOS</strong></p><p> </p><p>Os ingressos promocionais estão disponíveis a partir de <strong><em>R$ 69,90, somente até 10/10 ou enquanto houver disponibilidade.</em></strong></p><p> </p><p><strong>Próximos lotes:</strong></p><p> </p><p>* 2º lote: R$ 100 — de 11/10 a 31/10</p><p><br />* 3º lote: R$ 130 — de 01/11 a 15/11</p><p><br />* 4º lote: R$ 160 — de 16/11 a 12/12</p><p> </p><p><strong>Meia solidária disponível para todos, mediante a entrega de 1 kg de alimento não perecível na entrada do evento.</strong></p><p>Como se trata de uma gravação ao vivo, programe-se para chegar com antecedência. O registro começa junto com o show e cada momento da apresentação fará parte da gravação oficial.</p><p> </p><p><span style="text-decoration: underline;"><strong>Garanta seu ingresso e faça parte da gravação ao vivo da Rodox</strong></span><span style="text-decoration: underline;"><strong> Originals Tour.</strong></span></p><p> </p>						</div>
+							<p>No dia <strong>12 de dezembro</strong>, São Paulo recebe uma noite que vai entrar para a história da <strong>Rodox Originals Tour.</strong></p><p> </p><p>A banda sobe ao palco para uma gravação ao vivo especial, reunindo em um único show o maior repertório apresentado durante a turnê. Uma oportunidade de <strong>reviver as músicas que marcaram essa trajetória e fazer parte do registro oficial da Rodox Originals.</strong></p><p> </p><p>Mais do que um show, será uma noite construída para ficar registrada para sempre. Quem acompanhou essa volta vai poder viver de perto um dos momentos mais importantes da turnê, e quem ainda não viveu, terá uma oportunidade especial de fazer parte dessa história.</p><p> </p><p><strong>INGRESSOS</strong></p><p> </p><p>Os ingressos são vendidos pela Ticketbolt. Confira os valores e lotes disponíveis pelo botão <strong>Ingressos</strong> desta página.</p><p> </p><p><strong>Meia solidária disponível para todos, mediante a entrega de 1 kg de alimento não perecível na entrada do evento.</strong></p><p>Como se trata de uma gravação ao vivo, programe-se para chegar com antecedência. O registro começa junto com o show e cada momento da apresentação fará parte da gravação oficial.</p><p> </p><p><span style="text-decoration: underline;"><strong>Garanta seu ingresso e faça parte da gravação ao vivo da Rodox</strong></span><span style="text-decoration: underline;"><strong> Originals Tour.</strong></span></p><p> </p>						</div>
 				</div>
 					</div>
 				</div>
@@ -2498,7 +2502,7 @@ max-width: 230px;
 											</span>
 				</p>
 									<p class="elementor-icon-box-description">
-						<b>Início do Show:</b> 20h 
+						<b>Previsão de Início do Show:</b> 20h 
 					</p>
 							</div>
 		</div>
@@ -3185,7 +3189,7 @@ max-width: 230px;
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-22dc62d elementor-widget elementor-widget-wwp-elementor-static-breadcrumbs" data-id="22dc62d" data-element_type="widget" data-widget_type="wwp-elementor-static-breadcrumbs.default">
 				<div class="elementor-widget-container">
-			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b111d8ce9d2e"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>Sleeping with Sirens</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
+			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b12632e8fb0d"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>Sleeping with Sirens</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
 				</div>
 					</div>
 				</div>
@@ -3257,7 +3261,7 @@ max-width: 230px;
 											</span>
 				</p>
 									<p class="elementor-icon-box-description">
-						<b>Início do Show:</b> 17h 
+						<b>Previsão de Início do Show:</b> 17h 
 					</p>
 							</div>
 		</div>
@@ -3944,7 +3948,7 @@ max-width: 230px;
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-22dc62d elementor-widget elementor-widget-wwp-elementor-static-breadcrumbs" data-id="22dc62d" data-element_type="widget" data-widget_type="wwp-elementor-static-breadcrumbs.default">
 				<div class="elementor-widget-container">
-			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b111d8d678a0"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>FKAY</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
+			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b12632edad29"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>FKAY</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
 				</div>
 					</div>
 				</div>
@@ -4012,7 +4016,7 @@ max-width: 230px;
 											</span>
 				</p>
 									<p class="elementor-icon-box-description">
-						<b>Início do Show:</b> 17h 
+						<b>Previsão de Início do Show:</b> 17h 
 					</p>
 							</div>
 		</div>
@@ -4703,7 +4707,7 @@ max-width: 230px;
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-22dc62d elementor-widget elementor-widget-wwp-elementor-static-breadcrumbs" data-id="22dc62d" data-element_type="widget" data-widget_type="wwp-elementor-static-breadcrumbs.default">
 				<div class="elementor-widget-container">
-			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b111d8db08ef"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>Geek Show Legends</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
+			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b12632f3b178"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>Geek Show Legends</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
 				</div>
 					</div>
 				</div>
@@ -4775,7 +4779,7 @@ max-width: 230px;
 											</span>
 				</p>
 									<p class="elementor-icon-box-description">
-						<b>Início do Show:</b> 17h 
+						<b>Previsão de Início do Show:</b> 17h 
 					</p>
 							</div>
 		</div>
@@ -4799,7 +4803,7 @@ max-width: 230px;
 		</div>
 				</div>
 				</div>
-				<div class="elementor-element elementor-element-7326c23 elementor-position-left elementor-mobile-position-left elementor-vertical-align-middle elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-view-default elementor-widget elementor-widget-icon-box" data-id="7326c23" data-element_type="widget" data-widget_type="icon-box.default">
+				<div class="elementor-element elementor-element-7326c23 elementor-position-left elementor-mobile-position-left elementor-vertical-align-middle elementor-view-default elementor-widget elementor-widget-icon-box" data-id="7326c23" data-element_type="widget" data-widget_type="icon-box.default">
 				<div class="elementor-widget-container">
 					<div class="elementor-icon-box-wrapper">
 						<div class="elementor-icon-box-icon">
@@ -4812,7 +4816,7 @@ max-width: 230px;
 											</a>
 				</p>
 									<p class="elementor-icon-box-description">
-						<b>Classificação</b> 18 anos
+						<b>Classificação</b> 16 anos
 					</p>
 							</div>
 		</div>
@@ -5462,7 +5466,7 @@ max-width: 230px;
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-22dc62d elementor-widget elementor-widget-wwp-elementor-static-breadcrumbs" data-id="22dc62d" data-element_type="widget" data-widget_type="wwp-elementor-static-breadcrumbs.default">
 				<div class="elementor-widget-container">
-			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b111d8e0db9f"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>Terraneja – Festa do Branco</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
+			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b12632f8a8f4"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>Terraneja – Festa do Branco</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
 				</div>
 					</div>
 				</div>
@@ -6221,7 +6225,7 @@ max-width: 230px;
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-22dc62d elementor-widget elementor-widget-wwp-elementor-static-breadcrumbs" data-id="22dc62d" data-element_type="widget" data-widget_type="wwp-elementor-static-breadcrumbs.default">
 				<div class="elementor-widget-container">
-			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b111d8e59acb"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>Sorriso Maroto &amp; Na Hora H</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
+			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b12632fd8479"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>Sorriso Maroto &amp; Na Hora H</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
 				</div>
 					</div>
 				</div>
@@ -6237,7 +6241,7 @@ max-width: 230px;
 				</div>
 				<div class="elementor-element elementor-element-79d1e2b elementor-widget elementor-widget-text-editor" data-id="79d1e2b" data-element_type="widget" data-widget_type="text-editor.default">
 				<div class="elementor-widget-container">
-							<p><strong>A última festa do ano merece um grande Sorriso! </strong><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f90d.png" alt="🤍" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p><p> </p><p>Vocês pediram, e o Terra SP preparou uma noite especial para encerrar 2026 em grande estilo! A tradicional <strong>Festa do Branco</strong> recebe <strong>Sorriso Maroto</strong>, com abertura do grupo <strong>Na Hora H</strong>, em uma celebração repleta de música, emoção e grandes encontros.</p><p> </p><p><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png" alt="🚨" class="wp-smiley" style="height: 1em; max-height: 1em;" /><strong> Garanta já seu ingresso no primeiro lote!</strong></p>						</div>
+							<p><strong>A última festa do ano merece um grande Sorriso! </strong><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f90d.png" alt="🤍" class="wp-smiley" style="height: 1em; max-height: 1em;" /></p><p> </p><p>Vocês pediram, e o Terra SP preparou uma noite especial para encerrar 2026 em grande estilo! A tradicional <strong>Festa do Branco</strong> recebe <strong>Sorriso Maroto</strong>, com abertura do grupo <strong>Na Hora H</strong>, em uma celebração repleta de música, emoção e grandes encontros.</p><p> </p><p><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png" alt="🚨" class="wp-smiley" style="height: 1em; max-height: 1em;" /><strong> Garanta já seu ingresso!</strong></p>						</div>
 				</div>
 					</div>
 				</div>
@@ -6293,7 +6297,7 @@ max-width: 230px;
 											</span>
 				</p>
 									<p class="elementor-icon-box-description">
-						<b>Início do Show:</b> 17h 
+						<b>Previsão de Início do Show:</b> 17h 
 					</p>
 							</div>
 		</div>
@@ -6317,7 +6321,7 @@ max-width: 230px;
 		</div>
 				</div>
 				</div>
-				<div class="elementor-element elementor-element-7326c23 elementor-position-left elementor-mobile-position-left elementor-vertical-align-middle elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-view-default elementor-widget elementor-widget-icon-box" data-id="7326c23" data-element_type="widget" data-widget_type="icon-box.default">
+				<div class="elementor-element elementor-element-7326c23 elementor-position-left elementor-mobile-position-left elementor-vertical-align-middle elementor-view-default elementor-widget elementor-widget-icon-box" data-id="7326c23" data-element_type="widget" data-widget_type="icon-box.default">
 				<div class="elementor-widget-container">
 					<div class="elementor-icon-box-wrapper">
 						<div class="elementor-icon-box-icon">
@@ -6356,7 +6360,7 @@ max-width: 230px;
 				<div class="elementor-element elementor-element-203aabd elementor-align-left elementor-widget elementor-widget-button" data-id="203aabd" data-element_type="widget" data-widget_type="button.default">
 				<div class="elementor-widget-container">
 					<div class="elementor-button-wrapper">
-			<a class="elementor-button elementor-button-link elementor-size-sm" href="https://api.whatsapp.com/send/?phone=551151232819&#038;text=Ol%C3%A1%21+Gostaria+de+tirar+algumas+d%C3%BAvidas.&#038;type=phone_number&#038;app_absent=0">
+			<a class="elementor-button elementor-button-link elementor-size-sm" href="https://wa.me/5511932242747?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20show%20Sorriso%20Maroto%20%26%20Na%20Hora%20H%20no%20Terra%20SP%20(30%2F12).">
 						<span class="elementor-button-content-wrapper">
 						<span class="elementor-button-icon elementor-align-icon-left">
 				<i aria-hidden="true" class="icon icon-camarote"></i>			</span>
@@ -6980,7 +6984,7 @@ max-width: 230px;
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-22dc62d elementor-widget elementor-widget-wwp-elementor-static-breadcrumbs" data-id="22dc62d" data-element_type="widget" data-widget_type="wwp-elementor-static-breadcrumbs.default">
 				<div class="elementor-widget-container">
-			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b111d8eab04b"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>Fresno</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
+			<ol class="wwp-elementor-breadcrumbs " id="breadcrumb-6b12633031984"><li class="visited"><a href="https://terrasp.com/"><span>Home</span></a></li><li class="visited"><a href="/programacao/"><span>Programação</span></a></li><li class="visited"><span>Fresno</span></li></ol><script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BreadcrumbList","itemListElement":[[],{"@type":"ListItem","position":1,"name":"Programa\u00e7\u00e3o","item":"\/programacao\/"},[]]}</script>		</div>
 				</div>
 					</div>
 				</div>
@@ -7052,7 +7056,7 @@ max-width: 230px;
 											</span>
 				</p>
 									<p class="elementor-icon-box-description">
-						<b>Início do Show:</b> 17h 
+						<b>Previsão de Início do Show:</b> 17h 
 					</p>
 							</div>
 		</div>
