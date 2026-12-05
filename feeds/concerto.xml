@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="http://concerto.com.br/">
   <channel>
-<lastBuildDate>Fri, 04 Dec 2026 17:06:50 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 01:03:57 +0000</lastBuildDate>
     <title>Concerto (revista) — RSS</title>
     <link>https://concerto.com.br/</link>
     <description/>
@@ -67,7 +67,7 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjgzMSIsImRpc2xpa2VzIjoiMCJ9?token=RZL2gTu0U-eBAhnOR3yH1sdbCEfgg9RRNeLeSkkTG7U?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjgzMSIsImRpc2xpa2VzIjoiMCJ9?token=4OQ21pfS8ila3r3_XpzON_Oi-kKDZzvY4xx_dmIFPV0?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
           &lt;span id="like" class="spanLike"&gt;831&lt;/span&gt;
@@ -80,6 +80,125 @@
   <pubDate>Sat, 18 May 2030 23:19:43 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">272981 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>2026_Vermelhos-Ano-Novo_04dez_30dez_FB</title>
+  <link>http://concerto.com.br/node/284992</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;2026_Vermelhos-Ano-Novo_04dez_30dez_FB&lt;/span&gt;
+
+  &lt;div class="field field--name-field-banner field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Banner&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/banner/2026-12/2026_Vermelhos-Ano-Novo_04dez_30dez_FB_0.gif" width="728" height="90" alt="Fullbanner Vermelhos Concertos de Ano Novo Dezembro 2026" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/guilhermelukesic" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Luiza&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sex, 04/12/2026 - 18:07&lt;/span&gt;
+
+  &lt;div class="field field--name-field-banner-link field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Link&lt;/div&gt;
+              &lt;div class="field__item"&gt;https://www.vermelhos.org.br/teste-2&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-visualizacoes-publicidade field--type-integer field--label-above"&gt;
+    &lt;div class="field__label"&gt;Visualizações&lt;/div&gt;
+              &lt;div class="field__item"&gt;331&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-cliques-publicidade field--type-integer field--label-above"&gt;
+    &lt;div class="field__label"&gt;Cliques&lt;/div&gt;
+              &lt;div class="field__item"&gt;3&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-controle-banner field--type-list-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Controle Banner&lt;/div&gt;
+              &lt;div class="field__item"&gt;Nenhuma Opção&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-flag-publicidade field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Não exibir flag de Publicidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 04 Dec 2026 18:07:10 +0000</pubDate>
+    <dc:creator>Luiza</dc:creator>
+    <guid isPermaLink="false">284992 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Municipal do Rio: renovação de contratos temporários é pedida em projeto; concurso ainda não tem data</title>
+  <link>http://concerto.com.br/noticias/municipal-do-rio-renovacao-de-contratos-temporarios-e-pedida-em-projeto-concurso-ainda-nao</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Municipal do Rio: renovação de contratos temporários é pedida em projeto; concurso ainda não tem data&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;O Theatro Municipal do Rio de Janeiro foi alvo, nessa quarta-feira, 2/12, de um projeto de lei (8576/2026) apresentado pelo deputado estadual Gustavo Tutuca (PP), que propõe a prorrogação dos atuais contratos temporários de artistas e funcionários das áreas técnica e administrativa (que vencem 31 de dezembro de 2026) por mais 12 meses, até dezembro de 2027 (&lt;u&gt;&lt;a href="https://www.ioerj.com.br/portal/modules/conteudoonline/mostra_edicao.php?session=VGtSUk5WRXdUWHBQUlZsMFVWUkplVTFwTURCT2VrbDZURlJyTlZKRVFYUlNhbGt3VGxWV1IwOUVWWHBSYWxFMVRWUmpOVTVxVVhkUFJGa3lUMUU5UFE9PQ==" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;clique aqui para acessar&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;). Os contratos originais foram firmados em julho de 2022 e o esquema temporário vem sendo renovado desde então. &lt;/p&gt;
+&lt;p&gt;A razão? A não realização de concurso público para 123 vagas abertas por aposentadoria, falecimento e saída de funcionários, justificada pela Lei de Recuperação Fiscal de onde o Estado do Rio não sai desde junho de 2017, no mandato de Luiz Fernando Pezão.&lt;/p&gt;
+&lt;p&gt;Em maio de 2025, autorizou-se a realização de novo concurso, que até agora não foi concretizado. Em março de 2026, o Instituto Avalia (empresa de Maringá, no Paraná) foi escolhido em pregão eletrônico para conduzir sua realização. Só em maio de 2026 foi instituída a Comissão Organizadora. A Banca não está definida.&lt;/p&gt;
+&lt;p&gt;Em abril de 2026, divulgou-se o edital – e os salários surpreenderam negativamente. A Revista CONCERTO publicou artigo de Nelson Rubens Kunze (&lt;u&gt;&lt;a href="https://concerto.com.br/textos/opiniao/concurso-publico-do-theatro-municipal-do-rio-de-janeiro-oferece-vagas-por-r-107773" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;clique aqui para acessar&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;) chamando a atenção para os R$ 1.077,73 que constituíam o salário mais baixo. O mais alto? R$ 3.790,43. Buscavam-se, entre as vagas do artístico, 27 bailarinos, 24 músicos e 18 coralistas. Até agora, nenhuma atualização. Nem de datas, nem de valores.&lt;/p&gt;
+&lt;p&gt;A Fundação Theatro Municipal do Rio de Janeiro – essa é a figura jurídica do TMRJ que, apesar do nome, é ligado não ao município, mas à Secretaria Estadual de Cultura e Economia Criativa – teve seu último concurso realizado em 2013. Antigamente chamado de “a joia da coroa” da cultura do Rio, o prédio inaugurado em 1909 vai além de um palco e uma plateia: tem corpos artísticos próprios – orquestra, coro e balé – e a tradição de organismo produtor de cultura, com ênfase na música sinfônica e no balé clássico. E o fato é que o chamado “grande público” não tem, muitas vezes, essa visão completa. Claro que, além dos espetáculos produzidos na casa, é também um espaço de aluguel para eventos de produtores de fora. &lt;/p&gt;
+&lt;p&gt;Desde 2008, a Petrobrás patrocina a temporada artística – a princípio parcialmente, e depois totalmente. Também bancou, em determinados momentos, intervenções de manutenção no edifício histórico. Hoje, o contrato de patrocínio vigente, de R$ 30 milhões para 30 meses, vai até a metade de 2027 – mas, sem artistas, não há temporada. São R$ 5,7 milhões ainda a receber destinados a duas óperas, dois balés e três concertos.&lt;br /&gt;
+ &lt;br /&gt;
+A programação de um dos mais importantes teatros do país, hoje em dia, não lembra, nem de longe, a opulência de outros tempos. Artistas de renome internacional praticamente não estão em cena num gênero que, por definição, é internacional, com a presença de grandes talentos. A “reserva de mercado” tem muito mais relação com orçamentos do que com opções conceituais. Há ótimas ideias acontecendo, como o Festival de Ópera que se destina à formação de artistas; mas os títulos carecem de ousadia, circulando quase que apenas pelos mais conhecidos balés e óperas – e tome &lt;em&gt;Lago dos cisnes&lt;/em&gt; e &lt;em&gt;Viúva alegre&lt;/em&gt;, com todo o respeito por Tchaikovski e Lehár. Popularização? Talvez. Resta saber por que pouquíssimos conseguem comprar ingressos. As bilheterias já abrem quase esgotadas, e essa é uma reclamação constante do público.&lt;/p&gt;
+&lt;p&gt;A presidente do Municipal, Clara Paulino, enviou uma nota em resposta ao pedido de entrevista: “A Fundação Teatro Municipal informa que o Projeto de Lei representa uma solução construída em conjunto pelo Governo do Estado, via Secretaria de Estado de Cultura e Economia Criativa, Casa Civil e pela Assembleia Legislativa para garantir a manutenção do calendário cultural, uma vez que a homologação do concurso só deve ocorrer em meados de 2027. Independentemente da tramitação da proposta, o Executivo e as instituições envolvidas já vem trabalhando de forma articulada para assegurar o cumprimento dos contratos de patrocínio e a continuidade do planejamento artístico. A prioridade da Fundação é a entrega de uma programação cultural diversificada e de excelência à população”.&lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Fachada do Theatro Municipal do Rio de Janeiro (Revista CONCERTO)" data-entity-type="file" data-entity-uuid="6cc2c74b-c5b5-4709-b5f6-62003be43c76" src="http://concerto.com.br/sites/default/files/inline-images/w-TMRJ_2026_IMG_8519.jpg" /&gt;
+&lt;figcaption&gt;Fachada do Theatro Municipal do Rio de Janeiro (Revista CONCERTO)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/user/14503" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Luciana Medeiros&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sex, 04/12/2026 - 17:03&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-TMRJ_2026_IMG_8519.jpg" width="900" height="633" alt="Fachada do Theatro Municipal do Rio de Janeiro (Revista CONCERTO)" title="Fachada do Theatro Municipal do Rio de Janeiro (Revista CONCERTO)" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Tags&lt;/div&gt;
+          &lt;div class="field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1757" hreflang="pt-br"&gt;Theatro Municipal do Rio de Janeiro&lt;/a&gt;&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5OTMiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjE0IiwiZGlzbGlrZXMiOiIwIn0%3D?token=Rt_F1F9Qc6uEz1vRW1Ug-LVpZaM4k8gTT16QEdgr0bc?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;14&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 04 Dec 2026 17:03:32 +0000</pubDate>
+    <dc:creator>Luciana Medeiros</dc:creator>
+    <guid isPermaLink="false">284993 at http://concerto.com.br</guid>
     </item>
 <item>
   <title>Coro Infantil e Coro Juvenil Notas e Vozes </title>
@@ -217,10 +336,10 @@ Notícias&lt;u&gt; &lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.co
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5ODUiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjIzIiwiZGlzbGlrZXMiOiIwIn0%3D?token=b5bzd3DXiaKgTxH0_pFx9lqXO8SwiR_Pwkq9X6MwP74?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5ODUiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjI4IiwiZGlzbGlrZXMiOiIwIn0%3D?token=Cbm0ssCk1m4uK_ei82qSezgGCmlP99XJzKHvk1UjK4g?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;23&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;28&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -298,10 +417,10 @@ Notícias&lt;u&gt; &lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.co
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5ODQiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjMzIiwiZGlzbGlrZXMiOiIwIn0%3D?token=sH6HK_Z9SvImJaNDQoMS5JMpPPWSgbkQ_X0q0HBKKVc?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5ODQiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjM5IiwiZGlzbGlrZXMiOiIwIn0%3D?token=RKLU7IGSlZSAc2qSxAO_QHM17fO4rATnobOhqX3lWsY?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;33&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;39&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -443,7 +562,7 @@ Notícias&lt;u&gt; &lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.co
 
   &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
     &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Série Allegro Concertos CCUFG/Sicoob. Teatro.&lt;/div&gt;
+              &lt;div class="field__item"&gt;Série Allegro Concertos CCUFG/Sicoob. Programa: Carlos Gomes - Il Guarany; Chopin - Balada nº 2 e Seis estudos; Schubert/Liszt - Três canções em diálogo com as peças Dança do Índio Branco e Valsa da dor, de Villa-Lobos. Teatro.&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
@@ -496,138 +615,6 @@ Notícias&lt;u&gt; &lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.co
   <pubDate>Thu, 03 Dec 2026 17:20:19 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">284981 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Alma - Academia Livre de Música e Artes de Ribeirão Preto</title>
-  <link>http://concerto.com.br/roteiros/alma-academia-livre-de-musica-e-artes-de-ribeirao-preto-0</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Alma - Academia Livre de Música e Artes de Ribeirão Preto&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qui, 03/12/2026 - 17:11&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Espetáculo Alma de Natal: do encanto ao sagrado. Corais adulto, juvenil e infantil, Corpo Experimental de Balé, Orquestra Jovem Acadêmica e solos de violino e flauta. Programa: canções natalinas.&lt;br /&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-16T20:00:00Z" class="datetime"&gt;qua, 16/12/2026 - 20:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1381" hreflang="pt-br"&gt;Ribeirão Preto, SP&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/theatro-pedro-ii" hreflang="und"&gt;Theatro Pedro II (1588 lugares)&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;Entrada franca, retirada de ingressos pelo site www.megabilheteria.com, limitado a 2 por pessoa.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Thu, 03 Dec 2026 17:11:09 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">284980 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Alma - Academia Livre de Música e Artes de Ribeirão Preto</title>
-  <link>http://concerto.com.br/roteiros/alma-academia-livre-de-musica-e-artes-de-ribeirao-preto</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Alma - Academia Livre de Música e Artes de Ribeirão Preto&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qui, 03/12/2026 - 17:06&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Espetáculo Alma de Natal: do encanto ao sagrado. Corais adulto, juvenil e infantil, Corpo Experimental de Balé, Orquestra Jovem Acadêmica e solos de violino e flauta. Programa: canções natalinas.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-representations field--type-string field--label-above"&gt;
-    &lt;div class="field__label"&gt;Reapresentações&lt;/div&gt;
-              &lt;div class="field__item"&gt;dia 16 às 20h.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-15T20:00:00Z" class="datetime"&gt;ter, 15/12/2026 - 20:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1381" hreflang="pt-br"&gt;Ribeirão Preto, SP&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/theatro-pedro-ii" hreflang="und"&gt;Theatro Pedro II (1588 lugares)&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;Entrada franca, retirada de ingressos pelo site www.megabilheteria.com, limitado a 2 por pessoa.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Thu, 03 Dec 2026 17:06:01 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">284979 at http://concerto.com.br</guid>
     </item>
 
   </channel>
