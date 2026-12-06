@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="http://concerto.com.br/">
   <channel>
-<lastBuildDate>Sun, 06 Dec 2026 13:39:15 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 21:56:50 +0000</lastBuildDate>
     <title>Concerto (revista) — RSS</title>
     <link>https://concerto.com.br/</link>
     <description/>
@@ -67,10 +67,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjgzNCIsImRpc2xpa2VzIjoiMCJ9?token=17JxCmoEUwDB_KZxDQ2DAWZaF4i9gKxWsx1bhKTtisU?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjgzNSIsImRpc2xpa2VzIjoiMCJ9?token=0j0hcm0xbiI6tSOu-h8KJXITqusx4s0uxOH7E-hHKhQ?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;834&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;835&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -82,6 +82,221 @@
     <guid isPermaLink="false">272981 at http://concerto.com.br</guid>
     </item>
 <item>
+  <title>Concurso Maria Callas anuncia a 25ª edição</title>
+  <link>http://concerto.com.br/noticias/reportagem/concurso-maria-callas-anuncia-25a-edicao</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Concurso Maria Callas anuncia a 25ª edição&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;Criado e dirigido por Paulo Abrão Esper, certame acontece em março&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;O Festival Callas – Concurso Brasileiro de Canto Maria Callas realizará sua 25ª edição entre os dias 7 e 15 de março de 2027. A programação terá início em São Paulo, no Teatro Sérgio Cardoso, e seguirá para Jacareí antes de retornar à capital paulista para o concerto de premiação. Todas as atividades serão gratuitas. A iniciativa é uma realização da Secretaria da Cultura, Economia e Indústria Criativas e do Governo do Estado de São Paulo, com gestão e produção da APAA.&lt;/p&gt;
+&lt;p&gt;A edição de 2027 coincide com os cinquenta anos da morte da soprano Maria Callas (1923-1977), homenageada pela competição criada em 1993 pelo tenor Paulo Abrão Esper e pela pianista Cidinha Rasetti. Segundo a organização, o concurso recebeu mais de 177 inscrições provenientes de 14 países e de 13 estados brasileiros.&lt;/p&gt;
+&lt;p&gt;A abertura do festival está marcada para o dia 7 de março, às 17h, na Sala Nydia Licia do Teatro Sérgio Cardoso. Nos dias 8 e 9 de março, a Sala Paschoal Carlos Magno recebe as semifinais do concurso. A final será realizada em 10 de março, na Sala Mário Lago, em Jacareí.&lt;/p&gt;
+&lt;p&gt;O recital de premiação acontecerá no dia 12 de março, no Teatro Suassuna, também em Jacareí. Encerrando a programação, o festival promove em 15 de março um concerto de premiação com artistas convidados na Sala São Paulo.&lt;/p&gt;
+&lt;p&gt;“Em 2027, ano em que se completam cinco décadas da partida de Maria Callas, teremos uma programação mais que especial para o festival que leva o seu nome há 25 edições. Ela foi uma grande soprano, e honramos sua memória toda vez que impulsionamos novos talentos do canto. O Festival Callas representa exatamente isso: valorizar e apoiar o desenvolvimento de novas vozes, garantindo o futuro dessa arte tão encantadora e emocionante”, afirmou Marilia Marton, secretária da Cultura, Economia e Indústria Criativas do Estado de São Paulo.&lt;/p&gt;
+&lt;p&gt;Realizado tradicionalmente entre São Paulo e Jacareí, o Concurso Brasileiro de Canto Maria Callas é considerado uma das principais competições de canto lírico da América Latina. Ao longo de sua trajetória, o certame premiou jovens talentos de diferentes nacionalidades e contribuiu para a formação e projeção de novos artistas do cenário operístico.&lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Festival Callas acontece em março" data-entity-type="file" data-entity-uuid="a6538c4b-8cb5-4978-a8a2-169ed12894e7" src="http://concerto.com.br/sites/default/files/inline-images/w-MariaCallas.jpg" /&gt;
+&lt;figcaption&gt;Festival Callas acontece em março&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;dom, 06/12/2026 - 14:07&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-MariaCallas.jpg" width="900" height="550" alt="25º Concurso Maria Callas " title="25º Concurso Maria Callas " typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/reportagem" hreflang="pt-br"&gt;Reportagem&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Tags&lt;/div&gt;
+          &lt;div class="field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1828" hreflang="pt-br"&gt;Concurso Maria Callas&lt;/a&gt;&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMDciLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjEzIiwiZGlzbGlrZXMiOiIwIn0%3D?token=kDJo-xOS_GcI-YpVrMRxtq1x13qz6sx0zeQ5f1hzRmQ?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;13&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Sun, 06 Dec 2026 14:07:04 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285007 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Prêmio CONCERTO 2026 anuncia finalistas; leitores podem votar pelo Site CONCERTO</title>
+  <link>http://concerto.com.br/noticias/musica-classica/premio-concerto-2026-anuncia-finalistas-leitores-podem-votar-pelo-site</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Prêmio CONCERTO 2026 anuncia finalistas; leitores podem votar pelo Site CONCERTO&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;Votação abrange 21 destaques de 2026 nas áreas da música clássica e da ópera; vencedores serão anunciados na edição especial de janeiro-fevereiro da Revista CONCERTO&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;O Prêmio CONCERTO de Música Clássica e Ópera apresenta os finalistas de sua 15ª edição. Ao todo, vinte e um artistas, instituições, concertos, óperas e registros fonográficos concorrem nas sete categorias.&lt;/p&gt;
+&lt;p&gt;O júri especializado votará o prêmio da crítica, que será revelado na edição de janeiro-fevereiro da Revista CONCERTO. Como nos últimos anos, acontece também a votação do público, que já está aberta (&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/premio-concerto-2026-votacao-do-publico" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;clique aqui para votar&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;).&lt;/p&gt;
+&lt;p&gt;O Prêmio CONCERTO tem sete categorias: Grande Prêmio, Prêmio Lauro Machado Coelho de Ópera, Música Orquestral, Música de Câmara/Recital/Coral, Jovem Talento, Inovação e CD/DVD/Livro.&lt;/p&gt;
+&lt;p&gt;Os finalistas foram escolhidos em votação realizada na última semana por um júri composto por sete atuantes jornalistas e críticos musicais do país: Amanda Queirós, Irineu Franco Perpetuo, João Luiz Sampaio, João Marcos Coelho, Márvio dos Anjos, Nelson Rubens Kunze e Sidney Molina.&lt;/p&gt;
+&lt;p&gt;A votação do público ficará aberta até a meia-noite do domingo dia 20 de dezembro. Basta acessar o link (&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/premio-concerto-2026-votacao-do-publico" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;clique aqui para votar&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;), escolher um vencedor em cada uma das categorias e clicar no botão enviar. O sistema impede que uma mesma pessoa vote mais de uma vez.&lt;/p&gt;
+&lt;p&gt;Conheça abaixo os finalistas do Prêmio CONCERTO 2026 (em ordem alfabética). Escolha seus preferidos e vote! (&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/premio-concerto-2026-votacao-do-publico" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;Clique aqui para votar&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;.)&lt;/p&gt;
+&lt;p&gt;&lt;u&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Grande Prêmio CONCERTO 2026&lt;/strong&gt;&lt;/span&gt;&lt;/u&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Coral Paulistano&lt;/strong&gt; [Pelos 90 anos] [TMSP]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Jocy de Oliveira&lt;/strong&gt;, compositora&lt;br /&gt;
+[Aos 90 anos, pelas realizações de uma vida dedicada à música]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tucca Concertos Internacionais &lt;/strong&gt;[Pela temporada 2026]&lt;/p&gt;
+&lt;p&gt;&lt;u&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Prêmio CONCERTO 2026 Lauro Machado Coelho de Ópera&lt;/strong&gt;&lt;/span&gt;&lt;/u&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;em&gt;Don Carlo&lt;/em&gt;, de Giuseppe Verdi&lt;/strong&gt; &lt;br /&gt;
+Roberto Minczuk / Caetano Vilela&lt;br /&gt;
+[Theatro Municipal de São Paulo]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;em&gt;Don Pasquale&lt;/em&gt;, de Gaetano Donizetti&lt;/strong&gt; &lt;br /&gt;
+Ira Levin / Livia Sabag&lt;br /&gt;
+[Theatro São Pedro, SP]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;em&gt;Salvator Rosa&lt;/em&gt;, de Carlos Gomes&lt;/strong&gt; &lt;br /&gt;
+Luiz Fernando Malheiro / Julianna Santos&lt;br /&gt;
+[Festival Amazonas de Ópera, Theatro Municipal do Rio de Janeiro]&lt;/p&gt;
+&lt;p&gt;&lt;u&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Prêmio CONCERTO 2026 Música orquestral&lt;/strong&gt;&lt;/span&gt;&lt;/u&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Filarmônica de Berlim, Kirill Petrenko&lt;/strong&gt;&lt;br /&gt;
+Brahms (com Víkingur Ólafsson), Strauss, Elgar e Tchaikovsky&lt;br /&gt;
+[Tucca]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Orchestre Champs-Elysées, Philippe Herreweghe&lt;/strong&gt; &lt;br /&gt;
+Schubert e Beethoven&lt;br /&gt;
+[Dellarte, Tucca]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Osesp, Coro da Osesp e Coro Acadêmico, Thierry Fischer, Ricardo Bologna e Wagner Polistchuk &lt;/strong&gt;&lt;br /&gt;
+Stockhausen e Beethoven&lt;br /&gt;
+[Fundação Osesp]&lt;/p&gt;
+&lt;p&gt;&lt;u&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Prêmio CONCERTO 2026 Música de câmara / Recital / Coral&lt;/strong&gt;&lt;/span&gt;&lt;/u&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;András Schiff, piano (com Guido Sant’Anna, violino)&lt;/strong&gt;&lt;br /&gt;
+Bach, Haydn, Schubert e Beethoven&lt;br /&gt;
+[Cultura Artística]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Katia e Marielle Labèque&lt;/strong&gt;&lt;br /&gt;
+Fanny Mendelssohn, Jäell, Bacewicz, Gebru, Riesman e outros&lt;br /&gt;
+[Dellarte, Cultura Artística]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;São Paulo Chamber Soloists e Paulo Szot&lt;/strong&gt;&lt;br /&gt;
+Clarice Assad, Gabriela Ortiz, Samuel Barber e Gerald Finzi&lt;br /&gt;
+[São Paulo Chamber Soloists]&lt;/p&gt;
+&lt;p&gt;&lt;u&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Prêmio CONCERTO 2026 Jovem talento&lt;/strong&gt;&lt;/span&gt;&lt;/u&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Giovanna Elias&lt;/strong&gt; (regente)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Júlia Abdalla&lt;/strong&gt; (flauta)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Lorena Pires&lt;/strong&gt; (soprano)&lt;/p&gt;
+&lt;p&gt;&lt;u&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Prêmio CONCERTO 2026 Inovação&lt;/strong&gt;&lt;/span&gt;&lt;/u&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;em&gt;Auto da Catingueira&lt;/em&gt;, ópera de Elomar Figueira Mello&lt;/strong&gt;&lt;br /&gt;
+David Rabinovich / André Heller-Lopes &lt;br /&gt;
+Arranjos: Henrique Gomide&lt;br /&gt;
+[Apollo Ensemble]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;em&gt;Conceição Evaristo: uma ópera escrevivência&lt;/em&gt;, de Juliana Ripke&lt;/strong&gt;&lt;br /&gt;
+Maíra Ferreira / Julianna Santos (direção cênica e adaptação do libreto)&lt;br /&gt;
+[Theatro São Pedro, SP]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;em&gt;Limite&lt;/em&gt;, filme de Mario Peixoto com trilha sonora de Leonardo Martinelli&lt;/strong&gt;&lt;br /&gt;
+Percorso Ensemble, Ricardo Bologna, regente&lt;br /&gt;
+[Estação Motiva Cultural, Fundação Osesp]&lt;/p&gt;
+&lt;p&gt;&lt;u&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Prêmio CONCERTO 2026 CD / DVD / Livros&lt;/strong&gt;&lt;/span&gt;&lt;/u&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;CD Henrique Oswald, Sinfonia op. 43, Sinfonietta e Elegia&lt;/strong&gt;&lt;br /&gt;
+Filarmônica de Minas Gerais, Fabio Mechetti, regente &lt;br /&gt;
+[Naxos, A música do Brasil]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;CD Uyaras, de Bruno de Sá &lt;/strong&gt;&lt;br /&gt;
+Orchestre et Choeur de l’Opera de Rouen, Pierre Dumoussaud, &lt;br /&gt;
+Comunicantus Choir [Erato]&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Álbum Villa-Lobos, de Erika Ribeiro&lt;/strong&gt;&lt;br /&gt;
+[Vinil, Gravadora Rocinante]&lt;/p&gt;
+&lt;p&gt;Participe! &lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/premio-concerto-2026-votacao-do-publico" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;Clique aqui para votar&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Prêmio CONCERTO 2026" data-entity-type="file" data-entity-uuid="585bdbf0-cd19-45de-86e1-03662795cb67" src="http://concerto.com.br/sites/default/files/inline-images/w-card_PREMIO_2026_2.jpg" /&gt;&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;dom, 06/12/2026 - 12:27&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-card_PREMIO_2026.jpg" width="900" height="550" alt="Prêmio CONCERTO 2026" title="Prêmio CONCERTO 2026" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Tags&lt;/div&gt;
+          &lt;div class="field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/3476" hreflang="pt-br"&gt;Prêmio CONCERTO 2026&lt;/a&gt;&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMDYiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjIxIiwiZGlzbGlrZXMiOiIwIn0%3D?token=oT3trllzDm5OUwcjbdkza7PMeWMFazwA2RU87rq4yyY?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;21&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Sun, 06 Dec 2026 12:27:21 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285006 at http://concerto.com.br</guid>
+    </item>
+<item>
   <title>Prêmio CONCERTO 2026 - Votação do público</title>
   <link>http://concerto.com.br/noticias/premio-concerto-2026-votacao-do-publico</link>
   <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Prêmio CONCERTO 2026 - Votação do público&lt;/span&gt;
@@ -89,7 +304,7 @@
             &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;img alt="Prêmio CONCERTO 2026" data-entity-type="file" data-entity-uuid="6d0b205a-7192-4135-bc9d-c511ac505cb6" src="http://concerto.com.br/sites/default/files/inline-images/w-logo_abertura_card_2026.jpg" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Participe da votação do público do Prêmio CONCERTO 2026! &lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;(A votação do público ficará aberta até o dia 20 de dezembro de 2026.)&lt;/p&gt;
-&lt;p&gt;&lt;iframe height="1700" loading="lazy" src="https://poll.app.do/embed/premio-concerto-2025-votacao-do-publico" style="display:block;width:100%;max-width:810px;margin:auto;border:3px solid #444;border-radius:6px;"&gt;&lt;/iframe&gt;&lt;/p&gt;
+&lt;p&gt;&lt;iframe height="4800" loading="lazy" src="https://poll.app.do/embed/premio-concerto-2025-votacao-do-publico" style="display:block;width:100%;max-width:900px;margin:auto;border:3px solid #444;border-radius:6px;"&gt;&lt;/iframe&gt;&lt;/p&gt;
 &lt;p&gt; &lt;/p&gt;
 &lt;/div&gt;
       &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
@@ -139,10 +354,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMDUiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjQiLCJkaXNsaWtlcyI6IjAifQ%3D%3D?token=MW7BlSMKNbtoJ9-d6f3JKi_Oe_h4FaAZEUbcRsKTtS4?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMDUiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjEyIiwiZGlzbGlrZXMiOiIwIn0%3D?token=BwsCeKPi6uiCOmKBYmpE17cjnRtvAMcYqbcG7swKwFI?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;4&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;12&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -213,10 +428,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMDIiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX3RleHRzIiwibGlrZXMiOiIyNiIsImRpc2xpa2VzIjoiMCJ9?token=vq0MJR_2oGTAW5yMtRytDqXw8bjEDff2lSXEjX3YExk?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMDIiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX3RleHRzIiwibGlrZXMiOiIyOSIsImRpc2xpa2VzIjoiMCJ9?token=iv65RezJ-lCqCz0OqqfIhurqxG5NderSZsxFWLAdXPA?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;26&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;29&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -344,10 +559,10 @@ Programa: Prokofiev, &lt;em&gt;Sinfonia concertante para violoncelo e orquestra,
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMDAiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjI1IiwiZGlzbGlrZXMiOiIwIn0%3D?token=VgFC36oKa2hm1AfRdA_N9twRB1gzYcPCEphFOWYVTAI?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMDAiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjMwIiwiZGlzbGlrZXMiOiIwIn0%3D?token=tguNCIM3vG-IYCvEYqyve81mq8QPTlt_cg9DYNPgGTA?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;25&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;30&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -357,6 +572,35 @@ Programa: Prokofiev, &lt;em&gt;Sinfonia concertante para violoncelo e orquestra,
   <pubDate>Sat, 05 Dec 2026 16:47:25 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">285000 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Prêmio CONCERTO 2026 - Votação do público</title>
+  <link>http://concerto.com.br/node/285004</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Prêmio CONCERTO 2026 - Votação do público&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sab, 05/12/2026 - 12:21&lt;/span&gt;
+
+  &lt;div class="field field--name-field-imagem-do-banner field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem do banner&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-card_PREMIO2026_subhome.jpg" width="307" height="169" alt="" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-link field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Link&lt;/div&gt;
+              &lt;div class="field__item"&gt;/subhomes/premio-concerto-2026-votacao-do-publico&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-banners field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+</description>
+  <pubDate>Sat, 05 Dec 2026 12:21:41 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285004 at http://concerto.com.br</guid>
     </item>
 <item>
   <title>José Carreras completa 80 anos; relembre sua carreira em dez gravações fundamentais</title>
@@ -439,10 +683,10 @@ Para o público brasileiro, um registro de especial interesse é o dueto &lt;em&
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5OTkiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjI5IiwiZGlzbGlrZXMiOiIwIn0%3D?token=xV4islzb-BRpHFfODWlVURZhrtAHEGrTjTqlqya50Zo?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5OTkiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjMyIiwiZGlzbGlrZXMiOiIwIn0%3D?token=1uI1L-7ANwl1ucAixGQ3uNAOeaN9iDeYRK4XgWOrTiQ?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;29&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;32&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -506,10 +750,10 @@ Para o público brasileiro, um registro de especial interesse é o dueto &lt;em&
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5OTUiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjMzIiwiZGlzbGlrZXMiOiIwIn0%3D?token=zwkUyaZwNtV6nReRIjlIOm2Csc7U1BOcYy1VZu4Mixk?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5OTUiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjM4IiwiZGlzbGlrZXMiOiIwIn0%3D?token=g2bmkswC1KWxHSGRspUOsRWnTxX-3LLexKm8niaEyyg?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;33&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;38&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -519,190 +763,6 @@ Para o público brasileiro, um registro de especial interesse é o dueto &lt;em&
   <pubDate>Sat, 05 Dec 2026 01:10:33 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">284995 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>2026_Vermelhos-Ano-Novo_04dez_30dez_FB</title>
-  <link>http://concerto.com.br/node/284992</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;2026_Vermelhos-Ano-Novo_04dez_30dez_FB&lt;/span&gt;
-
-  &lt;div class="field field--name-field-banner field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Banner&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/banner/2026-12/2026_Vermelhos-Ano-Novo_04dez_30dez_FB_0.gif" width="728" height="90" alt="Fullbanner Vermelhos Concertos de Ano Novo Dezembro 2026" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/guilhermelukesic" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Luiza&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sex, 04/12/2026 - 18:07&lt;/span&gt;
-
-  &lt;div class="field field--name-field-banner-link field--type-string field--label-above"&gt;
-    &lt;div class="field__label"&gt;Link&lt;/div&gt;
-              &lt;div class="field__item"&gt;https://www.vermelhos.org.br/teste-2&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-visualizacoes-publicidade field--type-integer field--label-above"&gt;
-    &lt;div class="field__label"&gt;Visualizações&lt;/div&gt;
-              &lt;div class="field__item"&gt;2180&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-cliques-publicidade field--type-integer field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cliques&lt;/div&gt;
-              &lt;div class="field__item"&gt;7&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-controle-banner field--type-list-string field--label-above"&gt;
-    &lt;div class="field__label"&gt;Controle Banner&lt;/div&gt;
-              &lt;div class="field__item"&gt;Nenhuma Opção&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-flag-publicidade field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Não exibir flag de Publicidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Fri, 04 Dec 2026 18:07:10 +0000</pubDate>
-    <dc:creator>Luiza</dc:creator>
-    <guid isPermaLink="false">284992 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Municipal do Rio: renovação de contratos temporários é pedida em projeto; concurso ainda não tem data</title>
-  <link>http://concerto.com.br/noticias/municipal-do-rio-renovacao-de-contratos-temporarios-e-pedida-em-projeto-concurso-ainda-nao</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Municipal do Rio: renovação de contratos temporários é pedida em projeto; concurso ainda não tem data&lt;/span&gt;
-
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;O Theatro Municipal do Rio de Janeiro foi alvo, nessa quarta-feira, 2/12, de um projeto de lei (8576/2026) apresentado pelo deputado estadual Gustavo Tutuca (PP), que propõe a prorrogação dos atuais contratos temporários de artistas e funcionários das áreas técnica e administrativa (que vencem 31 de dezembro de 2026) por mais 12 meses, até dezembro de 2027 (&lt;u&gt;&lt;a href="https://www.ioerj.com.br/portal/modules/conteudoonline/mostra_edicao.php?session=VGtSUk5WRXdUWHBQUlZsMFVWUkplVTFwTURCT2VrbDZURlJyTlZKRVFYUlNhbGt3VGxWV1IwOUVWWHBSYWxFMVRWUmpOVTVxVVhkUFJGa3lUMUU5UFE9PQ==" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;clique aqui para acessar&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;). Os contratos originais foram firmados em julho de 2022 e o esquema temporário vem sendo renovado desde então. &lt;/p&gt;
-&lt;p&gt;A razão? A não realização de concurso público para 123 vagas abertas por aposentadoria, falecimento e saída de funcionários, justificada pela Lei de Recuperação Fiscal de onde o Estado do Rio não sai desde junho de 2017, no mandato de Luiz Fernando Pezão.&lt;/p&gt;
-&lt;p&gt;Em maio de 2025, autorizou-se a realização de novo concurso, que até agora não foi concretizado. Em março de 2026, o Instituto Avalia (empresa de Maringá, no Paraná) foi escolhido em pregão eletrônico para conduzir sua realização. Só em maio de 2026 foi instituída a Comissão Organizadora. A Banca não está definida.&lt;/p&gt;
-&lt;p&gt;Em abril de 2026, divulgou-se o edital – e os salários surpreenderam negativamente. A Revista CONCERTO publicou artigo de Nelson Rubens Kunze (&lt;u&gt;&lt;a href="https://concerto.com.br/textos/opiniao/concurso-publico-do-theatro-municipal-do-rio-de-janeiro-oferece-vagas-por-r-107773" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;clique aqui para acessar&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;) chamando a atenção para os R$ 1.077,73 que constituíam o salário mais baixo. O mais alto? R$ 3.790,43. Buscavam-se, entre as vagas do artístico, 27 bailarinos, 24 músicos e 18 coralistas. Até agora, nenhuma atualização. Nem de datas, nem de valores.&lt;/p&gt;
-&lt;p&gt;A Fundação Theatro Municipal do Rio de Janeiro – essa é a figura jurídica do TMRJ que, apesar do nome, é ligado não ao município, mas à Secretaria Estadual de Cultura e Economia Criativa – teve seu último concurso realizado em 2013. Antigamente chamado de “a joia da coroa” da cultura do Rio, o prédio inaugurado em 1909 vai além de um palco e uma plateia: tem corpos artísticos próprios – orquestra, coro e balé – e a tradição de organismo produtor de cultura, com ênfase na música sinfônica e no balé clássico. E o fato é que o chamado “grande público” não tem, muitas vezes, essa visão completa. Claro que, além dos espetáculos produzidos na casa, é também um espaço de aluguel para eventos de produtores de fora. &lt;/p&gt;
-&lt;p&gt;Desde 2008, a Petrobrás patrocina a temporada artística – a princípio parcialmente, e depois totalmente. Também bancou, em determinados momentos, intervenções de manutenção no edifício histórico. Hoje, o contrato de patrocínio vigente, de R$ 30 milhões para 30 meses, vai até a metade de 2027 – mas, sem artistas, não há temporada. São R$ 5,7 milhões ainda a receber destinados a duas óperas, dois balés e três concertos.&lt;br /&gt;
- &lt;br /&gt;
-A programação de um dos mais importantes teatros do país, hoje em dia, não lembra, nem de longe, a opulência de outros tempos. Artistas de renome internacional praticamente não estão em cena num gênero que, por definição, é internacional, com a presença de grandes talentos. A “reserva de mercado” tem muito mais relação com orçamentos do que com opções conceituais. Há ótimas ideias acontecendo, como o Festival de Ópera que se destina à formação de artistas; mas os títulos carecem de ousadia, circulando quase que apenas pelos mais conhecidos balés e óperas – e tome &lt;em&gt;Lago dos cisnes&lt;/em&gt; e &lt;em&gt;Viúva alegre&lt;/em&gt;, com todo o respeito por Tchaikovski e Lehár. Popularização? Talvez. Resta saber por que pouquíssimos conseguem comprar ingressos. As bilheterias já abrem quase esgotadas, e essa é uma reclamação constante do público.&lt;/p&gt;
-&lt;p&gt;A presidente do Municipal, Clara Paulino, enviou uma nota em resposta ao pedido de entrevista: “A Fundação Teatro Municipal informa que o Projeto de Lei representa uma solução construída em conjunto pelo Governo do Estado, via Secretaria de Estado de Cultura e Economia Criativa, Casa Civil e pela Assembleia Legislativa para garantir a manutenção do calendário cultural, uma vez que a homologação do concurso só deve ocorrer em meados de 2027. Independentemente da tramitação da proposta, o Executivo e as instituições envolvidas já vem trabalhando de forma articulada para assegurar o cumprimento dos contratos de patrocínio e a continuidade do planejamento artístico. A prioridade da Fundação é a entrega de uma programação cultural diversificada e de excelência à população”.&lt;/p&gt;
-&lt;figure role="group" class="caption caption-img"&gt;
-&lt;img alt="Fachada do Theatro Municipal do Rio de Janeiro (Revista CONCERTO)" data-entity-type="file" data-entity-uuid="6cc2c74b-c5b5-4709-b5f6-62003be43c76" src="http://concerto.com.br/sites/default/files/inline-images/w-TMRJ_2026_IMG_8519.jpg" /&gt;
-&lt;figcaption&gt;Fachada do Theatro Municipal do Rio de Janeiro (Revista CONCERTO)&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/user/14503" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Luciana Medeiros&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sex, 04/12/2026 - 17:03&lt;/span&gt;
-
-  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-TMRJ_2026_IMG_8519.jpg" width="900" height="633" alt="Fachada do Theatro Municipal do Rio de Janeiro (Revista CONCERTO)" title="Fachada do Theatro Municipal do Rio de Janeiro (Revista CONCERTO)" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Tags&lt;/div&gt;
-          &lt;div class="field__items"&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1757" hreflang="pt-br"&gt;Theatro Municipal do Rio de Janeiro&lt;/a&gt;&lt;/div&gt;
-              &lt;/div&gt;
-      &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
-    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
-    &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5OTMiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjQyIiwiZGlzbGlrZXMiOiIwIn0%3D?token=iJXv3U3RSiw8s4RFp_QXD89YlXlPoNDM25adwai6Lko?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
-    &lt;/div&gt;
-
-          &lt;span id="like" class="spanLike"&gt;42&lt;/span&gt;
-    &lt;/div&gt;
-
-&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Fri, 04 Dec 2026 17:03:32 +0000</pubDate>
-    <dc:creator>Luciana Medeiros</dc:creator>
-    <guid isPermaLink="false">284993 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Coro Infantil e Coro Juvenil Notas e Vozes </title>
-  <link>http://concerto.com.br/roteiros/coro-infantil-e-coro-juvenil-notas-e-vozes</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Coro Infantil e Coro Juvenil Notas e Vozes &lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qui, 03/12/2026 - 23:22&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Notas e Vozes. Projeto da Ação Social pela Música do Brasil. Anderson Vieira - regente. Participação: Camerata Jovem do Rio de Janeiro e Bruno de Lorenzo - piano. Programa: música brasileira, de concerto, canções populares e temas de ópera e musicais.&lt;br /&gt;
-&lt;br /&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-07T19:00:00Z" class="datetime"&gt;seg, 07/12/2026 - 19:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1382" hreflang="pt-br"&gt;Rio de Janeiro, RJ&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/theatro-municipal-1" hreflang="pt-br"&gt;Theatro Municipal (2361 lugares)&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;Entrada franca.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Thu, 03 Dec 2026 23:22:37 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">284986 at http://concerto.com.br</guid>
     </item>
 
   </channel>
