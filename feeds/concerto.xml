@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="http://concerto.com.br/">
   <channel>
-<lastBuildDate>Sat, 05 Dec 2026 20:40:24 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 03:19:38 +0000</lastBuildDate>
     <title>Concerto (revista) — RSS</title>
     <link>https://concerto.com.br/</link>
     <description/>
@@ -67,10 +67,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjgzMiIsImRpc2xpa2VzIjoiMCJ9?token=al3-DoeJ8ychtEzYm2BrKegXkw8vmO0GJfOgHer9rUs?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjgzMyIsImRpc2xpa2VzIjoiMCJ9?token=M_sGjOQk0Lbl-INV3kuh7zIHxxdGxUjbanK4Iortjxc?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;832&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;833&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -82,11 +82,158 @@
     <guid isPermaLink="false">272981 at http://concerto.com.br</guid>
     </item>
 <item>
+  <title>Prêmio CONCERTO 2026 - Votação do público</title>
+  <link>http://concerto.com.br/noticias/premio-concerto-2026-votacao-do-publico</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Prêmio CONCERTO 2026 - Votação do público&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;img alt="Prêmio CONCERTO 2026" data-entity-type="file" data-entity-uuid="6d0b205a-7192-4135-bc9d-c511ac505cb6" src="http://concerto.com.br/sites/default/files/inline-images/w-logo_abertura_card_2026.jpg" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Participe da votação do público do Prêmio CONCERTO 2026! &lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;(A votação do público ficará aberta até o dia 20 de dezembro de 2026.)&lt;/p&gt;
+&lt;p&gt;&lt;iframe height="1700" loading="lazy" src="https://poll.app.do/embed/premio-concerto-2025-votacao-do-publico" style="display:block;width:100%;max-width:810px;margin:auto;border:3px solid #444;border-radius:6px;"&gt;&lt;/iframe&gt;&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sab, 05/12/2026 - 22:30&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-card_PREMIO2026_subhome_0.jpg" width="307" height="169" alt="Prêmio CONCERTO 2026" title="Prêmio CONCERTO 2026" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Tags&lt;/div&gt;
+          &lt;div class="field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/2063" hreflang="pt-br"&gt;Prêmio CONCERTO&lt;/a&gt;&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/subhomes/premio-concerto-2026-votacao-do-publico" hreflang="pt-br"&gt;Prêmio CONCERTO 2026 - Votação do público&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Habilitado&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMDUiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjEiLCJkaXNsaWtlcyI6IjAifQ%3D%3D?token=ScDwOLbs4K3KrrKNSiN3FgpzGJBNbn7FGoDvpgaE2pY?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;1&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Sat, 05 Dec 2026 22:30:31 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285005 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Rede Metodista doa harpa da Empem para Sinfônica de Piracicaba; resta saber o que será do órgão</title>
+  <link>http://concerto.com.br/textos/rede-metodista-doa-harpa-da-empem-para-sinfonica-de-piracicaba-resta-saber-o-que-sera-do</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Rede Metodista doa harpa da Empem para Sinfônica de Piracicaba; resta saber o que será do órgão&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;Decisão foi tomada após repercussão pública; já o órgão da escola de música, doado pelo pai de Ernst Mahle, está sendo oferecido para venda&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;A Rede Metodista, proprietária do acervo da Escola de Música de Piracicaba Maestro Ernst Mahle (Empem), acabou doando a harpa da instituição para a Orquestra Sinfônica de Piracicaba. O instrumento já estava há anos cedido em regime de comodato para a sinfônica da cidade, mas, com o encerramento das atividades da escola, a Rede Metodista tinha solicitado sua devolução para colocá-lo à venda.&lt;/p&gt;
+&lt;p&gt;Quem primeiro chamou a atenção para a dispersão e perda do acervo da Empem, integralmente doado por Ernst Mahle à Rede Metodista, foi a jornalista Beatriz Vicentini. A Revista CONCERTO, que já vinha acompanhando o desmonte da escola, também questionou a Rede Metodista sobre a venda dos instrumentos do acervo, que em parte teriam sido adquiridos com recursos da Lei Rouanet. &lt;/p&gt;
+&lt;p&gt;A repercussão pública levou a um recuo da Rede Metodista, que por fim doou a harpa para Sinfônica de Piracicaba. A orquestra, que estava realizando uma vaquinha para angariar os R$ 60 mil que estavam sendo cobrados, comemorou a doação e afirma que os cerca de R$ 8 mil captados na ação serão investidos na troca de cordas do instrumento.&lt;/p&gt;
+&lt;p&gt;O único instrumento que ainda resta na Empem é o órgão, doado à escola pelo próprio pai do compositor Ernst Mahle. A Revista CONCERTO apurou que o instrumento estaria sendo oferecido para venda por R$ 200 mil.&lt;/p&gt;
+&lt;p&gt;Não sei se no caso da harpa pesou também uma questão de consciência. Mas quem sabe uma reflexão de ordem moral leve a Rede Metodista a reconhecer, também no caso do órgão, a impropriedade de arrecadar recursos com a venda de um instrumento musical doado pelo pai de Ernst Mahle à escola criada e mantida por seu filho, com o empenho e o engajamento de toda uma vida. O órgão merece um destino tão nobre quanto a própria Empem: uma instituição musical comprometida com a educação, a preservação da memória e a difusão da música clássica!&lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Órgão doado pelo pai de Ernst Mahle à Escola de Música de Piracicaba (Revista CONCERTO)" data-entity-type="file" data-entity-uuid="cf9480b2-2a20-46ef-b425-72094dd8f9e1" src="http://concerto.com.br/sites/default/files/inline-images/w-orgao_Empem_IMG_9314_0.jpg" /&gt;
+&lt;figcaption&gt;Órgão doado pelo pai de Ernst Mahle à Escola de Música de Piracicaba (Revista CONCERTO)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/user/15347" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Nelson Rubens Kunze&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sab, 05/12/2026 - 17:29&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-orgao_Empem_IMG_9314_0.jpg" width="900" height="588" alt="Órgão doado pelo pai de Ernst Mahle à Escola de Música de Piracicaba (Revista CONCERTO)" title="Órgão doado pelo pai de Ernst Mahle à Escola de Música de Piracicaba (Revista CONCERTO)" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Tags&lt;/div&gt;
+          &lt;div class="field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/3082" hreflang="pt-br"&gt;Escola de Música de Piracicaba&lt;/a&gt;&lt;/div&gt;
+          &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/2511" hreflang="pt-br"&gt;Ernst Mahle&lt;/a&gt;&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-concerto-texts field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-curtir-texts field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMDIiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX3RleHRzIiwibGlrZXMiOiIxNyIsImRpc2xpa2VzIjoiMCJ9?token=QS0NpuayJ_uEV96NyViH7Kn7Qfvu9KLzXlrN1Oc3goA?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;17&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Sat, 05 Dec 2026 17:29:00 +0000</pubDate>
+    <dc:creator>Nelson Rubens Kunze</dc:creator>
+    <guid isPermaLink="false">285002 at http://concerto.com.br</guid>
+    <comments>http://concerto.com.br/textos/rede-metodista-doa-harpa-da-empem-para-sinfonica-de-piracicaba-resta-saber-o-que-sera-do#comments</comments>
+    </item>
+<item>
   <title>Osuel fará integral das sinfonias de Beethoven na temporada 2027</title>
   <link>http://concerto.com.br/noticias/reportagem/osuel-fara-integral-das-sinfonias-de-beethoven-na-temporada-2027</link>
   <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Osuel fará integral das sinfonias de Beethoven na temporada 2027&lt;/span&gt;
 
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;Assinatura para pacote de 10 concertos da orquestra de Londrina já está disponível&lt;/strong&gt;&lt;/p&gt;
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;Assinaturas para pacote de 10 concertos da orquestra de Londrina já estão disponíveis&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;A Orquestra Sinfônica da Universidade Estadual de Londrina (Osuel) anunciou a sua Temporada Ouro Verde 2027. Elaborada pelo diretor artístico e regente titular Rossini Parucci, a temporada está divididas nas séries cafeeiras Arábica, Bourbon, Catuaí, Conilon e Sumatra, e terá como eixo central as nove sinfonias de Beethoven, compositor que 2027 será homenageado no mundo inteiro pelos 200 anos de sua morte. Segundo Parucci, “é uma jornada rara e desafiadora, que temos a alegria de compartilhar com a comunidade de Londrina e região”. Os concertos acontecem entre março e outubro no Teatro Ouro Verde.&lt;/p&gt;
 &lt;p&gt;A abertura da temporada acontece nos dias 5 e 6 de março, com a &lt;em&gt;Sinfonia nº 5&lt;/em&gt; e obras de Villa-Lobos e Mozart. Em abril será apresentada a &lt;em&gt;Sinfonia nº 8&lt;/em&gt; acompanhada de Rossini e Villa-Lobos. Maio reunirá as &lt;em&gt;Sinfonias nº 1 e 2&lt;/em&gt; no mesmo programa, além do &lt;em&gt;Concerto para contrabaixo&lt;/em&gt; de Koussewitzky, enquanto junho terá a &lt;em&gt;Sinfonia nº 6&lt;/em&gt; e obras de Rossini e Rachmaninov. &lt;/p&gt;
 &lt;p&gt;A &lt;em&gt;Sinfonia nº 9&lt;/em&gt;, &lt;em&gt;Coral&lt;/em&gt;, será executada nos dias 2 e 3 de julho, com participação do Coro Sinfônico da UEL e com os solistas Melina Peixoto, Bárbara Brasil, Lucas Damasceno e Felipe Santos. Em agosto será a vez da &lt;em&gt;Sinfonia nº 4&lt;/em&gt;, acompanhada de duas composições de Mozart; em setembro, da &lt;em&gt;Sinfonia nº 7&lt;/em&gt; e o &lt;em&gt;Concerto para violoncelo&lt;/em&gt; de Elgar; e, em outubro, encerrando o ciclo, da &lt;em&gt;Sinfonia nº 3&lt;/em&gt;, &lt;em&gt;Eroica&lt;/em&gt;, em apresentação que terá também uma obra de Dittersdorf.&lt;/p&gt;
@@ -197,10 +344,10 @@ Programa: Prokofiev, &lt;em&gt;Sinfonia concertante para violoncelo e orquestra,
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMDAiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjQiLCJkaXNsaWtlcyI6IjAifQ%3D%3D?token=9mm9TXx4Zl6mDCI8gutz71gVq0meSnmlUZ8zCTNPZks?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMDAiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjE0IiwiZGlzbGlrZXMiOiIwIn0%3D?token=5dHDVwfWHCMRYtOGVeVjXba0FuZaThDTHy4N5Ur6ReA?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;4&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;14&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -292,10 +439,10 @@ Para o público brasileiro, um registro de especial interesse é o dueto &lt;em&
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5OTkiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjE5IiwiZGlzbGlrZXMiOiIwIn0%3D?token=lD4apgatiCVxj3tRDTmlYlN7ya7C9kEht4jnmC8l-0s?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5OTkiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjI0IiwiZGlzbGlrZXMiOiIwIn0%3D?token=mxs25OUpSky35RuLSq8G8gAw6Z7NuWEJSAlApYEq7vQ?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;19&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;24&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -359,10 +506,10 @@ Para o público brasileiro, um registro de especial interesse é o dueto &lt;em&
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5OTUiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjIyIiwiZGlzbGlrZXMiOiIwIn0%3D?token=QJxnPxvCsJwAySPzNa5fu5WyNRdTIXigURPO-u8WpiA?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5OTUiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjI3IiwiZGlzbGlrZXMiOiIwIn0%3D?token=Xn3lTKhE75SlACzUv97RflzV_KPSZsc_PoRNlmUVfQw?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;22&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;27&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -394,7 +541,7 @@ Para o público brasileiro, um registro de especial interesse é o dueto &lt;em&
 
   &lt;div class="field field--name-field-visualizacoes-publicidade field--type-integer field--label-above"&gt;
     &lt;div class="field__label"&gt;Visualizações&lt;/div&gt;
-              &lt;div class="field__item"&gt;1158&lt;/div&gt;
+              &lt;div class="field__item"&gt;1501&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-cliques-publicidade field--type-integer field--label-above"&gt;
@@ -478,10 +625,10 @@ A programação de um dos mais importantes teatros do país, hoje em dia, não l
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5OTMiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjMxIiwiZGlzbGlrZXMiOiIwIn0%3D?token=LnUmrA8fFD00Hjquc-EGr4VeP9NQzA2qUyu-n_eN46g?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5OTMiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjM3IiwiZGlzbGlrZXMiOiIwIn0%3D?token=f8RuXmIhpd-gInhXZ9xK9paWn0ZlvgoDI_ed8fXo8So?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;31&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;37&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -556,172 +703,6 @@ A programação de um dos mais importantes teatros do país, hoje em dia, não l
   <pubDate>Thu, 03 Dec 2026 23:22:37 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">284986 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Programação de concertos de Natal; confira uma seleção</title>
-  <link>http://concerto.com.br/noticias/musica-classica/programacao-de-concertos-de-natal-confira-uma-selecao</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Programação de concertos de Natal; confira uma seleção&lt;/span&gt;
-
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;Dezembro traz concertos orquestrais, recitais de música de câmara e apresentações corais natalinas por todo o Brasil; em São Paulo, João Carlos Martins rege a Bachiana Filarmônica Sesi-SP e Ira Levin dirige a Orquestra Eco; programação conta também com o elenco da Companhia de Ópera do Rio Grande do Sul; a Orquestra Sinfônica de Porto Alegre interpreta a &lt;em&gt;Nona sinfonia &lt;/em&gt;de Beethoven.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;No dia 11, o Coral Jovem do Estado realiza o concerto Natal Coral, no Theatro São Pedro. Com Thiago Pinheiro na regência e Juliana Ripke ao piano, o grupo apresenta obras de Juan Céspedes, Matteo Flecha, Louis Lambillotte, Milton Nascimento e Juliana Ripke. Clássicos de Bach e Bruckner integram o programa.&lt;/p&gt;
-&lt;p&gt;A Orquestra Sinfônica da USP e a Orquestra de Câmara da ECA/USP se apresentam sob regência do maestro Ricardo Bologna, que é o diretor artístico dos conjuntos. No dia 13, a Ocam toca, pela manhã, na série de concertos da Fundação Maria Luisa e Oscar Americano, com a participação do Coro Infantil São Carlo Acutis e do Coro da Diocese de Santo Amaro. Antes, dia 5, o grupo se une à Osusp para apresentação no Centro Cultural Camargo Guarnieri, na Cidade Universitária, com outro programa.&lt;/p&gt;
-&lt;p&gt;A Camerata de Cordas do Mozarteum Brasileiro toca no dia 13, no Club Transatlântico, sob regência de Gesiel Vilarubia, com a participação do Coro Infantojuvenil de São Paulo, regido por Regina Kinjo. Participam como solistas, em canções tradicionais de Natal, a soprano Raquel Paulin e a mezzo-soprano Juliana Taino.&lt;/p&gt;
-&lt;p&gt;No dia 15, a Bachiana Filarmônica Sesi-SP faz concerto de Natal no Teatro Santander com o tenor Jean William como solista e sob regência de João Carlos Martins. O programa tem obras de Bach, Shostakovich, Tchaikovsky, Ennio Morricone e um medley especial de temas e canções natalinas. Antes, no dia 7, o maestro rege a orquestra no Teatro Faap.&lt;/p&gt;
-&lt;p&gt;Ainda no dia 15, o elenco da Companhia de Ópera do Rio Grande do Sul apresenta o Especial de Natal, no Palácio da Justiça do Rio Grande do Sul. Dirigidos por Elisa Machado, os cantores interpretam obras sacras e clássicos natalinos.&lt;/p&gt;
-&lt;p&gt;Em Natal, a Orquestra Sinfônica do Rio Grande do Norte toca o concerto A luz que brilha em nós, no dia 16. Linus Lerner rege a orquestra, que convida a soprano Alzeny Nelo, o tenor Cesar Leonardo e os coros Canto do Povo, Corangelis, Paramirins e o Coro Infantil UFRN. O repertório contém o prelúdio do Oratório de Natal, de Saint-Saëns, Jesus, alegria dos homens, de Bach, Abertura Festiva de Shostakovich e outras obras.&lt;/p&gt;
-&lt;p&gt;Os solistas do Coro Sinfônico do Theatro Municipal do Rio de Janeiro realizam o concerto Especial de Natal, dia 17. A regência é de Cyrino Sales.&lt;/p&gt;
-&lt;p&gt;No dia 19, a Orquestra Sinfônica de Porto Alegre e o Coro Sinfônico da Ospa se apresentam no Complexo Cultural Casa da Ospa. Manfredo Schmiedt rege os músicos e os cantores Elisa Machado, Ana Lúcia Benedetti, Giovanni Marquezeli e Andrey Mira em Gloria, de Rutter, e na &lt;em&gt;Sinfonia nº 9&lt;/em&gt;,&lt;em&gt; 'Coral'&lt;/em&gt;, de Beethoven.&lt;/p&gt;
-&lt;p&gt;O maestro Ira Levin rege a Orquestra Eco apresentando nos dias 19 e 20, no Teatro B32, com o programa A celebração definitiva da luz e da alegria do Natal. O repertório é formado pela Sinfonia H 658 de C. Ph. E. Bach. O Moteto &lt;em&gt;Der Geist hilft unsrer Schwachheit auf BWV 226&lt;/em&gt;, as &lt;em&gt;Cantatas BWV 202&lt;/em&gt; e &lt;em&gt;BWV51 &lt;/em&gt;e a &lt;em&gt;Suíte orquestral nº 4 BWV 1069 &lt;/em&gt;de Bach completam o programa.&lt;/p&gt;
-&lt;p&gt;A Orquestra Sinfônica Heliópolis e o Coral Heliópolis tocam no dia 20, no Teatro Baccarelli, em dois horários, um programa de Natal, que fecha sua programação anual. Antes, no dia 6, o grupo também se apresenta, sob regência de Ira Levin.&lt;/p&gt;
-&lt;p&gt;A maestra Giovanna Elias comanda no dia 20, na Igreja Nossa Senhora da Consolação, a SP Chamber Orchestra. O repertório preparado pelo grupo tem &lt;em&gt;Jesus, alegria dos homens BWV 147&lt;/em&gt; de Bach, passagens da &lt;em&gt;Missa da coroação K 317&lt;/em&gt; de Mozart, trechos do &lt;em&gt;Oratório de Natal op. 12 &lt;/em&gt;de Saint-Saëns e obras de César Franck e Händel.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Leia também&lt;br /&gt;
-Notícias&lt;u&gt; &lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/musica-classica/prepare-se-os-destaques-da-semana-da-agenda-de-concertos-e-operas-3" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Prepare-se: os destaques da semana da agenda de concertos e óperas&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/noticias/musica-classica/filarmonica-de-minas-gerais-convida-violinista-elizabeth-fayette" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Filarmônica de Minas Gerais convida a violinista Elizabeth Fayette&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/noticias/musica-classica/orquestra-sinfonica-da-universidade-estadual-de-londrina-toca-obras-de" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Orquestra Sinfônica da Universidade Estadual de Londrina toca obras de Mozart e Mendelssohn&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias&lt;u&gt; &lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/musica-classica/orquestra-filarmonica-catarinense-se-apresenta-na-philharmonie-de-berlim" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Orquestra Filarmônica Catarinense se apresenta na Philharmonie de Berlim&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias&lt;u&gt; &lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/manfredo-schmiedt-deixa-direcao-da-orquestra-sinfonica-de-porto-alegre" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Manfredo Schmiedt deixa direção da Orquestra Sinfônica de Porto Alegre&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Reportagem&lt;/strong&gt; &lt;a href="https://www.concerto.com.br/textos/reportagem/uma-vida-dedicada-musica" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;&lt;u&gt;Uma vida dedicada à música&lt;/u&gt;&lt;/span&gt;&lt;/a&gt;, por Nelson Rubens Kunze&lt;br /&gt;
-&lt;strong&gt;Crítica&lt;span style="color:#7f0000;"&gt;&lt;u&gt; &lt;/u&gt;&lt;/span&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/textos/critica/montagem-de-os-pescadores-de-perolas-molda-clima-de-fantasia-embalar-afetos-dos" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Montagem de ‘Os pescadores de pérolas’ molda clima de fantasia a embalar afetos dos personagens&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;, por Irineu Franco Perpetuo&lt;/p&gt;
-&lt;figure role="group" class="caption caption-img"&gt;
-&lt;img alt="Giovana Elias e SP Chamber orchestra [ Reprodução/ Cecilia Gidali]" data-entity-type="file" data-entity-uuid="9db6490f-d0d6-4b80-bfcd-2d4c14354877" src="http://concerto.com.br/sites/default/files/inline-images/w-eliasgiovana.jpg" /&gt;
-&lt;figcaption&gt;Giovana Elias e SP Chamber orchestra [Reprodução/ Cecilia Gidali]&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qui, 03/12/2026 - 22:02&lt;/span&gt;
-
-  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-eliasgiovana.jpg" width="900" height="599" alt="Giovana Elias e SP Chamber orchestra [Reprodução/ Cecilia Gidali]" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
-    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
-    &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5ODUiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjM4IiwiZGlzbGlrZXMiOiIwIn0%3D?token=5qLvUu-jP6mo-eLDzrAIHxC-AjZraUI3J3oOeegWjQs?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
-    &lt;/div&gt;
-
-          &lt;span id="like" class="spanLike"&gt;38&lt;/span&gt;
-    &lt;/div&gt;
-
-&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Thu, 03 Dec 2026 22:02:23 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">284985 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Carla Cottini, Bruno Ghirardi e Ricardo Ballestero se apresentam no Theatro São Pedro</title>
-  <link>http://concerto.com.br/noticias/musica-classica/carla-cottini-bruno-ghirardi-e-ricardo-ballestero-se-apresentam-no-theatro</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Carla Cottini, Bruno Ghirardi e Ricardo Ballestero se apresentam no Theatro São Pedro&lt;/span&gt;
-
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;No domingo, 6, a soprano Carla Cottini, o clarinetista Bruno Ghirardi e o pianista Ricardo Ballestero integram a temporada de música de câmara do Theatro São Pedro. O grupo interpreta obras de Helza Camêu, Eunice Katunda, Clara Schumann, Francisco Mignone, Gustav Mahler e outros. &lt;/p&gt;
-&lt;p&gt;O conjunto é formado por três músicos de destaque. A soprano ítalo-brasileira Carla Cottini, mestre em ópera pelo conservatório Joaquín Rodrigo, em Valencia, participa como solista em montagens operísticas e concertos, sob a regência de nomes como Marin Alsop, Fabio Mechetti, Alexander Liebreich e Isaac Karabtchevsky. &lt;/p&gt;
-&lt;p&gt;O clarinetista Bruno Ghirardi acumula destaques com concursos nacionais e internacionais. Dentre eles, constam o 7º Prêmio Ernani de Almeida e o segundo lugar na 7ª edição do Concurso Internacional ENKOR. Mestre pela Hochschule für Musik und Tanz Köln, na Alemanha, concilia a carreira de intérprete a atividades pedagógicas. &lt;/p&gt;
-&lt;p&gt;Ricardo Ballestero é um dos representantes do piano colaborativo no Brasil. O pianista direciona suas atividades a acompanhar cantores e instrumentistas, além de participar em concertos orquestrais. Desde 2005, atua como professor na Universidade de São Paulo, onde se graduou antes de dar continuidade aos estudos com Dalton Baldwin e Martin Katz nos Estados Unidos. &lt;/p&gt;
-&lt;p&gt;As pesquisas do pianista sobre a canção brasileira influenciaram a organização do programa. “Além disso, minha paixão do momento, e acho que a da Carla Cottini também, é Helza Camêu. A primeira parte do programa é em torno dela. Teremos peças instrumentais e, depois, outro grupo de canções brasileiras com Eunice Katunda e Lorenzo Fernandez. Eu quis fazer esse entrelaçamento da canção brasileira com a canção alemã. O título é Cantos do mar e do céu, como referência às paisagens.”, conta Ballestero em entrevista à edição de dezembro da Revista CONCERTO [clique &lt;u&gt;&lt;a href="https://concerto.com.br/node/284846"&gt;aqui&lt;/a&gt;&lt;/u&gt;; Acesso exclusivo para assinantes].&lt;/p&gt;
-&lt;p&gt;Peças de Schubert e Mahler integram o programa. Do movimento final &lt;em&gt;Quarta sinfonia&lt;/em&gt; de Mahler, o trio toca o arranjo de &lt;em&gt;Arnon Zimra da canção Wir geniessen die himmlischen Freuden&lt;/em&gt; (&lt;em&gt;Nós desfrutamos das alegrias celestiais&lt;/em&gt;), que retrata a visão de uma criança sobre a felicidade no paraíso. &lt;em&gt;Der hirt auf dem felsen&lt;/em&gt; (&lt;em&gt;O pastor na rocha&lt;/em&gt;), de Schubert, utiliza versos de  Wilhelm Müller para representar a solidão do pastor e a chegada da primavera. &lt;/p&gt;
-&lt;p&gt;Veja &lt;u&gt;&lt;a href="https://concerto.com.br/roteiros/2026-12-06"&gt;&lt;span style="color:#7f0000;"&gt;mais detalhes&lt;/span&gt;&lt;/a&gt;&lt;/u&gt; no Roteiro do Site CONCERTO&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Leia também&lt;br /&gt;
-Notícias&lt;u&gt; &lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/musica-classica/prepare-se-os-destaques-da-semana-da-agenda-de-concertos-e-operas-3" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Prepare-se: os destaques da semana da agenda de concertos e óperas&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/noticias/musica-classica/filarmonica-de-minas-gerais-convida-violinista-elizabeth-fayette" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Filarmônica de Minas Gerais convida a violinista Elizabeth Fayette&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/noticias/musica-classica/orquestra-sinfonica-da-universidade-estadual-de-londrina-toca-obras-de" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Orquestra Sinfônica da Universidade Estadual de Londrina toca obras de Mozart e Mendelssohn&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias&lt;u&gt; &lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/musica-classica/orquestra-filarmonica-catarinense-se-apresenta-na-philharmonie-de-berlim" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Orquestra Filarmônica Catarinense se apresenta na Philharmonie de Berlim&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias&lt;span style="color:#7f0000;"&gt;&lt;u&gt; &lt;/u&gt;&lt;/span&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/manfredo-schmiedt-deixa-direcao-da-orquestra-sinfonica-de-porto-alegre" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Manfredo Schmiedt deixa direção da Orquestra Sinfônica de Porto Alegre&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Reportagem&lt;/strong&gt; &lt;a href="https://www.concerto.com.br/textos/reportagem/uma-vida-dedicada-musica" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;&lt;u&gt;Uma vida dedicada à música&lt;/u&gt;&lt;/span&gt;&lt;/a&gt;, por Nelson Rubens Kunze&lt;br /&gt;
-&lt;strong&gt;Crítica&lt;u&gt; &lt;/u&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/textos/critica/montagem-de-os-pescadores-de-perolas-molda-clima-de-fantasia-embalar-afetos-dos" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Montagem de ‘Os pescadores de pérolas’ molda clima de fantasia a embalar afetos dos personagens&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;, por Irineu Franco Perpetuo&lt;/p&gt;
-&lt;figure role="group" class="caption caption-img"&gt;
-&lt;img alt="Carla Cottini [Reprodução/ Instagram]" data-entity-type="file" data-entity-uuid="37314b51-3e9e-4b54-9604-468591c60803" src="http://concerto.com.br/sites/default/files/inline-images/Captura%20de%20tela%202026-12-03%20190416.png" /&gt;
-&lt;figcaption&gt;Carla Cottini [Reprodução/ Instagram]&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt;
- &lt;/p&gt;
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qui, 03/12/2026 - 21:50&lt;/span&gt;
-
-  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/Captura%20de%20tela%202026-12-03%20190416.png" width="940" height="842" alt="Carla Cottini [Reprodução/ Instagram]" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
-    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
-    &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5ODQiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjUzIiwiZGlzbGlrZXMiOiIwIn0%3D?token=Uno6teQD1l1cj7DmXWLf9hrm0Zm7p-0L-KbyqfsEIow?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
-    &lt;/div&gt;
-
-          &lt;span id="like" class="spanLike"&gt;53&lt;/span&gt;
-    &lt;/div&gt;
-
-&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Thu, 03 Dec 2026 21:50:15 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">284984 at http://concerto.com.br</guid>
     </item>
 
   </channel>
