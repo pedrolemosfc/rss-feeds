@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="http://concerto.com.br/">
   <channel>
-<lastBuildDate>Mon, 07 Dec 2026 15:37:54 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 05:08:23 +0000</lastBuildDate>
     <title>Concerto (revista) — RSS</title>
     <link>https://concerto.com.br/</link>
     <description/>
@@ -67,10 +67,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjgzOSIsImRpc2xpa2VzIjoiMCJ9?token=c5eeUZbjTY26a-6XdOdeKs2sPv23kaKzwilNO2TxDGE?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg0MSIsImRpc2xpa2VzIjoiMCJ9?token=t1gNPvv-0hU9zXTEVW0xriBUk-nbvtDJwkJwQ-4lJbg?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;839&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;841&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -171,10 +171,10 @@ Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/musica-cl
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5OTQiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjkiLCJkaXNsaWtlcyI6IjAifQ%3D%3D?token=7ttvNB_1Ccf9vVrPFL1PI4xf8j4SNVvo2z2XyStNeOk?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5OTQiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjI0IiwiZGlzbGlrZXMiOiIwIn0%3D?token=e4McZtXoW1DQ3G7Z4UWAerMEnn6wcjayHuPsa3WAPEs?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;9&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;24&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -184,6 +184,430 @@ Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/musica-cl
   <pubDate>Mon, 07 Dec 2026 23:06:32 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">284994 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Theatro Municipal do Rio de Janeiro inicia a temporada de 'O quebra-nozes'</title>
+  <link>http://concerto.com.br/noticias/danca/theatro-municipal-do-rio-de-janeiro-inicia-temporada-de-o-quebra-nozes</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Theatro Municipal do Rio de Janeiro inicia a temporada de 'O quebra-nozes'&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;A partir da quinta-feira, 10, o Theatro Municipal do Rio de Janeiro recebe a montagem do balé &lt;em&gt;O quebra-nozes&lt;/em&gt;. Participam o Balé, o Coro Feminino e a Orquestra Sinfônica do Theatro Municipal, sob regência de Felipe Prazeres e direção geral de Hélio Bejani. Apresentações também nos dias 11, 12, 13, 15, 16, 17, 18, 19, 20, 22, 23, 26 e 27.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;O quebra-nozes&lt;/em&gt; é um dos eventos culturais mais aguardados do período natalino. Com música de Tchaikovsky e coreografia de Marius Petipa e Lev Ivanov, o balé adapta a versão de Alexandre Dumas sobre o conto &lt;em&gt;O quebra-nozes e o rei dos ratos&lt;/em&gt;, de E.T.A. Hoffmann.&lt;/p&gt;
+&lt;p&gt;Na véspera de Natal, a família Stahlbaum comemora o Natal quando Clara é presenteada com um quebra-nozes de madeira em formato de soldado, vindo do padrinho Drosselmeyer. Durante a noite, a jovem retorna ao salão da casa e se surpreende ao ver que seu presente ganhou vida e lidera seus soldados contra um exército de roedores.&lt;/p&gt;
+&lt;p&gt;Após vencer o Rei dos Camundongos, o Quebra-Nozes se transforma em um príncipe e conduz a garota pela neve ao Reino dos Doces. Ao chegarem, os protagonistas são recebidos pela Fada Açucarada e por danças representantes de diferentes doces e países. Destacam-se o Pas de deux da fada e a &lt;em&gt;Dança russa (Trepak)&lt;/em&gt;. A jornada pelo mundo mágico chega ao fim, entretanto, quando Clara desperta e percebe que a aventura não passou de um sonho.&lt;/p&gt;
+&lt;p&gt;A popularidade da obra não foi imediata à estreia. Tchaikovsky compôs a peça para a acompanhar as récitas sua ópera &lt;em&gt;Iolanta&lt;/em&gt; e as primeiras apresentações, em 1892, contaram com uma recepção morna. Décadas depois, o balé foi recuperado e adaptado por George Balanchine, com a companhia que se tornaria o New York City Ballet. O sucesso da interpretação levou o balé às transmissões televisivas, contribuindo para a popularização da obra.&lt;/p&gt;
+&lt;p&gt;O maestro Felipe Prazeres recorda ter sido uma das crianças inspiradas por O quebra-nozes. “Essa obra fez parte de minha infância. Lembro-me de, desde muito novo, ir ao Theatro Municipal [do Rio de Janeiro] sonhando com toda essa magia que acontece na dança e na música.” Em 2026, o Theatro Municipal recebe uma das poucas montagens brasileiras que unem a dança e a música ao vivo.&lt;/p&gt;
+&lt;p&gt;Cada ato do balé demanda um tipo de interação entre a orquestra e os bailarinos. No primeiro ato, onde ocorre a festa de Natal no salão, a orquestra tem mais liberdade. Já no segundo, o Reino dos Doces, o virtuosismo técnico dos dançarinos requer precisão dos músicos. “Claro que precisamos delimitar alguns andamentos, mas podemos improvisar um pouco para contar a história toda, que é muito envolvente, com a briga dos ratos contra o exército do quebra-nozes. É uma liberdade que outros balés não têm”, explica o maestro.&lt;/p&gt;
+&lt;p&gt;Veja &lt;a href="https://www.concerto.com.br/roteiros/2026-12-10"&gt;&lt;span style="color:#7f0000;"&gt;&lt;u&gt;mais detalhes &lt;/u&gt;&lt;/span&gt;&lt;/a&gt;no Roteiro do Site CONCERTO&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Leia também&lt;br /&gt;
+Notícias&lt;span style="color:#7f0000;"&gt; &lt;/span&gt;&lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/noticias/musica-classica/premio-concerto-2026-anuncia-finalistas-leitores-podem-votar-pelo-site" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Prêmio CONCERTO 2026 anuncia finalistas; leitores podem votar pelo Site CONCERTO&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
+&lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/musica-classica/prepare-se-os-destaques-da-agenda-de-concertos-operas-e-bales" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Prepare-se: os destaques da agenda de concertos, óperas e balés&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
+&lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/reportagem/violinista-jhony-santos-vence-15-edicao-do-premio-ernani-de-almeida-machado" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Violinista Jhony Santos vence 15 ª edição do Prêmio Ernani de Almeida Machado&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
+&lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/noticias/reportagem/concurso-maria-callas-anuncia-25a-edicao" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Concurso Maria Callas anuncia a 25ª edição&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
+&lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/noticias/opera/orquestra-ouro-preto-lanca-gravacao-da-opera-hilda-furacao" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Orquestra Ouro Preto lança gravação da ópera ‘Hilda Furacão’&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
+&lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/noticias/opera/teatro-colon-e-municipal-de-santiago-anunciam-temporadas-de-operas" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Teatro Colón e Municipal de Santiago anunciam temporadas de óperas&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
+&lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/noticias/reportagem/osuel-fara-integral-das-sinfonias-de-beethoven-na-temporada-2027" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Osuel fará integral das sinfonias de Beethoven na temporada 2027&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
+&lt;strong&gt;Especial &lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/noticias/opera/jose-carreras-completa-80-anos-relembre-sua-carreira-em-dez-gravacoes-fundamentais" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;José Carreras completa 80 anos; relembre sua carreira em dez gravações fundamentais&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
+&lt;strong&gt;Opinião &lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/textos/reportagem/uma-vida-dedicada-musica" hreflang="pt-br" tabindex="-1"&gt;&lt;span style="color:#7f0000;"&gt;Uma vida dedicada à música&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;, por Nelson Rubens Kunze&lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Montagem de 'O quebra-nozes' no Theatro Municipal do Rio de Janeiro em 2025 [Reprodução/ Insragram/ Daniel Ebendinger]" data-entity-type="file" data-entity-uuid="8125a0d6-f9bd-432c-9be4-df8bfcfc4cd2" src="http://concerto.com.br/sites/default/files/inline-images/w-quebranozes.jpg" /&gt;
+&lt;figcaption&gt;Montagem de 'O quebra-nozes' no Theatro Municipal do Rio de Janeiro em 2025 [Reprodução/ Insragram/ Daniel Ebendinger]&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 07/12/2026 - 22:29&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-quebranozes.jpg" width="900" height="714" alt="Montagem de 'O quebra-nozes' no Theatro Municipal do Rio de Janeiro em 2025 [Reprodução/ Insragram/ Daniel Ebendinger]" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/danca" hreflang="pt-br"&gt;Dança&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMjAiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjE1IiwiZGlzbGlrZXMiOiIwIn0%3D?token=VT2fDtT4288-43w1n1qAq6A1CKKMAtl3wMMv-lPYOZw?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;15&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Mon, 07 Dec 2026 22:29:10 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285020 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Ernst Mahle, a Antroposofia e o órgão da Escola de Música de Piracicaba</title>
+  <link>http://concerto.com.br/textos/opiniao/ernst-mahle-antroposofia-e-o-orgao-da-escola-de-musica-de-piracicaba</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Ernst Mahle, a Antroposofia e o órgão da Escola de Música de Piracicaba&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;Por Julio Amstalden&lt;/strong&gt; &lt;em&gt;[organista formado na Escola de Música de Piracicaba, onde também foi aluno de Ernst Mahle]&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Seria minimamente ético se o órgão fosse doado à cidade, mesmo como reparo por tanto estrago e desrespeito; ele seria um monumento de agradecimento à memória de Mahle, sua obra e seu pai&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Recentemente, a Revista CONCERTO publicou um artigo que comunicava que o único instrumento musical que restou na Escola de Música de Piracicaba é o órgão, solitário na antiga Sala de Concertos, a esperar seu destino (&lt;u&gt;&lt;a href="https://www.concerto.com.br/textos/rede-metodista-doa-harpa-da-empem-para-sinfonica-de-piracicaba-resta-saber-o-que-sera-do" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;clique aqui para ler&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;). O fato, além de melancólico, é emblemático e, para que isso seja entendido, vão aqui algumas considerações.&lt;/p&gt;
+&lt;p&gt;O pensamento musical de Mahle sempre foi muito influenciado pela Antroposofia, corrente filosófica fundada em 1913 pelo austríaco Rudolf Steiner, que a definia como “um caminho de conhecimento para guiar o espiritual do ser humano ao espiritual do universo”. Nesse sentido, a Antroposofia tem em Goethe seus fundamentos mais profundos e, Goethe, por sua vez, defendia a unidade do todo, de modo que Arte e Ciência não eram atividades separadas e antagônicas. Além disso, para Goethe, as expressões artísticas não eram meros passatempos, mas sim um instrumento essencial para o conhecimento e desenvolvimento humano.&lt;/p&gt;
+&lt;p&gt;Tudo isso estava presente na vida e na obra de Mahle, cuja casa paterna foi frequentada por Rudolf Steiner, a quem a família apoiava. Dessa forma, é impossível não reconhecer os princípios antroposóficos que existiram nas atividades pedagógicas da Escola de Música de Piracicaba e talvez o mais proeminente deles tenha sido a prática da Música em conjunto, para qual Mahle compôs e arranjou inúmeras peças para diferentes formações (câmara, coro misto, coro de vozes iguais, orquestra infantil, orquestra sinfônica). Sua casa e a Escola tinham muitos brinquedos mecânicos movidos pelo vento ou pela água, construídos por ele mesmo, de modo que eram parte de sua obra.&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;Assim, o que desapareceu com a Escola de Música foi muito mais do que a instituição de ensino e seu acervo.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Assim, o que desapareceu com a Escola de Música foi muito mais do que a instituição de ensino e seu acervo. Foi uma forma de compreender a Cultura, com raízes profundas numa concepção filosófica sofisticada, em grande parte também motivada pelas transformações trazidas pela Revolução Industrial, pela urbanização e pela racionalização do mundo, estudadas também por outros pensadores da cultura, como Weber, Simmel e Walter Benjamin.&lt;/p&gt;
+&lt;p&gt;Com os metodistas, a Escola de Música foi perdendo esse caráter. Foi sendo banalizada e as raízes de sua prática muito provavelmente não eram nem sonhadas. Penso que a substituição do antigo logotipo da Escola é um forte testemunho disso. A figura que ilustra este texto é um antigo programa de concerto, quando do 40º aniversário da instituição. O leitor pode perceber o quilate do programa apresentado, mas vale a pena também observar o logotipo. Ele é uma fusão da fachada do prédio da Sala de Concertos Dr. Ernst Mahle com a fachada do órgão, doado pelo mesmo, pai de Mahle. Entrelaçando tudo, está um trecho de uma composição de Mahle, uma sonatina para violino. Este logotipo, embora todo gráfico, podia ser também "ouvido" e trazia consigo a referência do órgão, um dos instrumentos musicais mais antigos da cultura ocidental, com mais de 2.000 anos de história. E o órgão está todo relacionado com a espiritualidade, cujo repertório carrega consigo os maiores tesouros da produção musical do cristianismo, como as obras de J. S. Bach, por exemplo. Além disso, é simbólico, pois seu som contínuo remete à eternidade e à ideia de sopro (o Espírito). Pura Antroposofia!&lt;/p&gt;
+&lt;p&gt;Os metodistas jogaram fora esse logotipo e o substituíram por outro, banal e inexpressivo: algumas teclas de piano, sem nenhuma personalidade. O órgão não é um instrumento arraigado na cultura brasileira e muita gente, mesmo culta, não o conhece.&lt;/p&gt;
+&lt;p&gt;Ernst Mahle não queria seu nome naquilo que os metodistas transformaram seu trabalho pedagógico (ele verbalizou isso). De fato, não tinha mais nada a ver. Lá pelos idos de 2013, em plena era metodista, eu me espantei com um convite da escola para um “audital de piano e sexofone” (sic). Foi inacreditável, mas sinal claro de que algo irremediável já estava em curso. Eu, pessoalmente, nunca acreditei que a fusão com as escolas metodistas daria resultado.&lt;/p&gt;
+&lt;p&gt;Melancolicamente, o órgão ainda está lá, testemunhando outras eras. Seria minimamente ético se ele também fosse doado à cidade, mesmo como reparo por tanto estrago e desrespeito. Ele seria um monumento de agradecimento à memória de Mahle, sua obra e seu pai.&lt;/p&gt;
+&lt;p&gt;Quanto aos metodistas, acho que podemos parafrasear uma citação que faz referência à sua chegada ao Brasil: “Vieram e destruíram”.&lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Programa do concerto em comemoração aos 40 anos da Escola de Música de Piracicaba (reprodução)" data-entity-type="file" data-entity-uuid="ab0cd89b-2d95-45ce-91cc-1e99019afa78" src="http://concerto.com.br/sites/default/files/inline-images/w-LogotipoEMPEM.jpg" /&gt;
+&lt;figcaption&gt;Programa do concerto em comemoração aos 40 anos da Escola de Música de Piracicaba (reprodução)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 07/12/2026 - 21:58&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-LogotipoEMPEM.jpg" width="900" height="625" alt="Programa do concerto em comemoração aos 40 anos da Escola de Música de Piracicaba (reprodução)" title="Programa do concerto em comemoração aos 40 anos da Escola de Música de Piracicaba (reprodução)" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/opiniao" hreflang="pt-br"&gt;Opinião&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Tags&lt;/div&gt;
+          &lt;div class="field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/3082" hreflang="pt-br"&gt;Escola de Música de Piracicaba&lt;/a&gt;&lt;/div&gt;
+          &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/2511" hreflang="pt-br"&gt;Ernst Mahle&lt;/a&gt;&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-concerto-texts field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-curtir-texts field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMjEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX3RleHRzIiwibGlrZXMiOiIxMCIsImRpc2xpa2VzIjoiMCJ9?token=4eUI8hKOd-IsP8uq36BYZI7rhrk76vwKmC6_hevlU3c?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;10&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Mon, 07 Dec 2026 21:58:15 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285021 at http://concerto.com.br</guid>
+    <comments>http://concerto.com.br/textos/opiniao/ernst-mahle-antroposofia-e-o-orgao-da-escola-de-musica-de-piracicaba#comments</comments>
+    </item>
+<item>
+  <title>Orquestra Sinfônica de Porto Alegre</title>
+  <link>http://concerto.com.br/roteiros/orquestra-sinfonica-de-porto-alegre-410</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Sinfônica de Porto Alegre&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 07/12/2026 - 20:58&lt;/span&gt;
+
+  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
+              &lt;div class="field__item"&gt;Ospa em Conexão com o Interior do Rio Grande do Sul. Sombras e superação. Zoe Zeniodi – regente. Leonardo Hilsdorf – piano. Programa: Schumann – Sinfonia nº 1; e Rachmaninov – Rapsódia sobre um tema de Paganini op. 43. Centro de Convenções.&lt;br /&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Data&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-12T19:00:00Z" class="datetime"&gt;sab, 12/12/2026 - 19:00&lt;/time&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1496" hreflang="pt-br"&gt;Santa Maria, RS&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Local&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/ufsm-universidade-federal-de-santa-maria" hreflang="und"&gt;UFSM - Universidade Federal de Santa Maria&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
+              &lt;div class="field__item"&gt;Entrada franca, retirada de ingressos: https://www.sympla.com.br/evento/ospa-em-conexao-com-o-interior-do-rio-grande-do-sul/3669344?share_id=copiarlink.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Mon, 07 Dec 2026 20:58:03 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285019 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Orquestra Sinfônica de Porto Alegre Jovem</title>
+  <link>http://concerto.com.br/roteiros/orquestra-sinfonica-de-porto-alegre-jovem-3</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Sinfônica de Porto Alegre Jovem&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 07/12/2026 - 20:52&lt;/span&gt;
+
+  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
+              &lt;div class="field__item"&gt;O espírito francês. Romain Garioud - violoncelo e Carol Braga - mezzo soprano. Concerto dedicado a importantes compositores franceses, em concerto que celebra a cultura musical do país e homenageia a Aliança Francesa Porto Alegre. Programa: Saint-Saëns - Danse Macabre e Allegro appassionato; Fauré - Élégie e Après un rêve; e Bizet - Carmen: Habanera e Dança Boêmia.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Data&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-13T11:00:00Z" class="datetime"&gt;dom, 13/12/2026 - 11:00&lt;/time&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1383" hreflang="pt-br"&gt;Porto Alegre, RS&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Local&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/node/207578" hreflang="pt-br"&gt;Complexo Cultural Casa da Ospa - Sala Sinfônica (1100 lugares) e Sala de Recitais (150 lugares)&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
+              &lt;div class="field__item"&gt;Entrada franca.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Mon, 07 Dec 2026 20:52:13 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285018 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>3ª Cantoria de Natal e Encontro de Corais da Capela Mackenzie</title>
+  <link>http://concerto.com.br/roteiros/3a-cantoria-de-natal-e-encontro-de-corais-da-capela-mackenzie</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;3ª Cantoria de Natal e Encontro de Corais da Capela Mackenzie&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 07/12/2026 - 20:27&lt;/span&gt;
+
+  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
+              &lt;div class="field__item"&gt;150 vozes de corais do Instituto Presbiteriano Mackenzie (IPM): Barueri, Brasília, Campinas, Castro, Curitiba, Dourados, Palmas, Recife, Rio de Janeiro e São Paulo, além do Coral Infantil e Macksingers Higienópolis. Programa: tema natalino. Com transmissão ao vivo pelo canal de Youtube: @chcmackenzie. Auditório Ruy Barbosa.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Data&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-10T12:00:00Z" class="datetime"&gt;qui, 10/12/2026 - 12:00&lt;/time&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1380" hreflang="pt-br"&gt;São Paulo, SP&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Local&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/universidade-presbiteriana-mackenzie" hreflang="und"&gt;Universidade Presbiteriana Mackenzie - Auditório Ruy Barbosa (950 lugares),  Auditório da Escola Americana (250 lugares), Auditório Benedito Novaes Garcez (106 lugares) e Capela (90 lugares)&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Entrada franca.&lt;/p&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Mon, 07 Dec 2026 20:27:35 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285017 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Brutalust</title>
+  <link>http://concerto.com.br/roteiros/brutalust</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Brutalust&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 07/12/2026 - 20:20&lt;/span&gt;
+
+  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
+              &lt;div class="field__item"&gt;Improfest 20  – Festival Internacional de Improvisação e Arte Sonora. Maria Guerra Sappho (EUA) - piano e Colin Frank (Canadá) - percussão, compositor, improvisador e artista sonoro. Programa: o duo investiga as fronteiras entre improvisação livre, música experimental e novas tecnologias sonoras. Teatro. &lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Data&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-15T20:00:00Z" class="datetime"&gt;ter, 15/12/2026 - 20:00&lt;/time&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1380" hreflang="pt-br"&gt;São Paulo, SP&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Local&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/sesc-24-de-maio" hreflang="pt-br"&gt;Sesc 24 de Maio (216 lugares)&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
+              &lt;div class="field__item"&gt;R$ 15 a R$ 50. Vendas: https://www.sescsp.org.br/programacao/improfest_brutalust/.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Mon, 07 Dec 2026 20:20:10 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285015 at http://concerto.com.br</guid>
     </item>
 <item>
   <title>Violinista Jhony Santos vence 15 ª edição do Prêmio Ernani de Almeida Machado</title>
@@ -261,10 +685,10 @@ Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/noticias/
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMTMiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjEiLCJkaXNsaWtlcyI6IjAifQ%3D%3D?token=Sqg8K0TnOPNuetLTOBEU6_o9xhAVvq5p7OpK1rxwR80?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMTMiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjIxIiwiZGlzbGlrZXMiOiIwIn0%3D?token=AstF24DPhEYEwZ9kprY54xpmbcIC_3V8G0oxZ9j-ox0?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;1&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;21&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -274,545 +698,6 @@ Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/noticias/
   <pubDate>Mon, 07 Dec 2026 12:19:03 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">285013 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Ensemble Os Músicos de Capella</title>
-  <link>http://concerto.com.br/roteiros/ensemble-os-musicos-de-capella</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Ensemble Os Músicos de Capella&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 07/12/2026 - 11:13&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Os Músicos de Capella celebram o Natal. Luis Otávio Santos - direção musical e violino barroco, Marília Vargas - soprano, Natália Chahin - oboé barroco, Lívia Lanfranchi - traverso, Rafael Cesario - violoncelo barroco e Alessandro Santoro - órgão positivo. Programa: obras de Bach e Vivaldi.&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-20T12:00:00Z" class="datetime"&gt;dom, 20/12/2026 - 12:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1380" hreflang="pt-br"&gt;São Paulo, SP&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/mosteiro-de-s%C3%A3o-bento-5" hreflang="pt-br"&gt;Mosteiro de São Bento (693 lugares) &lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 07 Dec 2026 11:13:09 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285011 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Orquestra Ouro Preto lança gravação da ópera ‘Hilda Furacão’ </title>
-  <link>http://concerto.com.br/noticias/opera/orquestra-ouro-preto-lanca-gravacao-da-opera-hilda-furacao</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Ouro Preto lança gravação da ópera ‘Hilda Furacão’ &lt;/span&gt;
-
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;A Orquestra Ouro Preto lança no dia 11 de dezembro a gravação da ópera &lt;em&gt;Hilda Furacão&lt;/em&gt;, de Tim Rescala, baseada no romance de Roberto Drummond. O álbum estará disponível nas plataformas de streaming com distribuição mundial da Naxos.&lt;/p&gt;
-&lt;p&gt;A obra foi a segunda parceria da orquestra com Rescala – a primeira foi &lt;em&gt;O auto da compadecida&lt;/em&gt;, lançada em disco em 2024. “Ao mesmo tempo em que resgata e celebra uma obra da literatura nacional, a ópera &lt;em&gt;Hilda Furacão&lt;/em&gt; é uma importante contribuição da Orquestra Ouro Preto para a ampliação e a difusão do repertório brasileiro contemporâneo”, escreveu Nelson Rubens Kunze no Site CONCERTO sobre a obra.&lt;/p&gt;
-&lt;p&gt;“Hilda é uma personagem profundamente mineira, mas seus dilemas sobre liberdade, desejo e coragem são universais. A partitura brilhante do Tim Rescala traduziu essa paixão com uma verdade arrebatadora, e o público sentiu isso em cada récita esgotada nos últimos anos. Eternizar esse encontro em disco, com um elenco extraordinário e distribuição internacional da Naxos, permite que a voz da Hilda continue ecoando muito além dos teatros, alcançando ouvintes em qualquer lugar do mundo”, diz o maestro Rodrigo Toffolo, diretor artístico da Orquestra Ouro Preto.&lt;/p&gt;
-&lt;p&gt;O livro de Roberto Drummond conta a história da prostituta Hilda Maia Valentim, famosa em Belo Horizonte nos anos 1960, onde morava no quarto 304 do Maravilhoso Hotel e frequentava os lugares da burguesia belo-horizontina. Como no livro, o libreto da ópera, também escrito por Rescala, faz do narrador um personagem da trama, que conta os acontecimentos, mas também tem um relacionamento com Hilda. &lt;/p&gt;
-&lt;p&gt;Ela, por sua vez, se vê atraída pelo religioso Frei Malthus, que, junto com a conservadora dona Loló, procura banir o Maravilhoso Hotel, em cuja porta os pais de família fazem fila. Paralelamente a isso, o milionário Antônio Luciano quer conquistar Gabriela, que por sua vez é cortejada por Aramel. Também o ambiente político entra em cena, já que Drummond é um jornalista de esquerda e é interrogado pela polícia.&lt;/p&gt;
-&lt;p&gt;O elenco é formado pela mezzo-soprano Carla Rizzi (Hilda), que contracena com o tenor Jabez Lima no papel de Frei Malthus. O time de solistas conta ainda com Fernando Portari, que interpreta o próprio autor Roberto Drummond; Marília Vargas, como Dona Loló Ventura e Madame Janete; Marcelo Coutinho, como Nelson Sarmento; e Johnny França, como Aramel. A gravação tem participação da cantora e atriz Bianca Manicongo, e de um coro de 24 vozes, preparado por Marília Vargas.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;Leia também&lt;br /&gt;
-Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/musica-classica/premio-concerto-2026-anuncia-finalistas-leitores-podem-votar-pelo-site" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Prêmio CONCERTO 2026 anuncia finalistas; leitores podem votar pelo Site CONCERTO&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/reportagem/concurso-maria-callas-anuncia-25a-edicao" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Concurso Maria Callas anuncia a 25ª edição&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/musica-classica/orquestra-furiosa-portatil-celebra-cristovao-bastos-e-radames-gnatalli" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Orquestra Furiosa Portátil celebra Cristóvão Bastos e Radamés Gnatalli&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/opera/teatro-colon-e-municipal-de-santiago-anunciam-temporadas-de-operas" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Teatro Colón e Municipal de Santiago anunciam temporadas de óperas&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/reportagem/osuel-fara-integral-das-sinfonias-de-beethoven-na-temporada-2027" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Osuel fará integral das sinfonias de Beethoven na temporada 2027&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Especial &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/opera/jose-carreras-completa-80-anos-relembre-sua-carreira-em-dez-gravacoes-fundamentais" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;José Carreras completa 80 anos; relembre sua carreira em dez gravações fundamentais&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Opinião &lt;/strong&gt;&lt;a href="https://concerto.com.br/textos/reportagem/uma-vida-dedicada-musica" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Uma vida dedicada à música&lt;/span&gt;&lt;/a&gt;, por Nelson Rubens Kunze&lt;/p&gt;
-&lt;hr /&gt;
-&lt;figure role="group" class="caption caption-img"&gt;
-&lt;img alt="Cena da ópera Hilda Furacão, de Tim Rescala [Divulgação/Rapha Garcia]" data-entity-type="file" data-entity-uuid="6f1f43b2-6603-4633-bb38-12a6db6679d9" src="http://concerto.com.br/sites/default/files/inline-images/w-HildaFuracao_%40raphagarcia_0_0.jpg" /&gt;
-&lt;figcaption&gt;Cena da ópera Hilda Furacão, de Tim Rescala [Divulgação/Rapha Garcia]&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 07/12/2026 - 02:02&lt;/span&gt;
-
-  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-HildaFuracao_%40raphagarcia_0_0.jpg" width="900" height="600" alt="Cena da ópera Hilda Furacão, de Tim Rescala [Divulgação/Rapha Garcia]" title="Cena da ópera Hilda Furacão, de Tim Rescala [Divulgação/Rapha Garcia]" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/opera" hreflang="pt-br"&gt;Ópera&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
-    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
-    &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMTAiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjE5IiwiZGlzbGlrZXMiOiIwIn0%3D?token=7iuUw-ThMc9-vrcoOxodOE_9kAsEG2RvQunoPLmYS4Q?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
-    &lt;/div&gt;
-
-          &lt;span id="like" class="spanLike"&gt;19&lt;/span&gt;
-    &lt;/div&gt;
-
-&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 07 Dec 2026 02:02:35 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285010 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Teatro Colón e Municipal de Santiago lançam temporadas de óperas</title>
-  <link>http://concerto.com.br/noticias/opera/teatro-colon-e-municipal-de-santiago-lancam-temporadas-de-operas</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Teatro Colón e Municipal de Santiago lançam temporadas de óperas&lt;/span&gt;
-
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;O Teatro Colón, de Buenos Aires, e o Teatro Municipal de Santiago acabam de lançar suas temporadas de ópera de 2027. Na Argentina, os destaques são &lt;em&gt;Jenufa&lt;/em&gt;, de Janácek, e &lt;em&gt;Boris Godunov&lt;/em&gt;, de Mussorgsky; no Chile, &lt;em&gt;Tristão e Isolda&lt;/em&gt;, de Wagner.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Jenufa&lt;/em&gt; abre o ano do Teatro Colón em março, com direção musical de Philippe Auguin e direção cênica de Jiří Heřman, em uma nova produção criada em parceria com a Ópera de Brno e o Teatro Nacional de Tóquio. No elenco, estão nomes como as sopranos Kateřina Kněžíková e Lana Kos e os tenores Peter Berger e Brandon Jovanovich.&lt;/p&gt;
-&lt;p&gt;Em maio, sobe ao palco &lt;em&gt;Rigoletto&lt;/em&gt;, de Verdi, em produção da Ópera de Atlanta. Evelino Pidò rege e Marcelo Ayub assina a direção cênica. Os barítonos Franco Vassallo, Leonardo López Linares, as sopranos Giuliana Gianfaldoni e Constanza Díaz Falú e os tenores Stephen Costello e Filip Filipovic se dividem entre as récitas.&lt;/p&gt;
-&lt;p&gt;Emilio Sagi assina, em junho/julho, uma nova produção de &lt;em&gt;Così fan tutte&lt;/em&gt;, de Mozart, com direção musical de Leonardi Sini. A mezzo soprano brasileira Josy Santos divide com Francesca Di Sauro o papel de Dorabella, em um elenco que tem ainda a soprano Elizaveta Shuvalova, o tenor Santiago Ballerini e o barítono Alessandro Corbelli.&lt;/p&gt;
-&lt;p&gt;Entre agosto e setembro, o Colón encena uma nova produção de &lt;em&gt;Boris Godunov&lt;/em&gt;, com direção de Hugo de Ana e regência de Alejo Pérez. Os baixos Dmitry Ulyanov e Alexey Tikhomirov interpretam o papel-título da ópera de Mussorgsky.&lt;/p&gt;
-&lt;p&gt;A produção de Laurent Pelly para a &lt;em&gt;A filha do regimento&lt;/em&gt;, de Donizetti, criada para a Ópera de Viena, o Covent Garden de Londres e o Metropolitan de Nova York é o destaque de setembro. No elenco, a soprano Jessica Pratt e o tenor Lawrence Brownlee.&lt;/p&gt;
-&lt;p&gt;Em outubro, estreia &lt;em&gt;Tosca&lt;/em&gt;, de Puccini, em coprodução com o Teatro San Carlo de Nápoles. Stefano Ranzani rege e Leo Muscato dirige; no elenco, a soprano Carmen Giannatasio, o tenor Arturo Chacón Cruz e o barítono Fabián Veloz.&lt;/p&gt;
-&lt;p&gt;Uma versão em concerto de &lt;em&gt;Lohengrin&lt;/em&gt;, de Wagner, encerra a temporada lírica em dezembro, com o tenor Christopher Sokolowski no papel-título, a soprano Christina Nilsson como Elsa e o maestro Alejo Pérez na regência.&lt;/p&gt;
-&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Santiago&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;Em Santiago, &lt;em&gt;Tristão e Isolda&lt;/em&gt;, em coprodução com o Teatro Regio de Torino, abre a temporada, em abril. Paolo Bortolameolli rege, Pablo Larraín dirige e Brenden Gunnell e Sara Jakubiak interpretam os dois papéis-título. &lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Tosca&lt;/em&gt; vem em seguida, em maio/junho, com as sopranos Vanessa Goikoetxea e Iwona Sobotka, os tenores Sergy Romanovsky e Antonio Gandía e os barítonos Nikoloz Lagvilava e Dalibor Jenis. Renato Palumbo rege e Francisco Krebs dirige.&lt;/p&gt;
-&lt;p&gt;Em julho, Verónica Villaarroel encena &lt;em&gt;O morcego&lt;/em&gt;, de Strauss Jr., com regência de Christian Lorca. Um dos destaques do elenco é a mezzo brasileira Monique Galvão, que interpreta o papel do Príncipe Orlofsky. Elenco tem ainda Laura Pisani, Ramiro Maturana, Annya Pinto, Vanessa Rojas e Kresley Figueroa.&lt;/p&gt;
-&lt;p&gt;Leonardo Sini rege, em agosto, uma nova produção de &lt;em&gt;Aida&lt;/em&gt;, de Verdi, em parceria com o Teatro de la Maestranza, de Sevilha, entre outras instituições. Caterina Marchesini e Oksana Sekerina interpretam Aida; Marcelo Puente e Eduardo Niave, Radamés; Siphokazi Molteno e Karla Pineda, Amneris; e Zhengzhong Zhou e Stephen Gaertner, Amonasro. Direção cênica de Paco Azorín.&lt;/p&gt;
-&lt;p&gt;Coprodução com o Teatro Mayor Julio Mario Santo Domingo de Bogotá, &lt;em&gt;Fidelio&lt;/em&gt; sobe ao palco em outubro, com direção musical de Paolo Bortolameolli e direção cênica de Pedro Salazar. Pauliina Linnosaari, Alec Carlson, Peixin Chen, Mateusz Lugowski, Camila Guggiana, Nicolás Noguchi e Matías Moncada estão no elenco.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;O caso Makropulos&lt;/em&gt;, de Janácek, fecha o ano, em novembro, em produção de Esteban Muñoz com Ingela Brimberg, Thomas Kinch, Önay Köse, Ricardo Seguel e Mikeldi Atxalandabaso no elenco. Regência de Paolo Bortolameolli.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;Leia também&lt;br /&gt;
-Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/musica-classica/premio-concerto-2026-anuncia-finalistas-leitores-podem-votar-pelo-site" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Prêmio CONCERTO 2026 anuncia finalistas; leitores podem votar pelo Site CONCERTO&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/reportagem/concurso-maria-callas-anuncia-25a-edicao" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Concurso Maria Callas anuncia a 25ª edição&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/musica-classica/orquestra-furiosa-portatil-celebra-cristovao-bastos-e-radames-gnatalli" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Orquestra Furiosa Portátil celebra Cristóvão Bastos e Radamés Gnatalli&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/opera/orquestra-ouro-preto-lanca-gravacao-da-opera-hilda-furacao" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Orquestra Ouro Preto lança gravação da ópera ‘Hilda Furacão’&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/reportagem/osuel-fara-integral-das-sinfonias-de-beethoven-na-temporada-2027" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Osuel fará integral das sinfonias de Beethoven na temporada 2027&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Especial &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/opera/jose-carreras-completa-80-anos-relembre-sua-carreira-em-dez-gravacoes-fundamentais" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;José Carreras completa 80 anos; relembre sua carreira em dez gravações fundamentais&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Opinião &lt;/strong&gt;&lt;a href="https://concerto.com.br/textos/reportagem/uma-vida-dedicada-musica" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Uma vida dedicada à música&lt;/span&gt;&lt;/a&gt;, por Nelson Rubens Kunze&lt;/p&gt;
-&lt;hr /&gt;
-&lt;figure role="group" class="caption caption-img"&gt;
-&lt;img alt="Teatro Colón de Buenos Aires [Divulgação]" data-entity-type="file" data-entity-uuid="81668d1b-c0a9-4f0e-b962-09ad288e375d" src="http://concerto.com.br/sites/default/files/inline-images/0-teatro-colon_exterior_001.jpg" /&gt;
-&lt;figcaption&gt;Teatro Colón de Buenos Aires [Divulgação]&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 07/12/2026 - 01:59&lt;/span&gt;
-
-  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/0-teatro-colon_exterior_001_0.jpg" width="900" height="506" alt="Teatro Colón de Buenos Aires [Divulgação]" title="Teatro Colón de Buenos Aires [Divulgação]" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/opera" hreflang="pt-br"&gt;Ópera&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
-    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
-    &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMDkiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjI4IiwiZGlzbGlrZXMiOiIwIn0%3D?token=uossGUvK6eHbxnsfMVrwxBb1RshndV_QaPVFqA6JKPA?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
-    &lt;/div&gt;
-
-          &lt;span id="like" class="spanLike"&gt;28&lt;/span&gt;
-    &lt;/div&gt;
-
-&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 07 Dec 2026 01:59:40 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285009 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Orquestra Furiosa Portátil celebra Cristóvão Bastos e Radamés Gnatalli</title>
-  <link>http://concerto.com.br/noticias/musica-classica/orquestra-furiosa-portatil-celebra-cristovao-bastos-e-radames-gnatalli</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Furiosa Portátil celebra Cristóvão Bastos e Radamés Gnatalli&lt;/span&gt;
-
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;A Orquestra Furiosa Portátil celebra, no dia 8, no Teatro Carlos Gomes, os 80 anos de Cristóvão Bastos, que participa da apresentação ao lado do cantor Renato Braz, da cantora Amelia Rabello e do clarinetista Nailor Proveta. A regência é de Pedro Aragão. &lt;/p&gt;
-&lt;p&gt;Compositor, arranjador e pianista, Bastos é um dos maiores nomes da música popular brasileira. Tem parcerias com nomes como Chico Buarque, Paulo César Pinheiro, Aldir Blanc, Paulinho da Viola e Elton Medeiros, e é autor de clássicos da canção brasileira, como &lt;em&gt;Todo o sentimento&lt;/em&gt; e &lt;em&gt;Resposta ao tempo&lt;/em&gt;. &lt;/p&gt;
-&lt;p&gt;A Orquestra Furiosa Portátil volta ao palco no dia 12, na Sala Cecília Meireles, para um concerto inteiramente dedicado à música de Radamés Gnatalli, figura central na música brasileira no século XX, com uma atuação intensa por mais de 50 anos, da década de 1930 até a década de 1980.  &lt;/p&gt;
-&lt;p&gt;A Casa do Choro, da qual a orquestra faz parte, hospeda o Acervo Radamés Gnattali desde 2023. Alguns arranjos da apresentação vêm do acervo, e não são tocados desde o tempo da Rádio Nacional (músicas como &lt;em&gt;Fumaça do meu cachimbo&lt;/em&gt; e &lt;em&gt;Choro sofisticado&lt;/em&gt;, por exemplo). O repertório traz também arranjos criados ou adaptados por músicos da Casa do Choro especialmente para a Orquestra Portátil. &lt;/p&gt;
-&lt;p&gt;Veja &lt;a href="https://concerto.com.br/resultado-da-busca?keys=FURIOSA+PORT%C3%81TIL&amp;type=3" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;mais detalhes&lt;/span&gt;&lt;/a&gt; no Roteiro do Site CONCERTO&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;Leia também&lt;br /&gt;
-Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/musica-classica/premio-concerto-2026-anuncia-finalistas-leitores-podem-votar-pelo-site" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Prêmio CONCERTO 2026 anuncia finalistas; leitores podem votar pelo Site CONCERTO&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/reportagem/concurso-maria-callas-anuncia-25a-edicao" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Concurso Maria Callas anuncia a 25ª edição&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/opera/orquestra-ouro-preto-lanca-gravacao-da-opera-hilda-furacao" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Orquestra Ouro Preto lança gravação da ópera ‘Hilda Furacão’&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/opera/teatro-colon-e-municipal-de-santiago-anunciam-temporadas-de-operas" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Teatro Colón e Municipal de Santiago anunciam temporadas de óperas&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/reportagem/osuel-fara-integral-das-sinfonias-de-beethoven-na-temporada-2027" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Osuel fará integral das sinfonias de Beethoven na temporada 2027&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Especial &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/opera/jose-carreras-completa-80-anos-relembre-sua-carreira-em-dez-gravacoes-fundamentais" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;José Carreras completa 80 anos; relembre sua carreira em dez gravações fundamentais&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Opinião &lt;/strong&gt;&lt;a href="https://concerto.com.br/textos/reportagem/uma-vida-dedicada-musica" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Uma vida dedicada à música&lt;/span&gt;&lt;/a&gt;, por Nelson Rubens Kunze&lt;/p&gt;
-&lt;hr /&gt;
-&lt;figure role="group" class="caption caption-img"&gt;
-&lt;img alt="A Orquestra Furiosa Portátil e Paulo Aragão [Divulgação]" data-entity-type="file" data-entity-uuid="34e3b469-b77d-48a0-8a16-02e2d2d560a0" src="http://concerto.com.br/sites/default/files/inline-images/w-FuriosaPortatil_PauloAragao_div_0_1.jpg" /&gt;
-&lt;figcaption&gt;A Orquestra Furiosa Portátil e Paulo Aragão [Divulgação]&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 07/12/2026 - 01:57&lt;/span&gt;
-
-  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-FuriosaPortatil_PauloAragao_div_0_1.jpg" width="900" height="600" alt="A Orquestra Furiosa Portátil e Paulo Aragão [Divulgação]" title="A Orquestra Furiosa Portátil e Paulo Aragão [Divulgação]" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
-    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
-    &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMDgiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjE3IiwiZGlzbGlrZXMiOiIwIn0%3D?token=D_9DV13LQvKcErJoIq1KiAS3PHvg80sqaM3Q18phFSU?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
-    &lt;/div&gt;
-
-          &lt;span id="like" class="spanLike"&gt;17&lt;/span&gt;
-    &lt;/div&gt;
-
-&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 07 Dec 2026 01:57:14 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285008 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Concurso Maria Callas anuncia a 25ª edição</title>
-  <link>http://concerto.com.br/noticias/reportagem/concurso-maria-callas-anuncia-25a-edicao</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Concurso Maria Callas anuncia a 25ª edição&lt;/span&gt;
-
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;Criado e dirigido por Paulo Abrão Esper, certame acontece em março&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;O Festival Callas – Concurso Brasileiro de Canto Maria Callas realizará sua 25ª edição entre os dias 7 e 15 de março de 2027. A programação terá início em São Paulo, no Teatro Sérgio Cardoso, e seguirá para Jacareí antes de retornar à capital paulista para o concerto de premiação. Todas as atividades serão gratuitas. A iniciativa é uma realização da Secretaria da Cultura, Economia e Indústria Criativas e do Governo do Estado de São Paulo, com gestão e produção da APAA.&lt;/p&gt;
-&lt;p&gt;A edição de 2027 coincide com os cinquenta anos da morte da soprano Maria Callas (1923-1977), homenageada pela competição criada em 1993 pelo tenor Paulo Abrão Esper e pela pianista Cidinha Rasetti. Segundo a organização, o concurso recebeu mais de 177 inscrições provenientes de 14 países e de 13 estados brasileiros.&lt;/p&gt;
-&lt;p&gt;A abertura do festival está marcada para o dia 7 de março, às 17h, na Sala Nydia Licia do Teatro Sérgio Cardoso. Nos dias 8 e 9 de março, a Sala Paschoal Carlos Magno recebe as semifinais do concurso. A final será realizada em 10 de março, na Sala Mário Lago, em Jacareí.&lt;/p&gt;
-&lt;p&gt;O recital de premiação acontecerá no dia 12 de março, no Teatro Suassuna, também em Jacareí. Encerrando a programação, o festival promove em 15 de março um concerto de premiação com artistas convidados na Sala São Paulo.&lt;/p&gt;
-&lt;p&gt;“Em 2027, ano em que se completam cinco décadas da partida de Maria Callas, teremos uma programação mais que especial para o festival que leva o seu nome há 25 edições. Ela foi uma grande soprano, e honramos sua memória toda vez que impulsionamos novos talentos do canto. O Festival Callas representa exatamente isso: valorizar e apoiar o desenvolvimento de novas vozes, garantindo o futuro dessa arte tão encantadora e emocionante”, afirmou Marilia Marton, secretária da Cultura, Economia e Indústria Criativas do Estado de São Paulo.&lt;/p&gt;
-&lt;p&gt;Realizado tradicionalmente entre São Paulo e Jacareí, o Concurso Brasileiro de Canto Maria Callas é considerado uma das principais competições de canto lírico da América Latina. Ao longo de sua trajetória, o certame premiou jovens talentos de diferentes nacionalidades e contribuiu para a formação e projeção de novos artistas do cenário operístico.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;Leia também&lt;br /&gt;
-Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/musica-classica/premio-concerto-2026-anuncia-finalistas-leitores-podem-votar-pelo-site" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Prêmio CONCERTO 2026 anuncia finalistas; leitores podem votar pelo Site CONCERTO&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/musica-classica/orquestra-furiosa-portatil-celebra-cristovao-bastos-e-radames-gnatalli" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Orquestra Furiosa Portátil celebra Cristóvão Bastos e Radamés Gnatalli&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/opera/orquestra-ouro-preto-lanca-gravacao-da-opera-hilda-furacao" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Orquestra Ouro Preto lança gravação da ópera ‘Hilda Furacão’&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/opera/teatro-colon-e-municipal-de-santiago-anunciam-temporadas-de-operas" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Teatro Colón e Municipal de Santiago anunciam temporadas de óperas&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/reportagem/osuel-fara-integral-das-sinfonias-de-beethoven-na-temporada-2027" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Osuel fará integral das sinfonias de Beethoven na temporada 2027&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Especial &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/opera/jose-carreras-completa-80-anos-relembre-sua-carreira-em-dez-gravacoes-fundamentais" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;José Carreras completa 80 anos; relembre sua carreira em dez gravações fundamentais&lt;/span&gt;&lt;/a&gt;&lt;br /&gt;
-&lt;strong&gt;Opinião &lt;/strong&gt;&lt;a href="https://concerto.com.br/textos/reportagem/uma-vida-dedicada-musica" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Uma vida dedicada à música&lt;/span&gt;&lt;/a&gt;, por Nelson Rubens Kunze&lt;/p&gt;
-&lt;hr /&gt;
-&lt;figure role="group" class="caption caption-img"&gt;
-&lt;img alt="Festival Callas acontece em março" data-entity-type="file" data-entity-uuid="a6538c4b-8cb5-4978-a8a2-169ed12894e7" src="http://concerto.com.br/sites/default/files/inline-images/w-MariaCallas.jpg" /&gt;
-&lt;figcaption&gt;Festival Callas acontece em março&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;dom, 06/12/2026 - 14:07&lt;/span&gt;
-
-  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-MariaCallas.jpg" width="900" height="550" alt="25º Concurso Maria Callas " title="25º Concurso Maria Callas " typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/reportagem" hreflang="pt-br"&gt;Reportagem&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Tags&lt;/div&gt;
-          &lt;div class="field__items"&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1828" hreflang="pt-br"&gt;Concurso Maria Callas&lt;/a&gt;&lt;/div&gt;
-              &lt;/div&gt;
-      &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
-    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
-    &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMDciLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjI4IiwiZGlzbGlrZXMiOiIwIn0%3D?token=ORAOIlPk4O-rgVLYyrZ0ovQdKZ2LtZYMpkrnrazekpI?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
-    &lt;/div&gt;
-
-          &lt;span id="like" class="spanLike"&gt;28&lt;/span&gt;
-    &lt;/div&gt;
-
-&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Sun, 06 Dec 2026 14:07:04 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285007 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Prêmio CONCERTO 2026 anuncia finalistas; leitores podem votar pelo Site CONCERTO</title>
-  <link>http://concerto.com.br/noticias/musica-classica/premio-concerto-2026-anuncia-finalistas-leitores-podem-votar-pelo-site</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Prêmio CONCERTO 2026 anuncia finalistas; leitores podem votar pelo Site CONCERTO&lt;/span&gt;
-
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;Votação abrange 21 destaques de 2026 nas áreas da música clássica e da ópera; vencedores serão anunciados na edição especial de janeiro-fevereiro da Revista CONCERTO&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;O Prêmio CONCERTO de Música Clássica e Ópera apresenta os finalistas de sua 15ª edição. Ao todo, vinte e um artistas, instituições, concertos, óperas e registros fonográficos concorrem nas sete categorias.&lt;/p&gt;
-&lt;p&gt;O júri especializado votará o prêmio da crítica, que será revelado na edição de janeiro-fevereiro da Revista CONCERTO. Como nos últimos anos, acontece também a votação do público, que já está aberta (&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/premio-concerto-2026-votacao-do-publico" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;clique aqui para votar&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;).&lt;/p&gt;
-&lt;p&gt;O Prêmio CONCERTO tem sete categorias: Grande Prêmio, Prêmio Lauro Machado Coelho de Ópera, Música Orquestral, Música de Câmara/Recital/Coral, Jovem Talento, Inovação e CD/DVD/Livro.&lt;/p&gt;
-&lt;p&gt;Os finalistas foram escolhidos em votação realizada na última semana por um júri composto por sete atuantes jornalistas e críticos musicais do país: Amanda Queirós, Irineu Franco Perpetuo, João Luiz Sampaio, João Marcos Coelho, Márvio dos Anjos, Nelson Rubens Kunze e Sidney Molina.&lt;/p&gt;
-&lt;p&gt;A votação do público ficará aberta até a meia-noite do domingo dia 20 de dezembro. Basta acessar o link (&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/premio-concerto-2026-votacao-do-publico" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;clique aqui para votar&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;), escolher um vencedor em cada uma das categorias e clicar no botão enviar. O sistema impede que uma mesma pessoa vote mais de uma vez.&lt;/p&gt;
-&lt;p&gt;Conheça abaixo os finalistas do Prêmio CONCERTO 2026 (em ordem alfabética). Escolha seus preferidos e vote! (&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/premio-concerto-2026-votacao-do-publico" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;Clique aqui para votar&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;.)&lt;/p&gt;
-&lt;p&gt;&lt;u&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Grande Prêmio CONCERTO 2026&lt;/strong&gt;&lt;/span&gt;&lt;/u&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Coral Paulistano&lt;/strong&gt; [Pelos 90 anos] [TMSP]&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Jocy de Oliveira&lt;/strong&gt;, compositora&lt;br /&gt;
-[Aos 90 anos, pelas realizações de uma vida dedicada à música]&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tucca Concertos Internacionais &lt;/strong&gt;[Pela temporada 2026]&lt;/p&gt;
-&lt;p&gt;&lt;u&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Prêmio CONCERTO 2026 Lauro Machado Coelho de Ópera&lt;/strong&gt;&lt;/span&gt;&lt;/u&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;em&gt;Don Carlo&lt;/em&gt;, de Giuseppe Verdi&lt;/strong&gt; &lt;br /&gt;
-Roberto Minczuk / Caetano Vilela&lt;br /&gt;
-[Theatro Municipal de São Paulo]&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;em&gt;Don Pasquale&lt;/em&gt;, de Gaetano Donizetti&lt;/strong&gt; &lt;br /&gt;
-Ira Levin / Livia Sabag&lt;br /&gt;
-[Theatro São Pedro, SP]&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;em&gt;Salvator Rosa&lt;/em&gt;, de Carlos Gomes&lt;/strong&gt; &lt;br /&gt;
-Luiz Fernando Malheiro / Julianna Santos&lt;br /&gt;
-[Festival Amazonas de Ópera, Theatro Municipal do Rio de Janeiro]&lt;/p&gt;
-&lt;p&gt;&lt;u&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Prêmio CONCERTO 2026 Música orquestral&lt;/strong&gt;&lt;/span&gt;&lt;/u&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Filarmônica de Berlim, Kirill Petrenko&lt;/strong&gt;&lt;br /&gt;
-Brahms (com Víkingur Ólafsson), Strauss, Elgar e Tchaikovsky&lt;br /&gt;
-[Tucca]&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Orchestre Champs-Elysées, Philippe Herreweghe&lt;/strong&gt; &lt;br /&gt;
-Schubert e Beethoven&lt;br /&gt;
-[Dellarte, Tucca]&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Osesp, Coro da Osesp e Coro Acadêmico, Thierry Fischer, Ricardo Bologna e Wagner Polistchuk &lt;/strong&gt;&lt;br /&gt;
-Stockhausen e Beethoven&lt;br /&gt;
-[Fundação Osesp]&lt;/p&gt;
-&lt;p&gt;&lt;u&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Prêmio CONCERTO 2026 Música de câmara / Recital / Coral&lt;/strong&gt;&lt;/span&gt;&lt;/u&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;András Schiff, piano (com Guido Sant’Anna, violino)&lt;/strong&gt;&lt;br /&gt;
-Bach, Haydn, Schubert e Beethoven&lt;br /&gt;
-[Cultura Artística]&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Katia e Marielle Labèque&lt;/strong&gt;&lt;br /&gt;
-Fanny Mendelssohn, Jäell, Bacewicz, Gebru, Riesman e outros&lt;br /&gt;
-[Dellarte, Cultura Artística]&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;São Paulo Chamber Soloists e Paulo Szot&lt;/strong&gt;&lt;br /&gt;
-Clarice Assad, Gabriela Ortiz, Samuel Barber e Gerald Finzi&lt;br /&gt;
-[São Paulo Chamber Soloists]&lt;/p&gt;
-&lt;p&gt;&lt;u&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Prêmio CONCERTO 2026 Jovem talento&lt;/strong&gt;&lt;/span&gt;&lt;/u&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Giovanna Elias&lt;/strong&gt; (regente)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Júlia Abdalla&lt;/strong&gt; (flauta)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Lorena Pires&lt;/strong&gt; (soprano)&lt;/p&gt;
-&lt;p&gt;&lt;u&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Prêmio CONCERTO 2026 Inovação&lt;/strong&gt;&lt;/span&gt;&lt;/u&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;em&gt;Auto da Catingueira&lt;/em&gt;, ópera de Elomar Figueira Mello&lt;/strong&gt;&lt;br /&gt;
-David Rabinovich / André Heller-Lopes &lt;br /&gt;
-Arranjos: Henrique Gomide&lt;br /&gt;
-[Apollo Ensemble]&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;em&gt;Conceição Evaristo: uma ópera escrevivência&lt;/em&gt;, de Juliana Ripke&lt;/strong&gt;&lt;br /&gt;
-Maíra Ferreira / Julianna Santos (direção cênica e adaptação do libreto)&lt;br /&gt;
-[Theatro São Pedro, SP]&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;em&gt;Limite&lt;/em&gt;, filme de Mario Peixoto com trilha sonora de Leonardo Martinelli&lt;/strong&gt;&lt;br /&gt;
-Percorso Ensemble, Ricardo Bologna, regente&lt;br /&gt;
-[Estação Motiva Cultural, Fundação Osesp]&lt;/p&gt;
-&lt;p&gt;&lt;u&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Prêmio CONCERTO 2026 CD / DVD / Livros&lt;/strong&gt;&lt;/span&gt;&lt;/u&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;CD Henrique Oswald, Sinfonia op. 43, Sinfonietta e Elegia&lt;/strong&gt;&lt;br /&gt;
-Filarmônica de Minas Gerais, Fabio Mechetti, regente &lt;br /&gt;
-[Naxos, A música do Brasil]&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;CD Uyaras, de Bruno de Sá &lt;/strong&gt;&lt;br /&gt;
-Orchestre et Choeur de l’Opera de Rouen, Pierre Dumoussaud, &lt;br /&gt;
-Comunicantus Choir [Erato]&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Álbum Villa-Lobos, de Erika Ribeiro&lt;/strong&gt;&lt;br /&gt;
-[Vinil, Gravadora Rocinante]&lt;/p&gt;
-&lt;p&gt;Participe! &lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/premio-concerto-2026-votacao-do-publico" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;Clique aqui para votar&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="Prêmio CONCERTO 2026" data-entity-type="file" data-entity-uuid="585bdbf0-cd19-45de-86e1-03662795cb67" src="http://concerto.com.br/sites/default/files/inline-images/w-card_PREMIO_2026_2.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;dom, 06/12/2026 - 12:27&lt;/span&gt;
-
-  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-card_PREMIO_2026.jpg" width="900" height="550" alt="Prêmio CONCERTO 2026" title="Prêmio CONCERTO 2026" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Tags&lt;/div&gt;
-          &lt;div class="field__items"&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/3476" hreflang="pt-br"&gt;Prêmio CONCERTO 2026&lt;/a&gt;&lt;/div&gt;
-              &lt;/div&gt;
-      &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
-    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
-    &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMDYiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjM5IiwiZGlzbGlrZXMiOiIwIn0%3D?token=QzA2HGujwPVEKrciipRRiIIH1EGu_2Tb86g6Jq0V_QE?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
-    &lt;/div&gt;
-
-          &lt;span id="like" class="spanLike"&gt;39&lt;/span&gt;
-    &lt;/div&gt;
-
-&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Sun, 06 Dec 2026 12:27:21 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285006 at http://concerto.com.br</guid>
     </item>
 
   </channel>
