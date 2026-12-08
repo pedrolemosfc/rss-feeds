@@ -225,9 +225,9 @@
     "name": "mis-sp",
     "source_url": "https://mis-sp.org.br/eventos/feed/",
     "output": "feeds/mis-sp.xml",
-    "items": 22,
+    "items": 24,
     "ok": true,
-    "notes": "mirrored 22 native items",
+    "notes": "mirrored 24 native items",
     "kind": "native-mirror"
   },
   {
@@ -306,9 +306,9 @@
     "name": "teatro-bradesco",
     "source_url": "https://sites.opusentretenimento.com/api/tbsp/events",
     "output": "feeds/teatro-bradesco.xml",
-    "items": 40,
+    "items": 42,
     "ok": true,
-    "notes": "scraped 40 events",
+    "notes": "scraped 42 events",
     "kind": "venue-scrape"
   },
   {
@@ -351,9 +351,9 @@
     "name": "blue-note-sp",
     "source_url": "https://bluenotesp.com/shows/",
     "output": "feeds/blue-note-sp.xml",
-    "items": 49,
+    "items": 50,
     "ok": true,
-    "notes": "scraped 49 events",
+    "notes": "scraped 50 events",
     "kind": "venue-scrape"
   },
   {
@@ -450,9 +450,9 @@
     "name": "audio-sp",
     "source_url": "https://audiosp.com.br/programacao",
     "output": "feeds/audio-sp.xml",
-    "items": 20,
+    "items": 18,
     "ok": true,
-    "notes": "scraped 20 events",
+    "notes": "scraped 18 events",
     "kind": "venue-scrape"
   },
   {
@@ -531,9 +531,9 @@
     "name": "cine-joia",
     "source_url": "https://www.cinejoia.com.br/agenda/",
     "output": "feeds/cine-joia.xml",
-    "items": 50,
-    "ok": true,
-    "notes": "scraped 50 events",
+    "items": 0,
+    "ok": false,
+    "notes": "no event items found",
     "kind": "venue-scrape"
   },
   {
@@ -675,9 +675,9 @@
     "name": "antt-cargas-rodoviarias",
     "source_url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirEmentarioANTT&cod_modulo=623&cod_menu=9230",
     "output": "feeds/antt-cargas-rodoviarias.xml",
-    "items": 5,
-    "ok": true,
-    "notes": "scraped 5 events",
+    "items": 0,
+    "ok": false,
+    "notes": "no event items found",
     "kind": "venue-scrape"
   },
   {

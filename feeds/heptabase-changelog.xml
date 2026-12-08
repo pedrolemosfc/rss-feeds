@@ -6,7 +6,14 @@
 <link>https://wiki.heptabase.com/changelog</link>
 <description>Heptabase version release notes (per version)</description>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 05:10:10 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 18:45:13 +0000</lastBuildDate>
+<item>
+<title>v1.119.2</title>
+<link>https://wiki.heptabase.com/changelog/changelog#v11192</link>
+<guid isPermaLink="true">https://wiki.heptabase.com/changelog/changelog#v11192</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+<description>Heptabase CLI: Search for text inside a specific card or journal.; Mermaid diagrams now have a solid background when enlarged.; Inline tags: A space is now added after you pick a tag, so you can keep typing or add another.; Fix an issue where closing quick look with Esc sometimes deselected the card on a whiteboard.; Fix an issue where web card mentions lost their titles when copying or exporting a note as Markdown.</description>
+</item>
 <item>
 <title>v1.119.1</title>
 <link>https://wiki.heptabase.com/changelog/changelog#v11191</link>
@@ -559,13 +566,6 @@
 <guid isPermaLink="true">https://wiki.heptabase.com/changelog/changelog#v1950</guid>
 <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
 <description>You can now type @ to mention a tag database and then click it to go there.; Recently added cards will now appear at the top of the "Add to Whiteboard" menu.; Migrate the data schema to support new features. Please update your Heptabase desktop and mobile apps to the latest version, and refresh your web app to sync.</description>
-</item>
-<item>
-<title>Mobile app v1.36.0</title>
-<link>https://wiki.heptabase.com/changelog/changelog#mobile-app-v1360</link>
-<guid isPermaLink="true">https://wiki.heptabase.com/changelog/changelog#mobile-app-v1360</guid>
-<pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
-<description>You can now type @ to mention a tag database and then click it to go there.; Migrate the data schema to support new features. Please update your Heptabase desktop and mobile apps to the latest version, and refresh your web app to sync.</description>
 </item>
 </channel>
 </rss>

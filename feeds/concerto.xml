@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="http://concerto.com.br/">
   <channel>
-<lastBuildDate>Tue, 08 Dec 2026 05:08:23 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 18:42:56 +0000</lastBuildDate>
     <title>Concerto (revista) — RSS</title>
     <link>https://concerto.com.br/</link>
     <description/>
@@ -67,10 +67,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg0MSIsImRpc2xpa2VzIjoiMCJ9?token=t1gNPvv-0hU9zXTEVW0xriBUk-nbvtDJwkJwQ-4lJbg?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg0MiIsImRpc2xpa2VzIjoiMCJ9?token=8RDZEXKGdhJJiSrW9DEvgggNNYNy5XJ62dzNki8bvkM?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;841&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;842&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -80,6 +80,270 @@
   <pubDate>Sat, 18 May 2030 23:19:43 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">272981 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Orquestra Sinfônica Juvenil Chiquinha Gonzaga </title>
+  <link>http://concerto.com.br/roteiros/orquestra-sinfonica-juvenil-chiquinha-gonzaga-14</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Sinfônica Juvenil Chiquinha Gonzaga &lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 08/12/2026 - 16:12&lt;/span&gt;
+
+  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
+              &lt;div class="field__item"&gt;Priscila Bomfim - regente. Participação: Coro Juvenil do Rio de Janeiro e Thiago Millores - ator e cantor. Programa: tributo a Michael Jackson.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Data&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-14T20:00:00Z" class="datetime"&gt;seg, 14/12/2026 - 20:00&lt;/time&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1380" hreflang="pt-br"&gt;São Paulo, SP&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Local&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/teatro-santander-0" hreflang="und"&gt;Teatro Santander (1200 lugares)&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
+              &lt;div class="field__item"&gt;R$ 30 a R$ 70.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Tue, 08 Dec 2026 16:12:48 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285024 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Coral Patois</title>
+  <link>http://concerto.com.br/roteiros/coral-patois-3</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Coral Patois&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 08/12/2026 - 12:36&lt;/span&gt;
+
+  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
+              &lt;div class="field__item"&gt;Concerto de Natal. Luis Fidelis - regente. Virgínia Graziola - acordeon, João Pedro Camargo - piano e Pamela Simões - percussão. Programa: motetos de György Órban, Olá Gjeilo e Palestrina; Vilancicos de Natal do cancioneiro de Uppsala; e Ariel Ramirez - Navidad Nuestra. &lt;br /&gt;
+&lt;br /&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Data&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-13T11:00:00Z" class="datetime"&gt;dom, 13/12/2026 - 11:00&lt;/time&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1380" hreflang="pt-br"&gt;São Paulo, SP&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Local&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/capela-do-hospital-santa-catarina" hreflang="und"&gt;Capela do Hospital Santa Catarina &lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Tue, 08 Dec 2026 12:36:23 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285023 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>ENQUETE ENCERRADA: Ópera ‘Os pescadores de pérolas’ [TMSP]</title>
+  <link>http://concerto.com.br/noticias/ouvinte-critico/enquete-encerrada-opera-os-pescadores-de-perolas-tmsp</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;ENQUETE ENCERRADA: Ópera ‘Os pescadores de pérolas’ [TMSP]&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;img alt="Ouvinte Crítico" data-entity-type="file" data-entity-uuid="3c5507a8-b222-40f3-ace9-87ef76d54003" src="http://concerto.com.br/sites/default/files/inline-images/Pescadores_LarissaPaz_div_OC.jpg" /&gt;&lt;/p&gt;
+&lt;p id="isPasted"&gt;&lt;strong&gt;Ópera ‘Os pescadores de pérolas’, de Bizet&lt;/strong&gt;. Libreto: Michael Carré e Eugène Cormon.&lt;/p&gt;
+&lt;p&gt;Theatro Municipal de São Paulo, de 27 de novembro a 6 de dezembro de 2026&lt;/p&gt;
+&lt;p&gt;Orquestra Sinfônica Municipal e Coro Lírico Municipal.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Roberto Minczuk&lt;/strong&gt; – regente.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;João Malatian&lt;/strong&gt; – direção cênica.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Luiz Fernando Bongiovanni&lt;/strong&gt; – coreografia.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ludmilla Bauerfeldt&lt;/strong&gt; (dias 27 e 29/11, dias 2 e 5/12) e &lt;strong&gt;Maria Carla Pino&lt;/strong&gt; (dias 28/11 e dias 1, 4 e 6/12) – Leila; &lt;strong&gt;Jesús León&lt;/strong&gt; (dias 27 e 29/11, dias 2 e 5/12) e &lt;strong&gt;Vitorio Scarpi&lt;/strong&gt; (dias 28/11 e dias 1, 4 e 6/12) – Nadir; &lt;strong&gt;Michel de Souza&lt;/strong&gt; (dias 27 e 29/11, dias 2 e 5/12) e &lt;strong&gt;Johnny França&lt;/strong&gt; (dias 28/11 e dias 1, 4 e 6/12) – Zurga; e &lt;strong&gt;Andrey Mira&lt;/strong&gt; – Nourabad.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Giorgia Massetani&lt;/strong&gt; – cenografia. &lt;strong&gt;Nicolas Marchi&lt;/strong&gt; – iluminação. &lt;strong&gt;Fernanda Câmara&lt;/strong&gt; e &lt;strong&gt;Mila Reily&lt;/strong&gt; – figurinos. &lt;strong&gt;Caio Bichaff&lt;/strong&gt; – assistência de direção cênica.&lt;/p&gt;
+&lt;p&gt;(Foto: divulgação, Larissa Paz)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;OUVINTE CRÍTICO - ‘Os pescadores de pérolas’, de Bizet&lt;/strong&gt;&lt;br /&gt;
+Participantes: 52&lt;br /&gt;
+Média final: 7,64&lt;br /&gt;
+(veja detalhes abaixo)&lt;/p&gt;
+&lt;p&gt;&lt;iframe height="720" loading="lazy" src="https://poll.app.do/embed/opera-as-bodas-de-figaro-de-mozart" style="display:block;width:100%;max-width:810px;margin:auto;border:3px solid #444;border-radius:6px;"&gt;&lt;/iframe&gt;&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 08/12/2026 - 11:06&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/Pescadores_LarissaPaz_div_OC.jpg" width="900" height="600" alt="Ouvinte Crítico" title="Ouvinte Crítico" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/ouvinte-critico" hreflang="pt-br"&gt;Ouvinte Crítico&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Tags&lt;/div&gt;
+          &lt;div class="field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/3237" hreflang="pt-br"&gt;Ouvinte Crítico&lt;/a&gt;&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/ouvinte-critico" hreflang="pt-br"&gt;Ouvinte Crítico&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+    
+&lt;article data-comment-user-id="1" id="comment-941" class="comment js-comment by-node-author"&gt;
+    &lt;mark class="hidden" data-comment-timestamp="1796044645"&gt;&lt;/mark&gt;
+
+  &lt;footer class="comment__meta"&gt;
+    &lt;article typeof="schema:Person" about="http://concerto.com.br/users/admin" class="profile"&gt;
+  
+            &lt;div class="field field--name-user-picture field--type-image field--label-hidden field__item"&gt;  &lt;a href="http://concerto.com.br/users/admin" hreflang="pt-br"&gt;&lt;img src="http://concerto.com.br/sites/default/files/styles/thumbnail/public/pictures/picture-1-1490820763.png?itok=dLLBK_by" width="100" height="100" alt="Profile picture for user concerto@gmail.com" typeof="foaf:Image" class="image-style-thumbnail" /&gt;
+
+&lt;/a&gt;
+&lt;/div&gt;
+      &lt;/article&gt;
+
+    &lt;p class="comment__submitted"&gt;Enviado por &lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt; em seg, 30/11/2026 - 13:17&lt;/p&gt;
+
+        
+    &lt;a href="http://concerto.com.br/comment/941#comment-941" hreflang="pt-br"&gt;Link permanente&lt;/a&gt;
+  &lt;/footer&gt;
+
+  &lt;div class="content"&gt;
+          
+      &lt;h3&gt;&lt;a href="http://concerto.com.br/comment/941#comment-941" class="permalink" rel="bookmark" hreflang="pt-br"&gt;Clique no link a seguir para…&lt;/a&gt;&lt;/h3&gt;
+      
+        
+            &lt;div class="clearfix text-formatted field field--name-comment-body field--type-text-long field--label-hidden field__item"&gt;&lt;p&gt;Clique no link a seguir para ler a crítica de Irineu Franco Perpetuo:  &lt;a href="https://www.concerto.com.br/noticias/ouvinte-critico/opera-os-pescadores-de-perolas-participe-da-enquete-e-de-sua-opiniao-no"&gt;https://www.concerto.com.br/noticias/ouvinte-critico/opera-os-pescadore…&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;
+      &lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=comment&amp;1=941&amp;2=denunciar" token="J_PcLdYyU9n7fGEmNRrTZCXysX_ESjAqLcaTgQWPGHc"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;/div&gt;
+&lt;/article&gt;
+  
+&lt;article data-comment-user-id="17759" id="comment-942" class="comment js-comment"&gt;
+    &lt;mark class="hidden" data-comment-timestamp="1796058102"&gt;&lt;/mark&gt;
+
+  &lt;footer class="comment__meta"&gt;
+    &lt;article typeof="schema:Person" about="http://concerto.com.br/user/17759" class="profile"&gt;
+  &lt;/article&gt;
+
+    &lt;p class="comment__submitted"&gt;Enviado por &lt;span lang="" about="http://concerto.com.br/user/17759" typeof="schema:Person" property="schema:name" datatype="" content="marcospacheco.dentista@gmail.com" xml:lang=""&gt;MARCOS PACHECO E SILVA&lt;/span&gt; em seg, 30/11/2026 - 17:01&lt;/p&gt;
+
+        
+    &lt;a href="http://concerto.com.br/comment/942#comment-942" hreflang="pt-br"&gt;Link permanente&lt;/a&gt;
+  &lt;/footer&gt;
+
+  &lt;div class="content"&gt;
+          
+      &lt;h3&gt;&lt;a href="http://concerto.com.br/comment/942#comment-942" class="permalink" rel="bookmark" hreflang="pt-br"&gt;Graças a Deus o teatro…&lt;/a&gt;&lt;/h3&gt;
+      
+        
+            &lt;div class="clearfix text-formatted field field--name-comment-body field--type-text-long field--label-hidden field__item"&gt;&lt;p&gt;Graças a Deus o teatro municipal de São Paulo está voltando aos bons tempos. Os últimos anos foram tão ruins que desanimava. Muitas vezes eu pensava o que estou fazendo aqui dentro dessa sala? Tô realmente pagando por isso!?!? Mas parece que esse tempo passou , graças a Deus!&lt;/p&gt;
+&lt;/div&gt;
+      &lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=comment&amp;1=942&amp;2=denunciar" token="Tp_qNqaJZK3rWtJHuJcDN7W5oTE8WMgZzbea-4S3wWs"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;/div&gt;
+&lt;/article&gt;
+
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ4OTkiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjEzMiIsImRpc2xpa2VzIjoiMCJ9?token=r-cBTnuYSyW0RMSTZIYBykHKsJlJxI1ZLs3riI3fuYQ?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;132&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Tue, 08 Dec 2026 11:06:33 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">284899 at http://concerto.com.br</guid>
     </item>
 <item>
   <title>Prepare-se: os destaques da agenda de concertos, óperas e balés</title>
@@ -171,10 +435,10 @@ Notícias &lt;/strong&gt;&lt;a href="https://concerto.com.br/noticias/musica-cl
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5OTQiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjI0IiwiZGlzbGlrZXMiOiIwIn0%3D?token=e4McZtXoW1DQ3G7Z4UWAerMEnn6wcjayHuPsa3WAPEs?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODQ5OTQiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjMzIiwiZGlzbGlrZXMiOiIwIn0%3D?token=rTq4-Y4UiPq0g8n2ro-yyTXy_pJ-5WldeL8htLwkYkY?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;24&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;33&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -254,10 +518,10 @@ Notícias&lt;span style="color:#7f0000;"&gt; &lt;/span&gt;&lt;/strong&gt;&lt;u&
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMjAiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjE1IiwiZGlzbGlrZXMiOiIwIn0%3D?token=VT2fDtT4288-43w1n1qAq6A1CKKMAtl3wMMv-lPYOZw?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMjAiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjIyIiwiZGlzbGlrZXMiOiIwIn0%3D?token=DZTzXeNx4fixquJmoHsF3djcHQFv3-pm9ZhkYHB0ZrA?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;15&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;22&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -340,10 +604,10 @@ Notícias&lt;span style="color:#7f0000;"&gt; &lt;/span&gt;&lt;/strong&gt;&lt;u&
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMjEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX3RleHRzIiwibGlrZXMiOiIxMCIsImRpc2xpa2VzIjoiMCJ9?token=4eUI8hKOd-IsP8uq36BYZI7rhrk76vwKmC6_hevlU3c?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMjEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX3RleHRzIiwibGlrZXMiOiIyMiIsImRpc2xpa2VzIjoiMCJ9?token=QNg8PbiLyPE1pIg7yguhlU_M7x2voFTUpr_r9dxiJXU?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;10&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;22&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -481,223 +745,6 @@ Notícias&lt;span style="color:#7f0000;"&gt; &lt;/span&gt;&lt;/strong&gt;&lt;u&
   <pubDate>Mon, 07 Dec 2026 20:52:13 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">285018 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>3ª Cantoria de Natal e Encontro de Corais da Capela Mackenzie</title>
-  <link>http://concerto.com.br/roteiros/3a-cantoria-de-natal-e-encontro-de-corais-da-capela-mackenzie</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;3ª Cantoria de Natal e Encontro de Corais da Capela Mackenzie&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 07/12/2026 - 20:27&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;150 vozes de corais do Instituto Presbiteriano Mackenzie (IPM): Barueri, Brasília, Campinas, Castro, Curitiba, Dourados, Palmas, Recife, Rio de Janeiro e São Paulo, além do Coral Infantil e Macksingers Higienópolis. Programa: tema natalino. Com transmissão ao vivo pelo canal de Youtube: @chcmackenzie. Auditório Ruy Barbosa.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-10T12:00:00Z" class="datetime"&gt;qui, 10/12/2026 - 12:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1380" hreflang="pt-br"&gt;São Paulo, SP&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/universidade-presbiteriana-mackenzie" hreflang="und"&gt;Universidade Presbiteriana Mackenzie - Auditório Ruy Barbosa (950 lugares),  Auditório da Escola Americana (250 lugares), Auditório Benedito Novaes Garcez (106 lugares) e Capela (90 lugares)&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;p&gt;Entrada franca.&lt;/p&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 07 Dec 2026 20:27:35 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285017 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Brutalust</title>
-  <link>http://concerto.com.br/roteiros/brutalust</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Brutalust&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 07/12/2026 - 20:20&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Improfest 20  – Festival Internacional de Improvisação e Arte Sonora. Maria Guerra Sappho (EUA) - piano e Colin Frank (Canadá) - percussão, compositor, improvisador e artista sonoro. Programa: o duo investiga as fronteiras entre improvisação livre, música experimental e novas tecnologias sonoras. Teatro. &lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-15T20:00:00Z" class="datetime"&gt;ter, 15/12/2026 - 20:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1380" hreflang="pt-br"&gt;São Paulo, SP&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/sesc-24-de-maio" hreflang="pt-br"&gt;Sesc 24 de Maio (216 lugares)&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;R$ 15 a R$ 50. Vendas: https://www.sescsp.org.br/programacao/improfest_brutalust/.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 07 Dec 2026 20:20:10 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285015 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Violinista Jhony Santos vence 15 ª edição do Prêmio Ernani de Almeida Machado</title>
-  <link>http://concerto.com.br/noticias/reportagem/violinista-jhony-santos-vence-15-edicao-do-premio-ernani-de-almeida-machado</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Violinista Jhony Santos vence 15 ª edição do Prêmio Ernani de Almeida Machado&lt;/span&gt;
-
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;Anúncio dos vencedores foi feito na tarde do domingo, antes do concerto de encerramento da temporada da Orquestra Jovem do Estado&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;A Santa Marcelina Cultura anunciou os vencedores do Prêmio Ernani de Almeida Machado, conferido em parceria com o Instituto Machado Meyer. A cerimônia aconteceu antes do concerto da Orquestra Jovem do Estado (OJE), no domingo dia 6 de dezembro, na Sala São Paulo, com a presença da secretária da Cultura Marília Marton, da diretora-presidente da Santa Marcelina Cultura Irmã Rosane Ghedin, da advogada Raquel Novaes, representante do escritório de advocacia Machado Meyer, de Tiago Fernandes do Bank of Boston, do diretor artístico-pedagógico  Paulo Zuben e do maestro Claudio Cruz, regente da OJE.&lt;/p&gt;
-&lt;p&gt;O Prêmio Ernani de Almeida Machado é uma das principais premiações brasileiras na área da música clássica e é destinado aos bolsistas da Orquestra Jovem do Estado, da Emesp Tom Jobim, que é gerida pela OS Santa Marcelina Cultura.&lt;/p&gt;
-&lt;p&gt;O vencedor do Prêmio Ernani de Almeida Machado de 2026, no valor de R$ 100 mil, foi o violinista Jhony Santos, que deverá usar o recurso para seguir com os seus estudos em uma academia de música do exterior.&lt;/p&gt;
-&lt;p&gt;O Prêmio Maria Vischnia, no valor de R$ 32 mil – exclusivo para mulheres em uma ação afirmativa para promoção da equidade de gênero –, foi conquistado pela flautista Ligia Malen.&lt;/p&gt;
-&lt;p&gt;O Prêmio Ernani de Almeida Machado contempla ainda a premiação de mais quatro instrumentistas, para que possam investir em seu instrumento ou em sua formação, com uma quantia de R$ 22 mil para cada vencedor. Os vitoriosos foram a flautista Kamille Vervloet e os clarinetistas João Gabriel Braga, Mariana Brito e Rodrigo Almeida.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;strong&gt;Leia também&lt;br /&gt;
-Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/noticias/musica-classica/premio-concerto-2026-anuncia-finalistas-leitores-podem-votar-pelo-site" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Prêmio CONCERTO 2026 anuncia finalistas; leitores podem votar pelo Site CONCERTO&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/noticias/reportagem/concurso-maria-callas-anuncia-25a-edicao" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Concurso Maria Callas anuncia a 25ª edição&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/noticias/opera/orquestra-ouro-preto-lanca-gravacao-da-opera-hilda-furacao" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Orquestra Ouro Preto lança gravação da ópera ‘Hilda Furacão’&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/noticias/opera/teatro-colon-e-municipal-de-santiago-anunciam-temporadas-de-operas" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Teatro Colón e Municipal de Santiago anunciam temporadas de óperas&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Notícias &lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/noticias/reportagem/osuel-fara-integral-das-sinfonias-de-beethoven-na-temporada-2027" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Osuel fará integral das sinfonias de Beethoven na temporada 2027&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Especial &lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/noticias/opera/jose-carreras-completa-80-anos-relembre-sua-carreira-em-dez-gravacoes-fundamentais" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;José Carreras completa 80 anos; relembre sua carreira em dez gravações fundamentais&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;&lt;br /&gt;
-&lt;strong&gt;Opinião &lt;/strong&gt;&lt;u&gt;&lt;a href="https://concerto.com.br/textos/reportagem/uma-vida-dedicada-musica" hreflang="pt-br"&gt;&lt;span style="color:#7f0000;"&gt;Uma vida dedicada à música&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;, por Nelson Rubens Kunze&lt;/p&gt;
-&lt;hr /&gt;
-&lt;figure role="group" class="caption caption-img"&gt;
-&lt;img alt="Vencedores do Prêmio Ernani de Almeida Machado (divulgação, Robs Borges)" data-entity-type="file" data-entity-uuid="85c6961e-c999-42e7-836e-185209238ce4" src="http://concerto.com.br/sites/default/files/inline-images/w-DSC00906_061226_PREMIOERNANI_%40ROBS-BORGES_0.jpg" /&gt;
-&lt;figcaption&gt;Vencedores do Prêmio Ernani de Almeida Machado (divulgação, Robs Borges)&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 07/12/2026 - 12:19&lt;/span&gt;
-
-  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-DSC00906_061226_PREMIOERNANI_%40ROBS-BORGES_0.jpg" width="900" height="566" alt="Vencedores do Prêmio Ernani de Almeida Machado (divulgação, Robs Borges)" title="Vencedores do Prêmio Ernani de Almeida Machado (divulgação, Robs Borges)" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/reportagem" hreflang="pt-br"&gt;Reportagem&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Tags&lt;/div&gt;
-          &lt;div class="field__items"&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/2756" hreflang="pt-br"&gt;prêmio ernani de almeida machado&lt;/a&gt;&lt;/div&gt;
-          &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1776" hreflang="pt-br"&gt;Orquestra Jovem do Estado&lt;/a&gt;&lt;/div&gt;
-          &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1717" hreflang="pt-br"&gt;Emesp&lt;/a&gt;&lt;/div&gt;
-              &lt;/div&gt;
-      &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
-    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
-    &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwMTMiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjIxIiwiZGlzbGlrZXMiOiIwIn0%3D?token=AstF24DPhEYEwZ9kprY54xpmbcIC_3V8G0oxZ9j-ox0?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
-    &lt;/div&gt;
-
-          &lt;span id="like" class="spanLike"&gt;21&lt;/span&gt;
-    &lt;/div&gt;
-
-&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 07 Dec 2026 12:19:03 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285013 at http://concerto.com.br</guid>
     </item>
 
   </channel>
