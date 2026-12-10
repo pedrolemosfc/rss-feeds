@@ -468,9 +468,9 @@
     "name": "casa-de-francisca",
     "source_url": "https://casadefrancisca.art.br/novo/programacao",
     "output": "feeds/casa-de-francisca.xml",
-    "items": 33,
+    "items": 30,
     "ok": true,
-    "notes": "scraped 33 events",
+    "notes": "scraped 30 events",
     "kind": "venue-scrape"
   },
   {
@@ -513,9 +513,9 @@
     "name": "rockambole-meaple",
     "source_url": "https://meaple.com.br/rockambole",
     "output": "feeds/rockambole-meaple.xml",
-    "items": 5,
+    "items": 4,
     "ok": true,
-    "notes": "scraped 5 events",
+    "notes": "scraped 4 events",
     "kind": "venue-scrape"
   },
   {
@@ -702,9 +702,9 @@
     "name": "cly-blog",
     "source_url": "https://cly-blog.blogspot.com/",
     "output": "feeds/cly-blog.xml",
-    "items": 50,
+    "items": 9,
     "ok": true,
-    "notes": "scraped 50 events",
+    "notes": "scraped 9 events",
     "kind": "venue-scrape"
   },
   {
