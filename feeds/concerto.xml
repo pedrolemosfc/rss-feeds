@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="http://concerto.com.br/">
   <channel>
-<lastBuildDate>Sun, 13 Dec 2026 23:53:36 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 14:25:15 +0000</lastBuildDate>
     <title>Concerto (revista) — RSS</title>
     <link>https://concerto.com.br/</link>
     <description/>
@@ -67,10 +67,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg1NiIsImRpc2xpa2VzIjoiMCJ9?token=rwNlj2lJl2cRXqwSHkNJWDOZHB6fYrqdhiRPPiTCFYk?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg1OCIsImRpc2xpa2VzIjoiMCJ9?token=V6c8JquLxti18P9TKdVz7MomzcKfDePC3UKXN8ppr5k?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;856&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;858&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -80,6 +80,131 @@
   <pubDate>Sat, 18 May 2030 23:19:43 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">272981 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>2025_12_22_Naxos_Natal (1).gif</title>
+  <link>http://concerto.com.br/node/285073</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;2025_12_22_Naxos_Natal (1).gif&lt;/span&gt;
+
+  &lt;div class="field field--name-field-banner field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Banner&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/banner/2026-12/2025_12_22_Naxos_Natal%20%281%29.gif" width="728" height="90" alt="2025_12_22_Naxos_Natal " typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/user/15305" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Naxos Brasil&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 14/12/2026 - 13:55&lt;/span&gt;
+
+  &lt;div class="field field--name-field-banner-link field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Link&lt;/div&gt;
+              &lt;div class="field__item"&gt;https://open.spotify.com/user/naxosofficial?si=29454ae168374abe&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-visualizacoes-publicidade field--type-integer field--label-above"&gt;
+    &lt;div class="field__label"&gt;Visualizações&lt;/div&gt;
+              &lt;div class="field__item"&gt;17&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-controle-banner field--type-list-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Controle Banner&lt;/div&gt;
+              &lt;div class="field__item"&gt;Nenhuma Opção&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-flag-publicidade field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Não exibir flag de Publicidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Mon, 14 Dec 2026 13:55:29 +0000</pubDate>
+    <dc:creator>Naxos Brasil</dc:creator>
+    <guid isPermaLink="false">285073 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Prepare-se: a programação de concertos da semana</title>
+  <link>http://concerto.com.br/noticias/musica-classica/prepare-se-programacao-de-concertos-da-semana</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Prepare-se: a programação de concertos da semana&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Programação tem o encerramento das temporadas da Osesp, da Orquestra Sinfônica Brasileiro, da Orquestra Sinfônica Municipal de São Paulo, do Theatro São Pedro de São Paulo e da Orquestra Sinfônica de Porto Alegre; a Orquestra Neojiba com Ligia Amadio, a Orquestra Sinfônica da UFRJ com André Cardoso; concertos em Belo em Belo Horizonte, Vitória, Natal, Curitiba e no Rio de Janeiro; e encontro da Filarmônica de Minas Gerais com o Grupo Corpo.&lt;/p&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Terça-feira, dia 15&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;A Cinemateca Brasileira promove exibição do filme &lt;strong&gt;&lt;em&gt;A paixão de Joana D’Arc&lt;/em&gt;&lt;/strong&gt;, de Carl Theodor Dreyer, com música ao vivo composta por Leonardo Martinelli e interpretada pelo Favola Ensemble, sob regência de Leonardo Labrada.&lt;/p&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Quarta-feira, dia 16&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;Em Natal, a &lt;strong&gt;Sinfônica do Rio Grande do Norte&lt;/strong&gt; faz concerto de Natal sob regência de Linus Lerner. Em Vitória, o repertório natalino é destaque da &lt;strong&gt;Sinfônica do Espírito Santo&lt;/strong&gt;, com Helder Trefzger; e, em Curitiba, da &lt;strong&gt;Camerata Antiqua&lt;/strong&gt; e Mara Campos.&lt;/p&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Quinta-feira, dia 17&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;A &lt;strong&gt;Orquestra Sinfônica do Estado de São Paulo&lt;/strong&gt; sobe ao palco da Sala São Paulo para os concertos de encerramento da temporada. Thierry Fischer, diretor musical e maestro titular, rege a &lt;em&gt;Sinfonia nº 9&lt;/em&gt; de Mahler.&lt;/p&gt;
+&lt;p&gt;Na Cidade das Artes, no Rio de Janeiro, a &lt;strong&gt;Orquestra Sinfônica Brasileira&lt;/strong&gt; fecha sua temporada com obras de Brahms, Radamés Gnattali e a &lt;em&gt;Suíte Cavaleiro da Rosa&lt;/em&gt;, de Strauss. A regência é de Marcelo Lehninger.&lt;/p&gt;
+&lt;p&gt;A &lt;strong&gt;Orquestra&lt;/strong&gt; &lt;strong&gt;Filarmônica de Minas Gerais&lt;/strong&gt; e o &lt;strong&gt;Grupo Corpo&lt;/strong&gt; unem forças para apresentar programa com obras de Mozart. A regência é de Fabio Mechetti e o time de solistas inclui a soprano Lina Mendes e o tenor Aníbal Mancini.&lt;/p&gt;
+&lt;p&gt;A &lt;strong&gt;Orquestra Sinfônica da UFRJ&lt;/strong&gt;, o Coral Brasil Ensemble e a Classe de Canto Coral da Escola de Música da UFRJ se apresentam na Igreja São Francisco de Paula, no Rio. André Cardoso rege obras de Schiassi, Mozart e Ernani Aguiar.&lt;/p&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Sexta-feira, dia 18&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;Em Salvador, no Parque do Queimado, Ligia Amadio rege a &lt;strong&gt;Orquestra Neojiba &lt;/strong&gt;em programa com a &lt;em&gt;Abertura concertante&lt;/em&gt;, de Camargo Guarnieri, e a &lt;em&gt;Sinfonia nº 2&lt;/em&gt; de Rachmaninov.&lt;/p&gt;
+&lt;p&gt;A &lt;strong&gt;Orquestra Sinfônica Municipa&lt;/strong&gt;l, o Coro Lírico e o Coral Paulistano apresentam, no Theatro Municipal de São Paulo, o programa Noite de festa, com regência de Roberto Minczuk, solos de Pablo Rossi e obras de Mignone, Beethoven e Unsuk Chin.&lt;/p&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Sábado, dia 19&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;A &lt;strong&gt;Orquestra do Theatro São Pedro&lt;/strong&gt; de São Paulo encerra o ano com uma Gala Lírica sob regência do maestro Gabriel Rhein-Schirato e a participação do tenor Giovanni Tristacci e da soprano Carla Cottini. &lt;/p&gt;
+&lt;p&gt;Manfredo Schmiedt rege a &lt;strong&gt;Orquestra Sinfônica de Porto Alegre&lt;/strong&gt; e o Coro da Ospa em programa de fim de ano que tem como destaque a &lt;em&gt;Nona sinfonia&lt;/em&gt; de Beethoven. Elisa Machado, Ana Lucia Benedetti, Giovanni Marquezeli e Andrey Mira são os solistas.&lt;/p&gt;
+&lt;p&gt;Em Belo Horizonte, a &lt;strong&gt;Orquestra Sinfônica de Minas Gerais&lt;/strong&gt;, o Coral Lírico de Minas Gerais e o Coral Infantojuvenil do Palácio das Artes fazem concerto de Natal sob regência do maestro André Brant.&lt;/p&gt;
+&lt;p&gt;Em São Paulo, a &lt;strong&gt;Orquestra ECO&lt;/strong&gt; apresenta o programa A celebração definitiva da luz e da alegria do Natal. O diretor do grupo, o maestro Ira Levin, rege os músicos em obras de Carl Philip Emmanuel Bach e de Bach&lt;/p&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Domingo, dia 20&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;No Theatro Municipal de São Paulo, a &lt;strong&gt;Orquestra Experimental de Repertório&lt;/strong&gt; e o maestro Wagner Polistchuk estreiam obra de Henri Brandino e tocam peças de Alexandre Guerra e Cindy McTee.&lt;/p&gt;
+&lt;p&gt;No Mosteiro de São Bento, em São Paulo, os &lt;strong&gt;Músicos de Capella&lt;/strong&gt; tocam obras de Bach e Vivaldi com regência de Luis Otavio Santos e participação de Marília Vargas, Natália Chain, Lívia Lanfranchi, Rafael Cesário e Alessandro Santoro.&lt;/p&gt;
+&lt;p&gt;Em Belém, o &lt;strong&gt;Theatro da Paz&lt;/strong&gt; será palco para a comemoração dos 30 anos de atividades da Orquestra Sinfônica do Theatro da Paz. A apresentação terá regência do maestro Miguel Campos Neto.&lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Thierry Fischer rege a 'Nona' de Mahler com a Osesp [Divulgação/Laura Manfredini]" data-entity-type="file" data-entity-uuid="c6935979-1018-4d54-be09-f18c12b206ce" src="http://concerto.com.br/sites/default/files/inline-images/w-2024-09-23-ssp23-concerto--laura-manfredini-84%20%281%29.jpg" /&gt;
+&lt;figcaption&gt;Thierry Fischer rege a 'Nona' de Mahler com a Osesp [Divulgação/Laura Manfredini]&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 14/12/2026 - 12:29&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-2024-09-23-ssp23-concerto--laura-manfredini-84%20%281%29.jpg" width="900" height="615" alt="Thierry Fischer rege a 'Nona' de Mahler com a Osesp [Divulgação/Laura Manfredini]" title="Thierry Fischer rege a 'Nona' de Mahler com a Osesp [Divulgação/Laura Manfredini]" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwNzIiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjExIiwiZGlzbGlrZXMiOiIwIn0%3D?token=bWE3sqKrvSCEgCL-GX--y-mMsK_Bm0juQB3E3sYICus?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;11&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Mon, 14 Dec 2026 12:29:31 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285072 at http://concerto.com.br</guid>
     </item>
 <item>
   <title>Camerata Jovem, Ensemble Professores e Coro de Câmara Casa da Música</title>
@@ -143,7 +268,6 @@
   <pubDate>Sun, 13 Dec 2026 23:36:28 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">285071 at http://concerto.com.br</guid>
-    <comments>http://concerto.com.br/roteiros/camerata-jovem-ensemble-professores-e-coro-de-camara-casa-da-musica#comments</comments>
     </item>
 <item>
   <title>Ópera A ocasião faz o ladrão, de Rossini</title>
@@ -209,7 +333,6 @@
   <pubDate>Sun, 13 Dec 2026 23:18:47 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">285070 at http://concerto.com.br</guid>
-    <comments>http://concerto.com.br/roteiros/opera-ocasiao-faz-o-ladrao-de-rossini#comments</comments>
     </item>
 <item>
   <title>Camerata Sesi-ES anuncia programação do primeiro semestre</title>
@@ -277,10 +400,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwNjgiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjI1IiwiZGlzbGlrZXMiOiIwIn0%3D?token=NtgakF922To8DH241NLW8_TM-vq-y4NqOptFuTyT4Co?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwNjgiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjMwIiwiZGlzbGlrZXMiOiIwIn0%3D?token=3iuSMsNEyxj-U-H0Bv_Fs8pASzCauISe86m_iwhwfU0?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;25&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;30&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -352,10 +475,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwNjciLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjMyIiwiZGlzbGlrZXMiOiIwIn0%3D?token=MErdA4F0zZqSP76EGG84R5fyxpCjXX66PiZJXi8Lhpc?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwNjciLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjM3IiwiZGlzbGlrZXMiOiIwIn0%3D?token=Sw94vnii5S3s0F607vEvFS5I0Z_XxvS35v7TvEN23eE?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;32&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;37&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -481,10 +604,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwNjYiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjMxIiwiZGlzbGlrZXMiOiIwIn0%3D?token=33PZ_ZVAESEOmBydsogdF2jSzyd9f16-6GDvOxGFnh4?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwNjYiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjM2IiwiZGlzbGlrZXMiOiIwIn0%3D?token=Zh7OG_s95lgedin3wlxSrYL__qqv47ykd9ajj6LDF7A?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;31&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;36&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -557,138 +680,6 @@
   <pubDate>Fri, 11 Dec 2026 19:46:57 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">285065 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Studio3 Cia. de Dança</title>
-  <link>http://concerto.com.br/roteiros/studio3-cia-de-danca-21</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Studio3 Cia. de Dança&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sex, 11/12/2026 - 12:59&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Bailes da Vida. Universo poético e musical de Milton Nascimento. Anselmo Zolla - direção artística e coreografia. William Pereira - direção cênica. Wagner Polistchuk - direção musical. Alexandre Nascimento, André Grippi, André Neri, Artemis Bastos, Dilênia Reis, Fernando Rocha, Irupé Sarmiento, Jefferson Damasceno, Joaquim Tomé, Jurandir Rodrigues, Kauê Ribeiro, Kênia Genaro, Malki Pinsag, Mara Mesquita, Naia Rosa e Vera Lafer - bailarinos. Elinah Jacqueline - produção executiva. Joaquim Tomé - produção musical. Fábio Namatame - figurinos. Caetano Vilela - desenho de luz.&lt;br /&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-16T20:00:00Z" class="datetime"&gt;qua, 16/12/2026 - 20:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1380" hreflang="pt-br"&gt;São Paulo, SP&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/masp-auditorio-0" hreflang="pt-br"&gt;Masp Auditório (364 lugares)&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;Entrada franca, retirada de ingressos na bilheteria 2 horas antes do espetáculo.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Fri, 11 Dec 2026 12:59:02 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285063 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Studio3 Cia. de Dança</title>
-  <link>http://concerto.com.br/roteiros/studio3-cia-de-danca-20</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Studio3 Cia. de Dança&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sex, 11/12/2026 - 12:54&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Bailes da Vida. Universo poético e musical de Milton Nascimento. Anselmo Zolla - direção artística e coreografia. William Pereira - direção cênica. Wagner Polistchuk - direção musical. Alexandre Nascimento, André Grippi, André Neri, Artemis Bastos, Dilênia Reis, Fernando Rocha, Irupé Sarmiento, Jefferson Damasceno, Joaquim Tomé, Jurandir Rodrigues, Kauê Ribeiro, Kênia Genaro, Malki Pinsag, Mara Mesquita, Naia Rosa e Vera Lafer - bailarinos. Elinah Jacqueline - produção executiva. Joaquim Tomé - produção musical. Fábio Namatame - figurinos. Caetano Vilela - desenho de luz. &lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-representations field--type-string field--label-above"&gt;
-    &lt;div class="field__label"&gt;Reapresentações&lt;/div&gt;
-              &lt;div class="field__item"&gt;dia 16 às 20h. &lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-15T20:00:00Z" class="datetime"&gt;ter, 15/12/2026 - 20:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1380" hreflang="pt-br"&gt;São Paulo, SP&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/masp-auditorio-0" hreflang="pt-br"&gt;Masp Auditório (364 lugares)&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;Entrada franca, retirada de ingressos na bilheteria 2 horas antes do espetáculo.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Fri, 11 Dec 2026 12:54:35 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285062 at http://concerto.com.br</guid>
     </item>
 
   </channel>

@@ -216,9 +216,9 @@
     "name": "terra-sp",
     "source_url": "https://terrasp.com/feed/",
     "output": "feeds/terra-sp.xml",
-    "items": 10,
+    "items": 9,
     "ok": true,
-    "notes": "mirrored 10 native items",
+    "notes": "mirrored 9 native items",
     "kind": "native-mirror"
   },
   {
@@ -306,9 +306,9 @@
     "name": "teatro-bradesco",
     "source_url": "https://sites.opusentretenimento.com/api/tbsp/events",
     "output": "feeds/teatro-bradesco.xml",
-    "items": 38,
+    "items": 36,
     "ok": true,
-    "notes": "scraped 38 events",
+    "notes": "scraped 36 events",
     "kind": "venue-scrape"
   },
   {
@@ -324,9 +324,9 @@
     "name": "theatro-municipal",
     "source_url": "https://theatromunicipal.org.br/programacao/",
     "output": "feeds/theatro-municipal.xml",
-    "items": 7,
+    "items": 6,
     "ok": true,
-    "notes": "scraped 7 events",
+    "notes": "scraped 6 events",
     "kind": "venue-scrape"
   },
   {
@@ -378,9 +378,9 @@
     "name": "songkick-pacaembu",
     "source_url": "https://www.songkick.com/venues/494316-mercado-livre-arena-pacaembu",
     "output": "feeds/songkick-pacaembu.xml",
-    "items": 6,
+    "items": 5,
     "ok": true,
-    "notes": "scraped 6 events",
+    "notes": "scraped 5 events",
     "kind": "venue-scrape"
   },
   {
@@ -405,9 +405,9 @@
     "name": "carioca-club",
     "source_url": "https://www.clubedoingresso.com/cariocaclub",
     "output": "feeds/carioca-club.xml",
-    "items": 17,
+    "items": 16,
     "ok": true,
-    "notes": "scraped 17 events",
+    "notes": "scraped 16 events",
     "kind": "venue-scrape"
   },
   {
@@ -468,9 +468,9 @@
     "name": "casa-de-francisca",
     "source_url": "https://casadefrancisca.art.br/novo/programacao",
     "output": "feeds/casa-de-francisca.xml",
-    "items": 20,
+    "items": 18,
     "ok": true,
-    "notes": "scraped 20 events",
+    "notes": "scraped 18 events",
     "kind": "venue-scrape"
   },
   {
@@ -495,9 +495,9 @@
     "name": "manifesto-bar",
     "source_url": "https://manifestobar.com.br/bar/programacao/",
     "output": "feeds/manifesto-bar.xml",
-    "items": 11,
+    "items": 8,
     "ok": true,
-    "notes": "scraped 11 events",
+    "notes": "scraped 8 events",
     "kind": "venue-scrape"
   },
   {
@@ -551,7 +551,7 @@
     "output": "feeds/cultura-artistica.xml",
     "items": 0,
     "ok": false,
-    "notes": "fetch failed: HTTPError: HTTP Error 503: Service Temporarily Unavailable",
+    "notes": "fetch failed: RemoteDisconnected: Remote end closed connection without response",
     "kind": "venue-scrape"
   },
   {
@@ -675,9 +675,9 @@
     "name": "antt-cargas-rodoviarias",
     "source_url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirEmentarioANTT&cod_modulo=623&cod_menu=9230",
     "output": "feeds/antt-cargas-rodoviarias.xml",
-    "items": 6,
+    "items": 2,
     "ok": true,
-    "notes": "scraped 6 events",
+    "notes": "scraped 2 events",
     "kind": "venue-scrape"
   },
   {
@@ -756,9 +756,9 @@
     "name": "hangar-110",
     "source_url": "https://www.hangar110.com.br/agenda/",
     "output": "feeds/hangar-110.xml",
-    "items": 11,
+    "items": 10,
     "ok": true,
-    "notes": "scraped 11 events",
+    "notes": "scraped 10 events",
     "kind": "venue-scrape"
   }
 ]
