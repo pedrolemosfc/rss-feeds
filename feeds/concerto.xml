@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="http://concerto.com.br/">
   <channel>
-<lastBuildDate>Tue, 15 Dec 2026 12:48:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 07:01:40 +0000</lastBuildDate>
     <title>Concerto (revista) — RSS</title>
     <link>https://concerto.com.br/</link>
     <description/>
@@ -67,10 +67,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg2MiIsImRpc2xpa2VzIjoiMCJ9?token=cx_h2BD4iCB5aORvCayElNtjkEoYvnKC5fTVtej4piI?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg2MyIsImRpc2xpa2VzIjoiMCJ9?token=p8q2aH0uB0Tmr6yB6IIGXkCCRb1ybOdXh9RWcx4jYuM?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;862&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;863&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -82,14 +82,218 @@
     <guid isPermaLink="false">272981 at http://concerto.com.br</guid>
     </item>
 <item>
+  <title>Orquestra Sinfônica Heliópolis anuncia temporada com doze programas</title>
+  <link>http://concerto.com.br/noticias/musica-classica/orquestra-sinfonica-heliopolis-anuncia-temporada-com-doze-programas</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Sinfônica Heliópolis anuncia temporada com doze programas&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;A Orquestra Sinfônica Heliópolis, agora dirigida pelo maestro Ira Levin, vai apresentar doze programas ao longo da sua temporada 2027, que inclui um amplo repertório, que vai de Haydn à música do século XX.&lt;/p&gt;
+&lt;p&gt;A temporada começa no dia 21 de fevereiro, com as sinfonias nº 4 e nº 8 de Beethoven. Em março, no dia 14, a orquestra toca a &lt;em&gt;Sinfonia nº 32&lt;/em&gt; de Mozart e a &lt;em&gt;Sinfonia nº 3&lt;/em&gt; de Tchaikovsky. No dia 11 de abril, o programa traz a &lt;em&gt;Sinfonia nº 3&lt;/em&gt; de Brahms e o &lt;em&gt;Capricho espanhol&lt;/em&gt;, de Rimsky-Korsakov. O programa de maio, por sua vez, no dia 23, une a abertura de &lt;em&gt;Os mestres cantores de Nuremberg&lt;/em&gt;, de Wagner, com a &lt;em&gt;Sinfonia nº 1&lt;/em&gt; de Mahler. Todos os concertos serão regidos por Ira Levin.&lt;/p&gt;
+&lt;p&gt;Em junho, assume a batuta o maestro Neil Thomson, para dois programas. Nos dias 19 (Teatro Baccarelli) e 20 (Theatro Municipal de São Paulo), a Sinfônica Heliópolis participa da série Aprendiz de Maestro com o espetáculo &lt;em&gt;Pedro e o Lobo&lt;/em&gt;, com música de Prokofiev. E, nos dias 25 (Teatro Baccarelli), 26 e 27 (Sala São Paulo), o grupo participa da série internacional da Tucca com o cine-concerto &lt;em&gt;Amadeus&lt;/em&gt;, com a trilha ao vivo do filme de Milos Forman sobre Mozart.&lt;/p&gt;
+&lt;p&gt;No dia 18 de julho, Levin retorna ao pódio para programa com as &lt;em&gt;Danças de Galánta&lt;/em&gt;, de Kodály, e a &lt;em&gt;Sinfonia nº 7&lt;/em&gt; de Dvorák. Em agosto, no dia 15, a atração é a música de &lt;em&gt;Sonho de uma noite de verão&lt;/em&gt;, de Mendelssohn. No dia 19 de setembro, o programa une a &lt;em&gt;Sinfonia nº 99&lt;/em&gt; de Haydn e as &lt;em&gt;Variações enigma&lt;/em&gt;, de Elgar.&lt;/p&gt;
+&lt;p&gt;A &lt;em&gt;Sinfonia nº 6&lt;/em&gt; de Bruckner é a atração de outubro, no dia 17. Em novembro, no dia 7, o violinista Pablo de León e o violoncelista Rafael Cesário se unem à sinfônica para o &lt;em&gt;Concerto duplo&lt;/em&gt; de Brahms, e o programa tem ainda a &lt;em&gt;Sinfonia Matias, o pintor&lt;/em&gt;, de Hindemith. O encerramento da temporada, no dia 5 de dezembro, será com o &lt;em&gt;Choros nº 6&lt;/em&gt;, de Villa-Lobos, &lt;em&gt;A tragédia de Salomé&lt;/em&gt;, de Schmitt, e &lt;em&gt;La valse&lt;/em&gt;, de Ravel.&lt;/p&gt;
+&lt;p&gt;A Orquestra Juvenil Heliópolis, que tem Paulo Galvão como regente titular, também anunciou sua agenda para 2027, com seis programas ao longo do ano. Entre os destaques, estão obras de Joseph Bologne, Emilie Mayer, Camargo Guarnieri, Beethoven e André Mehmari.&lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Ira Levin e a Sinfônica Heliópolis no Teatro Baccarelli [Divulgação]" data-entity-type="file" data-entity-uuid="29c76f78-9480-423f-890a-e7681ed6d57f" src="http://concerto.com.br/sites/default/files/inline-images/w-heliopolis_ira.jpg" /&gt;
+&lt;figcaption&gt;Ira Levin e a Sinfônica Heliópolis no Teatro Baccarelli [Divulgação]&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;
+ &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 15/12/2026 - 22:16&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-heliopolis_ira.jpg" width="900" height="506" alt="Ira Levin e a Sinfônica Heliópolis no Teatro Baccarelli [Divulgação]" title="Ira Levin e a Sinfônica Heliópolis no Teatro Baccarelli [Divulgação]" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwODgiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjE1IiwiZGlzbGlrZXMiOiIwIn0%3D?token=DZRl84iOuloD-J2OwnU8_jMGoq84SvOO2e80MGxwaao?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;15&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Tue, 15 Dec 2026 22:16:26 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285088 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Ana Paula Schmidt e Lucas Bernardo  - violinos, João Senna - viola e Martina Ströher - violoncelo</title>
+  <link>http://concerto.com.br/roteiros/ana-paula-schmidt-e-lucas-bernardo-violinos-joao-senna-viola-e-martina-stroher-violoncelo</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Ana Paula Schmidt e Lucas Bernardo  - violinos, João Senna - viola e Martina Ströher - violoncelo&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 15/12/2026 - 15:19&lt;/span&gt;
+
+  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
+              &lt;div class="field__item"&gt;Um concerto para o tempo. 4° andar às 17h: Recital Tempo e a Memória. Programa: Bach - Choral Werder munter mein germute, Aria da Suíte nº 3 e Choral Sie soll ich dich empfangen. 3° andar às 17h20: Recital Natureza e a Paisagem. Programa: Ravel – Pavane; e Debussy - Claire de lune. 2° andar às 17h40: Recital Gesto e a Transformação. Programa: Arthur Barbosa - Quarteto 1º e 2º movimentos. Átrio às 18h: Recital Território e a Celebração. Programa: Vivaldi - Verão; Carlos Gomes - Burrico de pau; e Bach - Jesus alegria dos homens.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Data&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-20T17:00:00Z" class="datetime"&gt;dom, 20/12/2026 - 17:00&lt;/time&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1383" hreflang="pt-br"&gt;Porto Alegre, RS&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Local&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/node/231050" hreflang="pt-br"&gt;Fundação Iberê Camargo&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
+              &lt;div class="field__item"&gt;Entrada franca.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Tue, 15 Dec 2026 15:19:20 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285086 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Orquestra Filarmônica Jovens Músicos</title>
+  <link>http://concerto.com.br/roteiros/orquestra-filarmonica-jovens-musicos-5</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Filarmônica Jovens Músicos&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 15/12/2026 - 14:31&lt;/span&gt;
+
+  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
+              &lt;div class="field__item"&gt;Homenagem aos maestros Ernst Mahle e Roberto Tibiriçá. Anderson de Oliveira - regente. Participação: Eliane Tokeshi - violino. &lt;br /&gt;
+&lt;br /&gt;
+&lt;br /&gt;
+ &lt;br /&gt;
+&lt;br /&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Data&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-20T16:00:00Z" class="datetime"&gt;dom, 20/12/2026 - 16:00&lt;/time&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1417" hreflang="pt-br"&gt;Piracicaba, SP&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Local&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/node/268895" hreflang="pt-br"&gt;Catedral Santo Antônio de Piracicaba&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
+              &lt;div class="field__item"&gt;Entrada franca.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Tue, 15 Dec 2026 14:31:27 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285085 at http://concerto.com.br</guid>
+    </item>
+<item>
   <title>Compositor brasileiro Felipe Lara recebe o Grawemeyer Music Award</title>
   <link>http://concerto.com.br/noticias/musica-classica/compositor-brasileiro-felipe-lara-recebe-o-grawemeyer-music-award</link>
   <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Compositor brasileiro Felipe Lara recebe o Grawemeyer Music Award&lt;/span&gt;
 
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;O compositor brasileiro recebeu o Grawemeyer Music Award, o mais importante prêmio da composição internacional. Ele é o primeiro compositor sul-americano a ganhar o prêmio e foi escolhido pela obra &lt;em&gt;Concerto duplo&lt;/em&gt;, escrito para Esperanza Spalding e Claire Chase.&lt;/p&gt;
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;Lara é o primeiro compositor sul-americano a receber o prêmio, um dos mais importantes do mundo, no valor de USD 100 mil; cerimônia de premiação será em abril, em Louisville&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;O compositor brasileiro Felipe Lara recebeu o Grawemeyer Music Award, o mais importante prêmio da composição internacional. Ele é o primeiro compositor sul-americano a ganhar o prêmio e foi escolhido pela obra &lt;em&gt;Concerto duplo&lt;/em&gt;, escrito para Esperanza Spalding e Claire Chase.&lt;/p&gt;
 &lt;p&gt;Ganhadores do prêmio no passado incluem nomes como Pierre Boulez, Gyorgy Ligeti, Witold Lutoslavski, Harry Birtwistle, Toru Takemitsu, Krisztof Penderecki, John Adams, Kaija Saariaho, Gyorgy Kurtag, Thomas Adès e Esa Pekka Salonen.&lt;/p&gt;
 &lt;p&gt;“É com grande entusiasmo e humildade que anuncio ter recebido o prêmio. Sou eternamente grato a Claire Chase, Esperanza Spalding, Susanna Mälkki, à Orquestra Filarmônica de Helsinque e à Filarmônica de Los Angeles pela jornada musical e por darem vida a esta obra. É especialmente significativo ser o primeiro sul-americano a conquistar este prêmio”, disse Lara em suas redes sociais.&lt;/p&gt;
-&lt;p&gt;Em 2024, Felipe Lara já havia sido finalista do Prêmio Pulitzer de música pela obra. Na época, o crítico Irineu Franco Perpetuo escreveu no Site CONCERTO que “o Concerto duplo mostra seu fôlego não apenas no virtuosismo das solistas, como na originalidade da escrita orquestral”. “Lara divide a orquestra em duas, afinadas com um quarto de tom de diferença, e joga o tempo todo com a oposição entre sonoridades cheias e camerísticas, produzindo momentos feéricos.”&lt;/p&gt;
+&lt;p&gt;Em 2024, Felipe Lara já havia sido finalista do Prêmio Pulitzer de música pela obra. Na época, o crítico Irineu Franco Perpetuo escreveu no Site CONCERTO que “o &lt;em&gt;Concerto duplo&lt;/em&gt; mostra seu fôlego não apenas no virtuosismo das solistas, como na originalidade da escrita orquestral”. “Lara divide a orquestra em duas, afinadas com um quarto de tom de diferença, e joga o tempo todo com a oposição entre sonoridades cheias e camerísticas, produzindo momentos feéricos.”&lt;/p&gt;
 &lt;p&gt;Lara falou à Revista CONCERTO em 2019 sobre o trabalho na peça: “Minha ideia inicial foi tratar e fundir as duas solistas e seus timbres como um solista composto, uma espécie de hidra que canta, toca contrabaixo, flautas em dó, flauta glissando e flauta contrabaixo, em diferentes combinações e momentos. Contudo, a ideia principal foi reinterpretar o gênero do concerto duplo, propondo uma obra que explora aspectos de música oral, improvisada, música de concerto, diferentes formas da canção em diferentes línguas. O desafio que me coloquei foi negociar várias vertentes musicais que me formaram, de música popular, rock, jazz e música de concerto, sob o olhar/a escuta do presente, além do êxtase de desafiar incríveis colaboradoras com situações musicais que nenhum de nós envolvidos jamais habitamos”.&lt;/p&gt;
 &lt;figure role="group" class="caption caption-img"&gt;
 &lt;img alt="O compositor brasileiro Felipe Lara [Divulgação]" data-entity-type="file" data-entity-uuid="32a58cfd-75e7-4033-a358-85d0fd42b298" src="http://concerto.com.br/sites/default/files/inline-images/w-Felipe_Lara_RMP7M_F030%20%281%29.jpg" /&gt;
@@ -137,10 +341,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwODQiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjE3IiwiZGlzbGlrZXMiOiIwIn0%3D?token=vpiPQAlUcAwo-7f7dWtPZgPYsrapS56J_AU-SZHBB0o?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwODQiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjMxIiwiZGlzbGlrZXMiOiIwIn0%3D?token=FyGQzKpzpRg2AY9aXNeXrUN54Eox97cyxDt5ReeTWq4?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;17&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;31&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -357,208 +561,6 @@
   <pubDate>Mon, 14 Dec 2026 18:01:21 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">285080 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Balé O quebra-nozes, de Tchaikovsky</title>
-  <link>http://concerto.com.br/roteiros/bale-o-quebra-nozes-de-tchaikovsky-363</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Balé O quebra-nozes, de Tchaikovsky&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 14/12/2026 - 14:55&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Cisne Negro Cia. de Dança. Dany Bittencourt – direção artística e coreografia. Participação: Isabella Gasparaini, Márcia Jaqueline, Cícero Gomes e Ana Botafogo – bailarinos. Felipe Carvalhido – ator.&lt;br /&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-30T20:00:00Z" class="datetime"&gt;qua, 30/12/2026 - 20:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1380" hreflang="pt-br"&gt;São Paulo, SP&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/teatro-sergio-cardoso" hreflang="und"&gt;Teatro Sérgio Cardoso (856 lugares)&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;R$ 50 a R$ 250. Vendas: https://site.bileto.sympla.com.br/teatrosantander/.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 14 Dec 2026 14:55:42 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285077 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Balé O quebra-nozes, de Tchaikovsky</title>
-  <link>http://concerto.com.br/roteiros/bale-o-quebra-nozes-de-tchaikovsky-362</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Balé O quebra-nozes, de Tchaikovsky&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 14/12/2026 - 14:55&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Cisne Negro Cia. de Dança. Dany Bittencourt – direção artística e coreografia. Participação: Isabella Gasparaini, Márcia Jaqueline, Cícero Gomes e Ana Botafogo – bailarinos. Felipe Carvalhido – ator.&lt;br /&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-representations field--type-string field--label-above"&gt;
-    &lt;div class="field__label"&gt;Reapresentações&lt;/div&gt;
-              &lt;div class="field__item"&gt;dia 30 às 20h.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-29T20:00:00Z" class="datetime"&gt;ter, 29/12/2026 - 20:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1380" hreflang="pt-br"&gt;São Paulo, SP&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/teatro-sergio-cardoso" hreflang="und"&gt;Teatro Sérgio Cardoso (856 lugares)&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;R$ 50 a R$ 250. Vendas: https://site.bileto.sympla.com.br/teatrosantander/.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 14 Dec 2026 14:55:05 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285076 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Balé O quebra-nozes, de Tchaikovsky</title>
-  <link>http://concerto.com.br/roteiros/bale-o-quebra-nozes-de-tchaikovsky-361</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Balé O quebra-nozes, de Tchaikovsky&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 14/12/2026 - 14:53&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Cisne Negro Cia. de Dança. Dany Bittencourt – direção artística e coreografia. Participação: Isabella Gasparaini, Márcia Jaqueline, Cícero Gomes e Ana Botafogo – bailarinos. Felipe Carvalhido – ator.&lt;br /&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-representations field--type-string field--label-above"&gt;
-    &lt;div class="field__label"&gt;Reapresentações&lt;/div&gt;
-              &lt;div class="field__item"&gt;às 20h, e dia 30 às 20h.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-29T16:00:00Z" class="datetime"&gt;ter, 29/12/2026 - 16:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1380" hreflang="pt-br"&gt;São Paulo, SP&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/teatro-sergio-cardoso" hreflang="und"&gt;Teatro Sérgio Cardoso (856 lugares)&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;R$ 50 a R$ 250. Vendas: https://site.bileto.sympla.com.br/teatrosantander/.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 14 Dec 2026 14:53:49 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285075 at http://concerto.com.br</guid>
     </item>
 
   </channel>

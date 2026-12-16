@@ -12,7 +12,7 @@
 	<atom:link href="https://www.tokiomarinehall.com.br/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.tokiomarinehall.com.br/</link>
 	<description>Espelho do RSS nativo do Tokio Marine Hall</description>
-	<lastBuildDate>Tue, 15 Dec 2026 12:47:57 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 07:01:37 +0000</lastBuildDate>
 	<language>pt-BR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,22 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=6.6.12</generator>
 	<item>
+		<title>NAZARETH + WHITE LION</title>
+		<link>https://www.tokiomarinehall.com.br/nazareth-white-lion/</link>
+		
+		<dc:creator><![CDATA[Tiago Miranda]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 15:27:09 +0000</pubDate>
+				<category><![CDATA[Shows]]></category>
+		<guid isPermaLink="false">https://www.tokiomarinehall.com.br/?p=5950</guid>
+
+					<description><![CDATA[<p>NAZARETH + WHITE LION</p>
+<p>O post <a rel="nofollow" href="https://www.tokiomarinehall.com.br/nazareth-white-lion/">NAZARETH + WHITE LION</a> apareceu primeiro em <a rel="nofollow" href="https://www.tokiomarinehall.com.br">Tokio Marine Hall</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>ELI SOARES &#038; TON CARFI</title>
 		<link>https://www.tokiomarinehall.com.br/eli-soares-ton-carfi/</link>
 		
@@ -163,22 +179,6 @@
 		
 		
 			</item>
-		<item>
-		<title>Tarja</title>
-		<link>https://www.tokiomarinehall.com.br/tarja-3/</link>
-		
-		<dc:creator><![CDATA[Tiago Miranda]]></dc:creator>
-		<pubDate>Fri, 25 Sep 2026 14:56:38 +0000</pubDate>
-				<category><![CDATA[Shows]]></category>
-		<guid isPermaLink="false">https://www.tokiomarinehall.com.br/?p=5807</guid>
-
-					<description><![CDATA[<p>Tarja</p>
-<p>O post <a rel="nofollow" href="https://www.tokiomarinehall.com.br/tarja-3/">Tarja</a> apareceu primeiro em <a rel="nofollow" href="https://www.tokiomarinehall.com.br">Tokio Marine Hall</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
 	</channel>
 </rss>
 
@@ -187,5 +187,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Lazy Loading (feed)
 
-Served from: www.tokiomarinehall.com.br @ 2026-12-15 09:47:57 by W3 Total Cache
+Served from: www.tokiomarinehall.com.br @ 2026-12-16 04:01:37 by W3 Total Cache
 -->
