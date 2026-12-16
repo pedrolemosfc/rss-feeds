@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="http://concerto.com.br/">
   <channel>
-<lastBuildDate>Wed, 16 Dec 2026 07:01:40 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 19:00:00 +0000</lastBuildDate>
     <title>Concerto (revista) — RSS</title>
     <link>https://concerto.com.br/</link>
     <description/>
@@ -67,10 +67,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg2MyIsImRpc2xpa2VzIjoiMCJ9?token=p8q2aH0uB0Tmr6yB6IIGXkCCRb1ybOdXh9RWcx4jYuM?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg2NSIsImRpc2xpa2VzIjoiMCJ9?token=zg5cPDLufGX02kyTEKLAIaQ5T2iDJ-1rv2J-W3-p-i8?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;863&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;865&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -80,6 +80,453 @@
   <pubDate>Sat, 18 May 2030 23:19:43 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">272981 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Após suspensão temporária, votação do Prêmio CONCERTO é retomada</title>
+  <link>http://concerto.com.br/noticias/reportagem/apos-suspensao-temporaria-votacao-do-premio-concerto-e-retomada</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Após suspensão temporária, votação do Prêmio CONCERTO é retomada&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;Movimentação atípica foi motivada por mobilização decorrente de compartilhamentos nas redes sociais; prazo para votar permanece até às 23h59 do dia 20 de dezembro&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;A votação do público para o Prêmio CONCERTO foi retomada às 14h30 desta terça-feira, após uma suspensão temporária motivada por uma movimentação atípica identificada pela empresa Polls for Pages, responsável pelo funcionamento da enquete. Os registros apontavam inicialmente “fortes indícios de uma ação anormal” [&lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/reportagem/apos-fortes-indicios-de-interferencia-votacao-do-publico-do-premio-concerto-e" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;clique aqui para ler&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;].&lt;/p&gt;
+&lt;p&gt;Após análise técnica, contudo, a empresa informou que não foi identificada uma origem única ou um provedor específico responsável pelo aumento repentino das votações, o que não permitiu confirmar a hipótese inicial de uma ação automatizada por robôs.&lt;/p&gt;
+&lt;p&gt;Paralelamente, a Revista CONCERTO recebeu a informação de que a votação havia sido divulgada por uma conta popular nas redes sociais, com mais de 30 milhões de seguidores, o que ajuda a explicar o crescimento extraordinário do número de participantes.&lt;/p&gt;
+&lt;p&gt;Esses novos elementos levam à conclusão de que o aumento expressivo de votos tenha sido provocado por uma ampla mobilização do público, orgânica, decorrente da repercussão da enquete nas redes sociais.&lt;/p&gt;
+&lt;p&gt;Diante dessas informações, a Revista CONCERTO decidiu retomar a votação, que permanecerá aberta até as 23h59 de domingo, 20 de dezembro, conforme o calendário originalmente previsto.&lt;/p&gt;
+&lt;p&gt;A Revista CONCERTO lamenta a suspensão temporária da enquete e agradece a compreensão dos participantes. Reafirmamos nosso compromisso com a transparência e a integridade do processo, bem como com a correta contabilização dos votos registrados.&lt;/p&gt;
+&lt;p&gt;Se você ainda não votou, &lt;u&gt;&lt;a href="https://www.concerto.com.br/noticias/premio-concerto-2026-votacao-do-publico" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;clique aqui&lt;/span&gt;&lt;/a&gt;&lt;/u&gt; para participar da votação do público do Prêmio CONCERTO 2026.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Prêmio CONCERTO 2026" data-entity-type="file" data-entity-uuid="e94bdcfd-d971-44a3-9daa-d3a12ed1a383" src="http://concerto.com.br/sites/default/files/inline-images/w-card_PREMIO_2026_2%20%281%29_0.jpg" /&gt;&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qua, 16/12/2026 - 18:07&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-card_PREMIO_2026_2%20%281%29_0.jpg" width="900" height="550" alt="Prêmio CONCERTO 2026" title="Prêmio CONCERTO 2026" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/reportagem" hreflang="pt-br"&gt;Reportagem&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Tags&lt;/div&gt;
+          &lt;div class="field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/3476" hreflang="pt-br"&gt;Prêmio CONCERTO 2026&lt;/a&gt;&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwOTYiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjMiLCJkaXNsaWtlcyI6IjAifQ%3D%3D?token=HMCC9xstmu-roPJxcmRPuRwBoVgL8G3J83iEMfaGXRg?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;3&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 16 Dec 2026 18:07:39 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285096 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Após “fortes indícios” de interferência, votação do público do Prêmio CONCERTO é suspensa temporariamente</title>
+  <link>http://concerto.com.br/noticias/reportagem/apos-fortes-indicios-de-interferencia-votacao-do-publico-do-premio-concerto-e</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Após “fortes indícios” de interferência, votação do público do Prêmio CONCERTO é suspensa temporariamente&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;Revista CONCERTO aguarda conclusão de análise para decidir se retomará a votação&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;A votação do público do Prêmio CONCERTO foi suspensa temporariamente após a identificação de uma movimentação atípica que comprometeu a confiabilidade dos resultados.&lt;/p&gt;
+&lt;p&gt;A enquete, realizada por meio da plataforma Polls for Pages, transcorria normalmente desde sua abertura e havia registrado cerca de 4 mil participações ao longo dos primeiros nove dias de votação. No entanto, entre a tarde e a noite de segunda-feira, 14 de dezembro, ocorreu um crescimento repentino e incomum no número de votos recebidos.&lt;/p&gt;
+&lt;p&gt;Segundo uma primeira análise realizada pela plataforma utilizada na votação, “o comportamento dos participantes sofreu uma alteração abrupta a partir das 19h daquele dia”. &lt;/p&gt;
+&lt;p&gt;Uma mesma combinação de respostas passou a distorcer a votação registrada no sistema e, em poucas horas, o total de participações saltou das cerca de 4 mil para mais de 10 mil votos, chegando na manhã de terça-feira a ultrapassar 13 mil submissões registradas.&lt;/p&gt;
+&lt;p&gt;Os registros apontam “fortes indícios de uma ação anormal”. Ao mesmo tempo, a empresa informou que não foi identificada uma origem única ou um provedor específico responsável pelo aumento repentino das votações, mas não descarta que houve utilização de robôs automatizados.&lt;/p&gt;
+&lt;p&gt;Diante desse cenário e visando preservar a integridade do processo, a Revista CONCERTO optou por interromper temporariamente a votação e aguardar a conclusão das verificações técnicas em andamento.&lt;/p&gt;
+&lt;p&gt;A partir da resposta que receberemos, decidiremos o que será feito. Lamentamos o ocorrido e pedimos a compreensão de todos. Reafirmamos nosso compromisso com a transparência e a credibilidade da votação do público do Prêmio CONCERTO.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Prêmio CONCERTO 2026" data-entity-type="file" data-entity-uuid="eb73c3e3-6a38-454a-83cb-7ed581d94302" src="http://concerto.com.br/sites/default/files/inline-images/w-card_PREMIO_2026_2%20%281%29.jpg" /&gt;&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qua, 16/12/2026 - 14:46&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-card_PREMIO_2026_2%20%281%29.jpg" width="900" height="550" alt="Prêmio CONCERTO 2026" title="Prêmio CONCERTO 2026" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/reportagem" hreflang="pt-br"&gt;Reportagem&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Tags&lt;/div&gt;
+          &lt;div class="field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/3476" hreflang="pt-br"&gt;Prêmio CONCERTO 2026&lt;/a&gt;&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+    
+&lt;article data-comment-user-id="19274" id="comment-982" class="comment js-comment"&gt;
+    &lt;mark class="hidden" data-comment-timestamp="1797443465"&gt;&lt;/mark&gt;
+
+  &lt;footer class="comment__meta"&gt;
+    &lt;article typeof="schema:Person" about="http://concerto.com.br/user/19274" class="profile"&gt;
+  &lt;/article&gt;
+
+    &lt;p class="comment__submitted"&gt;Enviado por &lt;span lang="" about="http://concerto.com.br/user/19274" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Kenia Lima&lt;/span&gt; em qua, 16/12/2026 - 17:51&lt;/p&gt;
+
+        
+    &lt;a href="http://concerto.com.br/comment/982#comment-982" hreflang="pt-br"&gt;Link permanente&lt;/a&gt;
+  &lt;/footer&gt;
+
+  &lt;div class="content"&gt;
+          
+      &lt;h3&gt;&lt;a href="http://concerto.com.br/comment/982#comment-982" class="permalink" rel="bookmark" hreflang="pt-br"&gt;Acredito que não sendo bots…&lt;/a&gt;&lt;/h3&gt;
+      
+        
+            &lt;div class="clearfix text-formatted field field--name-comment-body field--type-text-long field--label-hidden field__item"&gt;&lt;p&gt;Acredito que não sendo bots isso possa ser resultado da divulgação dos artistas em suas redes sociais, gostaria de deixar meu voto registrado por escrito aqui : Lorena pires, na categoria jovem talento e Conceição Evaristo uma ópera de escrevivência, na categoria inovação&lt;/p&gt;
+&lt;/div&gt;
+      &lt;drupal-render-placeholder callback="flag.link_builder:build" arguments="0=comment&amp;1=982&amp;2=denunciar" token="LB40J4M6PGe37iYrYqe1wKJRk5p5w1UDwJttl-wxV1M"&gt;&lt;/drupal-render-placeholder&gt;
+  &lt;/div&gt;
+&lt;/article&gt;
+
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwOTMiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjIyIiwiZGlzbGlrZXMiOiIwIn0%3D?token=11Rjv71o0HwwEwabcCc6oi92uL-6JrK5F77coBWs75s?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;22&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 16 Dec 2026 14:46:52 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285093 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>[ON-LINE] Sala de Concerto</title>
+  <link>http://concerto.com.br/roteiros/line-sala-de-concerto</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;[ON-LINE] Sala de Concerto&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qua, 16/12/2026 - 12:35&lt;/span&gt;
+
+  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
+              &lt;div class="field__item"&gt;Gala lírica gravada com exclusividade no Teatro Levino de Alcântara, da Escola de Música de Brasília (EMB), em Brasília.Orquestra Sinfônica da Escola de Música de Brasília. Deyvison Miranda - regente. André Vidal, Andréia Maulaz, Ariadna Moreira, Janette Dornellas, Joyce Moreira e Iury Pinheiro - cantores. Programa: obras de Bizet, Mozart, Puccini, Carlos Gomes e Verdi. Apresentação: Pedro Pontes. &lt;br /&gt;
+ &lt;br /&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Data&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-18T17:00:00Z" class="datetime"&gt;sex, 18/12/2026 - 17:00&lt;/time&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1382" hreflang="pt-br"&gt;Rio de Janeiro, RJ&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Local&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/node/240856" hreflang="pt-br"&gt;Rádio MEC FM&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 16 Dec 2026 12:35:15 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285092 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Marcelo Lehninger rege Orquestra Sinfônica Brasileira</title>
+  <link>http://concerto.com.br/noticias/musica-classica/marcelo-lehninger-rege-orquestra-sinfonica-brasileira</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Marcelo Lehninger rege Orquestra Sinfônica Brasileira&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;A Orquestra Sinfônica Brasileira volta a se apresentar nos dias 17 e 18 na Cidade das Artes, no Rio de Janeiro, para encerrar sua temporada 2026. O programa, da Série Mundo – Alemanha, será regido pelo maestro brasileiro radicado nos Estados Unidos Marcelo Lehninger. &lt;/p&gt;
+&lt;p&gt;O repertório começa com a &lt;em&gt;Abertura Festival Acadêmico&lt;/em&gt;, de Brahms; em seguida, vem a &lt;em&gt;Brasiliana nº 3&lt;/em&gt;, de Radamés Gnattali; e, por fim, a Suíte &lt;em&gt;O cavaleiro da rosa&lt;/em&gt;, de Strauss. &lt;/p&gt;
+&lt;p&gt;Extraída da ópera &lt;em&gt;O Cavaleiro da rosa&lt;/em&gt;, a suíte condensa as páginas mais emblemáticas e cativantes da partitura original, indo do impulso apaixonado do prelúdio do primeiro ato à transparência extática do famoso trio final, passando pela cena da apresentação da Rosa de Prata e pelas valsas vienenses associadas ao Barão Ochs.&lt;/p&gt;
+&lt;p&gt;Veja &lt;a href="https://www.concerto.com.br/roteiros/2026-12-17" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;mais detalhes&lt;/span&gt;&lt;/a&gt; no Roteiro do Site CONCERTO&lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Marcelo Lehninger [Divulgação]" data-entity-type="file" data-entity-uuid="9a3b6dea-dcc8-41c8-9896-adbf66b93d05" src="http://concerto.com.br/sites/default/files/inline-images/w-marcelo_lehninger_0.jpg" /&gt;
+&lt;figcaption&gt;Marcelo Lehninger [Divulgação]&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qua, 16/12/2026 - 10:27&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-marcelo_lehninger_0.jpg" width="900" height="551" alt="Marcelo Lehninger [Divulgação]" title="Marcelo Lehninger [Divulgação]" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwOTEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjExIiwiZGlzbGlrZXMiOiIwIn0%3D?token=cA2g3UG8JWt0WN4kIM4c7C7MtI6Jn4Kbesrgg-cO1g8?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;11&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 16 Dec 2026 10:27:52 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285091 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Osesp encerra temporada com a ‘Sinfonia nº 9’ de Mahler</title>
+  <link>http://concerto.com.br/noticias/musica-classica/osesp-encerra-temporada-com-sinfonia-no-9-de-mahler</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Osesp encerra temporada com a ‘Sinfonia nº 9’ de Mahler&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;A Orquestra Sinfônica do Estado de São Paulo encerra sua temporada de concertos nesta semana com três apresentações da &lt;em&gt;Sinfonia nº 9 &lt;/em&gt;de Mahler. O grupo tem se dedicado a gravar as sinfonias do compositor – no início de dezembro, havia sido a vez da &lt;em&gt;Sinfonia nº 5&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;“O discurso da &lt;em&gt;Nona&lt;/em&gt; reflete o projeto das sinfonias de Mahler como um todo. Em sua música há sempre algo distorcido, desconfortável, fora do lugar. O resultado é um ruído irônico que revela uma ação estética contundente: a insistência na fragmentação progressiva de um mundo musical familiar”, escreve Ana Cursino Guariglia sobre a obra em texto publicado na edição de dezembro da Revista CONCERTO [leia &lt;strong&gt;&lt;a href="https://concerto.com.br/node/284843" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;aqui&lt;/span&gt;&lt;/a&gt;&lt;/strong&gt;; acesso exclusivo para assinantes].&lt;/p&gt;
+&lt;p&gt;“Por isso, a morte, na &lt;em&gt;Nona&lt;/em&gt;, talvez represente mais transformação que extinção pura e simples. A obra fecha uma pesquisa composicional que moldou novas formas em diálogo com a tradição. Nesse sentido, a Nona de Mahler não representa um obituário, mas um testamento que lega ao futuro da música uma importante herança.”&lt;/p&gt;
+&lt;p&gt;No andante comodo que inicia a obra, temas luminosos falham em estabelecer-se e acabam cedendo espaço a uma marcha fúnebre anunciada pelos metais. O segundo movimento transforma um inocente tema de Ländler, uma dança campestre, em uma valsa vertiginosa. Já o rondó do terceiro movimento intensifica a instabilidade provocada pelo segundo. E a sinfonia fecha com a absoluta suspensão do tempo.&lt;/p&gt;
+&lt;p&gt;Veja &lt;a href="https://www.concerto.com.br/roteiros/2026-12-17" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;mais detalhes&lt;/span&gt;&lt;/a&gt; no Roteiro do Site CONCERTO&lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Thierry Fischer à frente da Osesp [Divulgação]" data-entity-type="file" data-entity-uuid="bafe9cd7-f6e8-4be3-a5e9-3d23d3b62cd1" src="http://concerto.com.br/sites/default/files/inline-images/w-fischer%20%281%29%20%281%29.jpg" /&gt;
+&lt;figcaption&gt;Thierry Fischer à frente da Osesp [Divulgação]&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qua, 16/12/2026 - 10:22&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-fischer%20%281%29%20%281%29.jpg" width="900" height="600" alt="Thierry Fischer à frente da Osesp [Divulgação]" title="Thierry Fischer à frente da Osesp [Divulgação]" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwOTAiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjExIiwiZGlzbGlrZXMiOiIwIn0%3D?token=2lCqnEXTdW-ZrweK0mPPgslHxMNqetYxpVu8W8l8fWc?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;11&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 16 Dec 2026 10:22:52 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285090 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Filarmônica de Minas Gerais e Grupo Corpo fazem espetáculo baseado em Mozart</title>
+  <link>http://concerto.com.br/noticias/danca/filarmonica-de-minas-gerais-e-grupo-corpo-fazem-espetaculo-baseado-em-mozart</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Filarmônica de Minas Gerais e Grupo Corpo fazem espetáculo baseado em Mozart&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;A Orquestra Filarmônica de Minas Gerais e o Grupo Corpo se unem nesta semana no palco da Sala Minas Gerais para um espetáculo baseado na obra de Mozart. Estarão em cena também o coro Concentus Musicus de Belo Horizonte e os cantores Lina Mendes (soprano), Bárbara Brasil (mezzo-soprano), Anibal Mancini (tenor) e Luís Felipe Sousa (baixo-barítono).&lt;/p&gt;
+&lt;p&gt;Na primeira parte, a orquestra interpreta a &lt;em&gt;Sinfonia nº 36 em dá maior K.425, “Linz”&lt;/em&gt;. E, na segunda parte, o Corpo se junta aos músicos para a &lt;em&gt;Missa do Orfanato&lt;/em&gt; – coreografia de 1989, considerada um dos marcos na evolução da linguagem coreográfica de Rodrigo Pederneiras e na direção artística de Paulo Pederneiras. Será a primeira vez que o Corpo dança essa peça com orquestra ao vivo.&lt;/p&gt;
+&lt;p&gt;“Os primeiros acordes da &lt;em&gt;Missa do Orfanato&lt;/em&gt;, um dramático Kyrie, encontram os bailarinos sob uma luz vinda de cima, como de uma claraboia; os corpos, no entanto, não sugerem estado de prece ou transe: costas eretas, corpos tensos, caminhando com dificuldade. A coreografia de Rodrigo Pederneiras enfatiza não a elevação espiritual ou o desprendimento da carne, mas o seu oposto: inquietude, sufocamento, a derrocada em quedas sucessivas”, diz a apresentação da coreografia.&lt;/p&gt;
+&lt;p&gt;“Ao contrário do que motiva a composição – a consagração do espaço religioso, a elevação, o sagrado -, os figurinos de Freusa Zechmeister se distanciam da solenidade, do cerimonial: são trajes do cotidiano – vestidos, ternos – complementados pela maquiagem borrada em torno dos olhos, criando uma máscara de angústia.”&lt;/p&gt;
+&lt;p&gt;Veja &lt;a href="https://concerto.com.br/roteiros/2026-12-17" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;mais detalhes&lt;/span&gt;&lt;/a&gt; no Roteiro do Site CONCERTO&lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Cena de 'Missa do Orfanato' [Divulgação/José Luiz Pederneiras]" data-entity-type="file" data-entity-uuid="2066fd93-02f9-4249-a940-5c88b2b5f18e" src="http://concerto.com.br/sites/default/files/inline-images/w-Missa%20do%20Orfanato%20-%20Jos%C3%A9%20Luiz%20Pederneiras.jpg" /&gt;
+&lt;figcaption&gt;Cena de 'Missa do Orfanato' [Divulgação/José Luiz Pederneiras]&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qua, 16/12/2026 - 10:20&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-Missa%20do%20Orfanato%20-%20Jos%C3%A9%20Luiz%20Pederneiras.jpg" width="900" height="534" alt="Cena de 'Missa do Orfanato' [Divulgação/José Luiz Pederneiras]" title="Cena de 'Missa do Orfanato' [Divulgação/José Luiz Pederneiras]" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/danca" hreflang="pt-br"&gt;Dança&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwODkiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjEyIiwiZGlzbGlrZXMiOiIwIn0%3D?token=tgvMzelfNeKUnTSaKXgzRcdmUSrm3iQpgElQRs09Ncw?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;12&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 16 Dec 2026 10:20:39 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285089 at http://concerto.com.br</guid>
     </item>
 <item>
   <title>Orquestra Sinfônica Heliópolis anuncia temporada com doze programas</title>
@@ -139,10 +586,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwODgiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjE1IiwiZGlzbGlrZXMiOiIwIn0%3D?token=DZRl84iOuloD-J2OwnU8_jMGoq84SvOO2e80MGxwaao?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwODgiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjIzIiwiZGlzbGlrZXMiOiIwIn0%3D?token=oLmUIo0N4kc_GI298ugAupknAp3Y1Zj4oFmMbIslzq0?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;15&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;23&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -215,352 +662,6 @@
   <pubDate>Tue, 15 Dec 2026 15:19:20 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">285086 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Orquestra Filarmônica Jovens Músicos</title>
-  <link>http://concerto.com.br/roteiros/orquestra-filarmonica-jovens-musicos-5</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Filarmônica Jovens Músicos&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 15/12/2026 - 14:31&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Homenagem aos maestros Ernst Mahle e Roberto Tibiriçá. Anderson de Oliveira - regente. Participação: Eliane Tokeshi - violino. &lt;br /&gt;
-&lt;br /&gt;
-&lt;br /&gt;
- &lt;br /&gt;
-&lt;br /&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-20T16:00:00Z" class="datetime"&gt;dom, 20/12/2026 - 16:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1417" hreflang="pt-br"&gt;Piracicaba, SP&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/node/268895" hreflang="pt-br"&gt;Catedral Santo Antônio de Piracicaba&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;Entrada franca.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Tue, 15 Dec 2026 14:31:27 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285085 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Compositor brasileiro Felipe Lara recebe o Grawemeyer Music Award</title>
-  <link>http://concerto.com.br/noticias/musica-classica/compositor-brasileiro-felipe-lara-recebe-o-grawemeyer-music-award</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Compositor brasileiro Felipe Lara recebe o Grawemeyer Music Award&lt;/span&gt;
-
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;Lara é o primeiro compositor sul-americano a receber o prêmio, um dos mais importantes do mundo, no valor de USD 100 mil; cerimônia de premiação será em abril, em Louisville&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;O compositor brasileiro Felipe Lara recebeu o Grawemeyer Music Award, o mais importante prêmio da composição internacional. Ele é o primeiro compositor sul-americano a ganhar o prêmio e foi escolhido pela obra &lt;em&gt;Concerto duplo&lt;/em&gt;, escrito para Esperanza Spalding e Claire Chase.&lt;/p&gt;
-&lt;p&gt;Ganhadores do prêmio no passado incluem nomes como Pierre Boulez, Gyorgy Ligeti, Witold Lutoslavski, Harry Birtwistle, Toru Takemitsu, Krisztof Penderecki, John Adams, Kaija Saariaho, Gyorgy Kurtag, Thomas Adès e Esa Pekka Salonen.&lt;/p&gt;
-&lt;p&gt;“É com grande entusiasmo e humildade que anuncio ter recebido o prêmio. Sou eternamente grato a Claire Chase, Esperanza Spalding, Susanna Mälkki, à Orquestra Filarmônica de Helsinque e à Filarmônica de Los Angeles pela jornada musical e por darem vida a esta obra. É especialmente significativo ser o primeiro sul-americano a conquistar este prêmio”, disse Lara em suas redes sociais.&lt;/p&gt;
-&lt;p&gt;Em 2024, Felipe Lara já havia sido finalista do Prêmio Pulitzer de música pela obra. Na época, o crítico Irineu Franco Perpetuo escreveu no Site CONCERTO que “o &lt;em&gt;Concerto duplo&lt;/em&gt; mostra seu fôlego não apenas no virtuosismo das solistas, como na originalidade da escrita orquestral”. “Lara divide a orquestra em duas, afinadas com um quarto de tom de diferença, e joga o tempo todo com a oposição entre sonoridades cheias e camerísticas, produzindo momentos feéricos.”&lt;/p&gt;
-&lt;p&gt;Lara falou à Revista CONCERTO em 2019 sobre o trabalho na peça: “Minha ideia inicial foi tratar e fundir as duas solistas e seus timbres como um solista composto, uma espécie de hidra que canta, toca contrabaixo, flautas em dó, flauta glissando e flauta contrabaixo, em diferentes combinações e momentos. Contudo, a ideia principal foi reinterpretar o gênero do concerto duplo, propondo uma obra que explora aspectos de música oral, improvisada, música de concerto, diferentes formas da canção em diferentes línguas. O desafio que me coloquei foi negociar várias vertentes musicais que me formaram, de música popular, rock, jazz e música de concerto, sob o olhar/a escuta do presente, além do êxtase de desafiar incríveis colaboradoras com situações musicais que nenhum de nós envolvidos jamais habitamos”.&lt;/p&gt;
-&lt;figure role="group" class="caption caption-img"&gt;
-&lt;img alt="O compositor brasileiro Felipe Lara [Divulgação]" data-entity-type="file" data-entity-uuid="32a58cfd-75e7-4033-a358-85d0fd42b298" src="http://concerto.com.br/sites/default/files/inline-images/w-Felipe_Lara_RMP7M_F030%20%281%29.jpg" /&gt;
-&lt;figcaption&gt;O compositor brasileiro Felipe Lara [Divulgação]&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 14/12/2026 - 22:48&lt;/span&gt;
-
-  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-Felipe_Lara_RMP7M_F030%20%281%29.jpg" width="800" height="533" alt="O compositor brasileiro Felipe Lara [Divulgação]" title="O compositor brasileiro Felipe Lara [Divulgação]" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
-    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
-    &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUwODQiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjMxIiwiZGlzbGlrZXMiOiIwIn0%3D?token=FyGQzKpzpRg2AY9aXNeXrUN54Eox97cyxDt5ReeTWq4?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
-    &lt;/div&gt;
-
-          &lt;span id="like" class="spanLike"&gt;31&lt;/span&gt;
-    &lt;/div&gt;
-
-&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 14 Dec 2026 22:48:27 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285084 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Orquestra Jovem de Música Brasileira</title>
-  <link>http://concerto.com.br/roteiros/orquestra-jovem-de-musica-brasileira-0</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Jovem de Música Brasileira&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 14/12/2026 - 20:14&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Participação: Ayrton Montarroyos - cantor. Programa: repertório dedicado à diversidade da produção musical nacional, com obras instrumentais e canções de compositores brasileiros, incluindo autores curitibanos. &lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-18T20:00:00Z" class="datetime"&gt;sex, 18/12/2026 - 20:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1385" hreflang="pt-br"&gt;Curitiba, PR&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/teatro-paiol" hreflang="und"&gt;Teatro Paiol&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;R$ 15. Vendas: https://comprenozet.com.br/eventos/orquestra-jovem-de-musica-brasileira-convida-ayrton-montarroyos/.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 14 Dec 2026 20:14:43 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285083 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>I Prêmio de Música Sala Cecília Meireles 2026</title>
-  <link>http://concerto.com.br/roteiros/i-premio-de-musica-sala-cecilia-meireles-2026</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;I Prêmio de Música Sala Cecília Meireles 2026&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 14/12/2026 - 18:54&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Cerimônia de premiação. Serão conhecidos os vencedores das cinco categorias: Artista Revelação, Grupo de Câmara, Educador Musical, Prêmio do Público e Prêmio Especial Sala Cecília Meireles.&lt;br /&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-17T19:00:00Z" class="datetime"&gt;qui, 17/12/2026 - 19:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1382" hreflang="pt-br"&gt;Rio de Janeiro, RJ&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/sala-cecilia-meireles" hreflang="und"&gt;Sala Cecília Meireles (647 lugares)&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 14 Dec 2026 18:54:28 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285082 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Praça Anna Macarenko Azenha</title>
-  <link>http://concerto.com.br/node/285079</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Praça Anna Macarenko Azenha&lt;/span&gt;
-
-  &lt;div class="field field--name-field-roteiro-address field--type-string field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro Endereço&lt;/div&gt;
-              &lt;div class="field__item"&gt;Bairro Jardim Macarenko&lt;/div&gt;
-          &lt;/div&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 14/12/2026 - 18:03&lt;/span&gt;
-
-  &lt;div class="field field--name-field-place-city field--type-string field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;Sumaré, SP&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-places field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-</description>
-  <pubDate>Mon, 14 Dec 2026 18:03:10 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285079 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title> Banda Sinfônica Municipal Dorival Gomes Barroca</title>
-  <link>http://concerto.com.br/roteiros/banda-sinfonica-municipal-dorival-gomes-barroca</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt; Banda Sinfônica Municipal Dorival Gomes Barroca&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 14/12/2026 - 18:01&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Concerto de Natal. Felipe Gadioli - regente. Programa: clássicos natalinos, arranjos sinfônicos e músicas festivas.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-16T18:45:00Z" class="datetime"&gt;qua, 16/12/2026 - 18:45&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1627" hreflang="pt-br"&gt;Sumaré, SP&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/node/285079" hreflang="pt-br"&gt;Praça Anna Macarenko Azenha&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 14 Dec 2026 18:01:21 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285080 at http://concerto.com.br</guid>
     </item>
 
   </channel>

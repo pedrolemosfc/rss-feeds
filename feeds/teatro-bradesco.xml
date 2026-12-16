@@ -6,7 +6,7 @@
 <link>https://sites.opusentretenimento.com/api/tbsp/events</link>
 <description>Shows/espetáculos do Teatro Bradesco (API Opus)</description>
 <language>pt-BR</language>
-<lastBuildDate>Wed, 16 Dec 2026 07:01:46 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 19:00:08 +0000</lastBuildDate>
 <item>
 <title>Passion Trilogy - Carmina Burana, Carmen And Don Quixote</title>
 <link>https://uhuu.com/evento/sp/sao-paulo/passion-trilogy-carmina-burana-carmen-and-don-quixote-16773?cupom=site</link>
@@ -20,6 +20,13 @@
 <guid isPermaLink="true">https://uhuu.com/evento/sp/sao-paulo/raphael-ghanem-em-"a-carne-so-cai-no-prato-do-vegano"-17166</guid>
 <pubDate>Sat, 07 Aug 2027 12:00:00 +0000</pubDate>
 <description>Teatro Bradesco · início 07/08/2027 · Comédia · Em Vendas</description>
+</item>
+<item>
+<title>Ballet Theatre: Romeu &amp; Julieta</title>
+<link>https://uhuu.com/evento/sp/sao-paulo/ballet-theatre-romeu-julieta-17243?cupom=site</link>
+<guid isPermaLink="true">https://uhuu.com/evento/sp/sao-paulo/ballet-theatre-romeu-julieta-17243?cupom=site</guid>
+<pubDate>Wed, 09 Jun 2027 12:00:00 +0000</pubDate>
+<description>Teatro Bradesco · início 09/06/2027 · até 10/06/2027 · Show · Em Vendas</description>
 </item>
 <item>
 <title>Victor ou Victoria - O Musical</title>
@@ -239,18 +246,18 @@
 <description>Teatro Bradesco · início 19/12/2026 · Show · Em Vendas</description>
 </item>
 <item>
-<title>Fábio Rabin - Novo Show</title>
-<link>https://uhuu.com/evento/sp/sao-paulo/fabio-rabin-novo-show-15628?cupom=site</link>
-<guid isPermaLink="true">https://uhuu.com/evento/sp/sao-paulo/fabio-rabin-novo-show-15628?cupom=site</guid>
-<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
-<description>Teatro Bradesco · início 18/12/2026 · Comédia · Em Vendas</description>
-</item>
-<item>
 <title>Zeeba Atemporal</title>
 <link>https://uhuu.com/evento/sp/sao-paulo/zeeba-atemporal-16874?cupom=site</link>
 <guid isPermaLink="true">https://uhuu.com/evento/sp/sao-paulo/zeeba-atemporal-16874?cupom=site</guid>
 <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
 <description>Teatro Bradesco · início 18/12/2026 · Show · Em Vendas</description>
+</item>
+<item>
+<title>Fábio Rabin - Novo Show</title>
+<link>https://uhuu.com/evento/sp/sao-paulo/fabio-rabin-novo-show-15628</link>
+<guid isPermaLink="true">https://uhuu.com/evento/sp/sao-paulo/fabio-rabin-novo-show-15628</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+<description>Teatro Bradesco · início 18/12/2026 · Comédia · Em Vendas</description>
 </item>
 </channel>
 </rss>
