@@ -12,7 +12,7 @@
 	<atom:link href="https://acontece.ens.edu.br/feed/" rel="self" type="application/rss+xml" />
 	<link>https://acontece.ens.edu.br/</link>
 	<description>Espelho do RSS nativo do Acontece (ENS). Certificado SSL incompleto no origin; mirror via jsDelivr para o Reader.</description>
-	<lastBuildDate>Wed, 16 Dec 2026 18:59:46 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 01:27:39 +0000</lastBuildDate>
 	<language>pt-BR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,21 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Artigo: A Inteligência Humana dos Seguros</title>
+		<link>https://acontece.ens.edu.br/artigo-a-inteligencia-humana-dos-seguros/</link>
+		
+		<dc:creator><![CDATA[Fernando Gonçalves]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 20:43:32 +0000</pubDate>
+				<category><![CDATA[Corretor de Seguros]]></category>
+		<category><![CDATA[Opinião]]></category>
+		<guid isPermaLink="false">https://acontece.ens.edu.br/?p=26556</guid>
+
+					<description><![CDATA[Por: Lucas Vergilio, presidente da Escola de Negócios e Seguros (ENS). Vivemos uma nova revolução tecnológica liderada pelo advento da Inteligência Artificial, ferramenta que está transformando a maneira como nos informamos, trabalhamos e tomamos decisões. No mercado de seguros, a IA está ampliando possibilidades de negócios ao facilitar o fluxo de informações e agilizar processos. [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>ENS recebeu visita de promotor do Ministério Público</title>
 		<link>https://acontece.ens.edu.br/ens-recebeu-visita-de-promotor-do-ministerio-publico/</link>
 		
@@ -150,20 +165,6 @@
 		<guid isPermaLink="false">https://acontece.ens.edu.br/?p=26521</guid>
 
 					<description><![CDATA[Mobilização contou com a participação das seguradoras associadas e empresas prestadoras de serviços,reforçando o compromisso do mercado segurador com a comunidade O espírito de solidariedade e o compromisso com a comunidade marcaram mais uma edição da Campanha Natal Solidário, promovida pelo Sindicato das Empresas de Seguros Privados, de Resseguros e de Capitalização no Estado de [&#8230;]]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Prevenção e proteção financeira marcam debate sobre riscos climáticos na 12ª edição da Revista Bem Seguro</title>
-		<link>https://acontece.ens.edu.br/prevencao-e-protecao-financeira-marcam-debate-sobre-riscos-climaticos-na-12a-edicao-da-revista-bem-seguro/</link>
-		
-		<dc:creator><![CDATA[acontece]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 15:17:24 +0000</pubDate>
-				<category><![CDATA[Acontece no Seguro]]></category>
-		<guid isPermaLink="false">https://acontece.ens.edu.br/?p=26515</guid>
-
-					<description><![CDATA[Reportagem reúne perspectivas da CNseg e da Defesa Civil de Blumenau sobre prevenção, gestão de riscos e proteção da sociedade diante de eventos climáticos extremos A intensificação dos eventos climáticos extremos tem ampliado os desafios relacionados à prevenção, à segurança e à proteção financeira da população. Enchentes, alagamentos, deslizamentos e tempestades provocam impactos que vão [&#8230;]]]></description>
 		
 		
 		

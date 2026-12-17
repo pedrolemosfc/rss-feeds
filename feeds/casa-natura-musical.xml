@@ -12,7 +12,7 @@
 	<atom:link href="https://casanaturamusical.com.br/eventos/feed/" rel="self" type="application/rss+xml" />
 	<link>https://casanaturamusical.com.br/eventos/</link>
 	<description>Espelho do RSS nativo de eventos da Casa Natura Musical</description>
-	<lastBuildDate>Wed, 16 Dec 2026 18:59:58 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 01:27:57 +0000</lastBuildDate>
 	<language>pt-BR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,20 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Sain</title>
+		<link>https://casanaturamusical.com.br/eventos/sain-2/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=sain-2</link>
+		
+		<dc:creator><![CDATA[Douglas Silva]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 21:00:00 +0000</pubDate>
+				<guid isPermaLink="false">https://casanaturamusical.com.br/?post_type=eventos&#038;p=17467</guid>
+
+					<description><![CDATA[]]></description>
+										<content:encoded><![CDATA[]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>LBR apresenta: Los Sebosos Postizos &#038; Trio Mocotó celebram Jorge Ben Jor</title>
 		<link>https://casanaturamusical.com.br/eventos/lbr-apresenta-los-sebosos-postizos-trio-mocoto-celebram-jorge-ben-jor/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=lbr-apresenta-los-sebosos-postizos-trio-mocoto-celebram-jorge-ben-jor</link>
 		
@@ -146,20 +160,6 @@
 		<dc:creator><![CDATA[Douglas Silva]]></dc:creator>
 		<pubDate>Thu, 26 Nov 2026 15:00:00 +0000</pubDate>
 				<guid isPermaLink="false">https://casanaturamusical.com.br/?post_type=eventos&#038;p=17390</guid>
-
-					<description><![CDATA[]]></description>
-										<content:encoded><![CDATA[]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
-		<title>Venere Vai Venus</title>
-		<link>https://casanaturamusical.com.br/eventos/venere-vai-venus/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=venere-vai-venus</link>
-		
-		<dc:creator><![CDATA[Douglas Silva]]></dc:creator>
-		<pubDate>Wed, 25 Nov 2026 21:00:00 +0000</pubDate>
-				<guid isPermaLink="false">https://casanaturamusical.com.br/?post_type=eventos&#038;p=17384</guid>
 
 					<description><![CDATA[]]></description>
 										<content:encoded><![CDATA[]]></content:encoded>
