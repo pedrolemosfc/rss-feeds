@@ -12,7 +12,7 @@
 	<atom:link href="https://www.tokiomarinehall.com.br/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.tokiomarinehall.com.br/</link>
 	<description>Espelho do RSS nativo do Tokio Marine Hall</description>
-	<lastBuildDate>Thu, 17 Dec 2026 16:41:24 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 22:14:42 +0000</lastBuildDate>
 	<language>pt-BR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,22 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=6.6.12</generator>
 	<item>
+		<title>IZA</title>
+		<link>https://www.tokiomarinehall.com.br/iza/</link>
+		
+		<dc:creator><![CDATA[Tiago Miranda]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 16:56:42 +0000</pubDate>
+				<category><![CDATA[Shows]]></category>
+		<guid isPermaLink="false">https://www.tokiomarinehall.com.br/?p=5958</guid>
+
+					<description><![CDATA[<p>Iza</p>
+<p>O post <a rel="nofollow" href="https://www.tokiomarinehall.com.br/iza/">IZA</a> apareceu primeiro em <a rel="nofollow" href="https://www.tokiomarinehall.com.br">Tokio Marine Hall</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>NAZARETH + WHITE LION</title>
 		<link>https://www.tokiomarinehall.com.br/nazareth-white-lion/</link>
 		
@@ -163,22 +179,6 @@
 		
 		
 			</item>
-		<item>
-		<title>OSWALDO MONTENEGRO</title>
-		<link>https://www.tokiomarinehall.com.br/oswaldo-montenegro-7/</link>
-		
-		<dc:creator><![CDATA[Tiago Miranda]]></dc:creator>
-		<pubDate>Fri, 25 Sep 2026 17:11:17 +0000</pubDate>
-				<category><![CDATA[Shows]]></category>
-		<guid isPermaLink="false">https://www.tokiomarinehall.com.br/?p=5802</guid>
-
-					<description><![CDATA[<p>OSWALDO MONTENEGRO</p>
-<p>O post <a rel="nofollow" href="https://www.tokiomarinehall.com.br/oswaldo-montenegro-7/">OSWALDO MONTENEGRO</a> apareceu primeiro em <a rel="nofollow" href="https://www.tokiomarinehall.com.br">Tokio Marine Hall</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
 	</channel>
 </rss>
 
@@ -187,5 +187,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Lazy Loading (feed)
 
-Served from: www.tokiomarinehall.com.br @ 2026-12-17 13:41:24 by W3 Total Cache
+Served from: www.tokiomarinehall.com.br @ 2026-12-17 19:14:42 by W3 Total Cache
 -->
