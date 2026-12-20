@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="http://concerto.com.br/">
   <channel>
-<lastBuildDate>Sun, 20 Dec 2026 18:34:29 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 23:41:18 +0000</lastBuildDate>
     <title>Concerto (revista) — RSS</title>
     <link>https://concerto.com.br/</link>
     <description/>
@@ -67,10 +67,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg3NiIsImRpc2xpa2VzIjoiMCJ9?token=QNIYKTPD6ra1g7Yoyg1csC5idquQvLPkwQpyxMcBHNI?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg3NyIsImRpc2xpa2VzIjoiMCJ9?token=BfS2HTRfic2XFZKz7-d0VwhXz1r7rxwv-VCDQor31AI?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;876&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;877&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -80,6 +80,76 @@
   <pubDate>Sat, 18 May 2030 23:19:43 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">272981 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Flautista Júlia Abdalla vence a 21ª edição do Prelúdio</title>
+  <link>http://concerto.com.br/noticias/musica-classica/flautista-julia-abdalla-vence-21a-edicao-do-preludio</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Flautista Júlia Abdalla vence a 21ª edição do Prelúdio&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;A flautista Júlia Abdalla, de 18 anos, venceu a edição 2026 do programa Prelúdio, da TV Cultura. Ela vai receber como prêmio uma bolsa para realizar estudos na Academia Franz Liszt, em Budapeste, oferecida pelo Consulado da Hungria.&lt;/p&gt;
+&lt;p&gt;Na final do programa, transmitida neste domingo, dia 20, ela interpretou o primeiro movimento do &lt;em&gt;Concerto para flauta de bambu&lt;/em&gt;, de Ma Shui-long.&lt;/p&gt;
+&lt;p&gt;Aos 10 anos, Júlia já havia sido finalista da edição de 2018 do Prelúdio. Ela tem formação na Emesp Tom Jobim e na Unesp, e é bolsista da Sociedade Cultura Artística. Entre seus professores estão Cesar Villavicencio, Natália Chahin e Alfredo Zaine.&lt;/p&gt;
+&lt;p&gt;Em seu currículo, ela tem prêmios em competições como a Open Recorder Days Amsterdam (Orda).&lt;/p&gt;
+&lt;p&gt;Júlia é também finalista do Prêmio CONCERTO 2026, na categoria Jovem Talento. Ela foi ainda finalista na categoria Artista Revelação no Prêmio de Música Sala Cecília Meireles.&lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="A flautista Júlia Abdalla durante apresentação no Prelúdio [Reprodução]" data-entity-type="file" data-entity-uuid="f572872c-2107-42de-98e3-efcada378b04" src="http://concerto.com.br/sites/default/files/inline-images/W-julia_abdalla.jpg" /&gt;
+&lt;figcaption&gt;A flautista Júlia Abdalla durante apresentação no Prelúdio [Reprodução]&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;dom, 20/12/2026 - 20:28&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/W-julia_abdalla.jpg" width="900" height="606" alt="A flautista Júlia Abdalla durante apresentação no Prelúdio [Reprodução]" title="A flautista Júlia Abdalla durante apresentação no Prelúdio [Reprodução]" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUxMTQiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjgiLCJkaXNsaWtlcyI6IjAifQ%3D%3D?token=dxyt9MS8A8ZaXygnt9dNdLX9lJV57tGNbucDRuV6Jmg?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;8&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Sun, 20 Dec 2026 20:28:41 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285114 at http://concerto.com.br</guid>
     </item>
 <item>
   <title>Pablo Rossi toca Mignone e Beethoven no Theatro Municipal de São Paulo</title>
@@ -136,10 +206,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUxMTEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjQ1IiwiZGlzbGlrZXMiOiIwIn0%3D?token=fYhfw1MtnqRTcJHDgXHY_DIWLV23xvwxYqAKgCrvJWU?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUxMTEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjQ3IiwiZGlzbGlrZXMiOiIwIn0%3D?token=Huq5TpVB_CayX1Lios8RUyB7Mj1ClfK5SL32FxEEX88?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;45&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;47&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -458,33 +528,6 @@
   <pubDate>Thu, 17 Dec 2026 18:02:59 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">285103 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Sesc Mercado das Flores</title>
-  <link>http://concerto.com.br/node/285101</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Sesc Mercado das Flores&lt;/span&gt;
-
-  &lt;div class="field field--name-field-roteiro-address field--type-string field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro Endereço&lt;/div&gt;
-              &lt;div class="field__item"&gt;Avenida Afonso Pena, 1055 - Centro - Tel. (31) 3270-8100 - https://sescmg.com.br/&lt;/div&gt;
-          &lt;/div&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qui, 17/12/2026 - 18:00&lt;/span&gt;
-
-  &lt;div class="field field--name-field-place-city field--type-string field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;Belo Horizonte, MG&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-places field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-</description>
-  <pubDate>Thu, 17 Dec 2026 18:00:07 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285101 at http://concerto.com.br</guid>
     </item>
 
   </channel>
