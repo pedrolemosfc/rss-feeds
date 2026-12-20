@@ -1,6 +1,6 @@
 # RSS feeds index
 
-Generated: 2026-12-20 12:37 UTC
+Generated: 2026-12-20 18:36 UTC
 
 ## Native feeds (not scraped)
 
@@ -22,8 +22,8 @@ Generated: 2026-12-20 12:37 UTC
   notes: scraped 82 items
 - **folha-criticas-de-musica** [OK] items=48 → `out/folha-criticas-de-musica.xml`  source: https://www1.folha.uol.com.br/folha-topicos/criticas-de-musica/  
   notes: scraped 48 items
-- **folha-show** [OK] items=49 → `out/folha-show.xml`  source: https://www1.folha.uol.com.br/folha-topicos/show/  
-  notes: scraped 49 items
+- **folha-show** [OK] items=48 → `out/folha-show.xml`  source: https://www1.folha.uol.com.br/folha-topicos/show/  
+  notes: scraped 48 items
 - **guia-restaurantes** [OK] items=88 → `out/guia-restaurantes.xml`  source: https://guia.folha.uol.com.br/restaurantes/  
   notes: scraped 88 items
 - **guia-shows** [OK] items=90 → `out/guia-shows.xml`  source: https://guia.folha.uol.com.br/shows/  
@@ -118,12 +118,12 @@ Generated: 2026-12-20 12:37 UTC
   notes: scraped 10 events
 - **sala-sao-paulo** [OK] items=40 → `feeds/sala-sao-paulo.xml`  source: https://salasaopaulo.art.br/salasp/pt/programacao-ingressos  
   notes: scraped 40 events
-- **audio-sp** [FAIL] items=0 → `feeds/audio-sp.xml`  source: https://audiosp.com.br/programacao  
-  notes: no event items found
+- **audio-sp** [OK] items=29 → `feeds/audio-sp.xml`  source: https://audiosp.com.br/programacao  
+  notes: scraped 29 events
 - **teatro-das-artes-sp** [OK] items=7 → `feeds/teatro-das-artes-sp.xml`  source: https://teatrodasartessp.com.br/programacao/  
   notes: scraped 7 events
-- **casa-de-francisca** [FAIL] items=0 → `feeds/casa-de-francisca.xml`  source: https://casadefrancisca.art.br/novo/programacao  
-  notes: fetch failed: URLError: <urlopen error timed out>
+- **casa-de-francisca** [OK] items=32 → `feeds/casa-de-francisca.xml`  source: https://casadefrancisca.art.br/novo/programacao  
+  notes: scraped 32 events
 - **jazz-b** [OK] items=8 → `feeds/jazz-b.xml`  source: https://www.jazzb.com.br/shows  
   notes: scraped 8 events
 - **cavern-club-sp** [OK] items=7 → `feeds/cavern-club-sp.xml`  source: https://thecavernclubsp.com.br/agenda/  
@@ -191,7 +191,7 @@ Generated: 2026-12-20 12:37 UTC
 
 ## Combined feeds
 
-- **folha-musica-topicos** [OK] items=178 → `out/folha-musica-topicos.xml`  
-  notes: merged 3 feeds -> 178 unique items (from ['folha-jazz', 'folha-criticas-de-musica', 'folha-show'])
+- **folha-musica-topicos** [OK] items=177 → `out/folha-musica-topicos.xml`  
+  notes: merged 3 feeds -> 177 unique items (from ['folha-jazz', 'folha-criticas-de-musica', 'folha-show'])
 - **guia-folha-restaurantes-shows** [OK] items=178 → `out/guia-folha-restaurantes-shows.xml`  
   notes: merged 2 feeds -> 178 unique items (from ['guia-restaurantes', 'guia-shows'])
