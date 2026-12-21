@@ -6,7 +6,21 @@
 <link>https://wiki.heptabase.com/changelog</link>
 <description>Heptabase version release notes (per version)</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 15:44:19 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 23:13:49 +0000</lastBuildDate>
+<item>
+<title>v1.120.0</title>
+<link>https://wiki.heptabase.com/changelog/changelog#v11200</link>
+<guid isPermaLink="true">https://wiki.heptabase.com/changelog/changelog#v11200</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<description>Heptabase changelog</description>
+</item>
+<item>
+<title>Mobile app v1.45.0</title>
+<link>https://wiki.heptabase.com/changelog/changelog#mobile-app-v1450</link>
+<guid isPermaLink="true">https://wiki.heptabase.com/changelog/changelog#mobile-app-v1450</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<description>Heptabase changelog</description>
+</item>
 <item>
 <title>v1.119.3</title>
 <link>https://wiki.heptabase.com/changelog/changelog#v11193</link>
@@ -552,20 +566,6 @@
 <guid isPermaLink="true">https://wiki.heptabase.com/changelog/changelog#v1962</guid>
 <pubDate>Sun, 24 May 2026 00:00:00 +0000</pubDate>
 <description>Improve the overall experiences of the AI Tutor.</description>
-</item>
-<item>
-<title>v1.96.1</title>
-<link>https://wiki.heptabase.com/changelog/changelog#v1961</link>
-<guid isPermaLink="true">https://wiki.heptabase.com/changelog/changelog#v1961</guid>
-<pubDate>Sat, 23 May 2026 00:00:00 +0000</pubDate>
-<description>AI Agent: Edit journal cards; You can now add selected text as chat context in the Journal.; In AI Tutor mode, the agent can now edit lesson content directly, with a diff view for you to review the changes before accepting.</description>
-</item>
-<item>
-<title>v1.96.0</title>
-<link>https://wiki.heptabase.com/changelog/changelog#v1960</link>
-<guid isPermaLink="true">https://wiki.heptabase.com/changelog/changelog#v1960</guid>
-<pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
-<description>AI Agent: Edit card content</description>
 </item>
 </channel>
 </rss>
