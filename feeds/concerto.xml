@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="http://concerto.com.br/">
   <channel>
-<lastBuildDate>Tue, 22 Dec 2026 06:50:57 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 16:00:44 +0000</lastBuildDate>
     <title>Concerto (revista) — RSS</title>
     <link>https://concerto.com.br/</link>
     <description/>
@@ -67,10 +67,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg3OCIsImRpc2xpa2VzIjoiMCJ9?token=I3Stx4RJPmlE1e9-ZBUHAr7HfPauIuXR8MG_GmP9Nhc?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg3OSIsImRpc2xpa2VzIjoiMCJ9?token=b_3uek71GUuohUI5ewgbcCv2_drkaVbe3U8cswTa2eU?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;878&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;879&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -82,286 +82,22 @@
     <guid isPermaLink="false">272981 at http://concerto.com.br</guid>
     </item>
 <item>
-  <title>Feliz aniversário, Radamés</title>
-  <link>http://concerto.com.br/textos/critica/feliz-aniversario-radames</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Feliz aniversário, Radamés&lt;/span&gt;
-
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;E parabéns ao ótimo violoncelista Hugo Pilger, que lança gravação na qual sola no &lt;em&gt;Concerto para violoncelo&lt;/em&gt; do compositor&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Escrevi o parágrafo abaixo lá se vão vinte anos: &lt;/p&gt;
-&lt;p&gt;“Falar de Radamés (1906-1988) é escantear preconceitos e rótulos, abraçar a música de modo inclusivo. O fato é que o menino gaúcho que nos anos 1920 foi para o Rio de Janeiro disposto a conquistar um lugar de honra entre os pianistas clássicos fez muito mais: tornou-se um dos maiores músicos que o país já teve. Compositor clássico, mestre dos arranjadores brasileiros, pianista maravilhoso, capaz de enfeitiçar milhões e antecipar o jazz West Coast norte-americano. Em seu último emprego fixo, fez trilhas sonoras para filmes como &lt;em&gt;Eles não usam black-tie&lt;/em&gt;, dirigido por Leon Hirszman em 1981, e a telenovela &lt;em&gt;Roque Santeiro&lt;/em&gt;, de 1986. Morreu sem concretizar seu maior sonho: compor uma ópera negra brasileira, no estilo de &lt;em&gt;Porgy and Bess&lt;/em&gt;, de George Gershwin. Não faz mal. Há tanta coisa manuscrita, inédita, que várias décadas vão passar até que conheçamos por inteiro sua produção".&lt;/p&gt;
-&lt;p&gt;Em 2006, o silêncio em torno de seu centenário de nascimento foi ensurdecedor. No universo da música clássica, as efemérides constituem o principal gancho para conhecermos melhor a produção de compositores do passado. Pois agora que 2026 está nos seus estertores, fico sabendo do único gesto de tributo à passagem dos 120 anos de seu nascimento. A façanha é do violoncelista gaúcho Hugo Pilger, 57 anos, primeiro violoncelo da Orquestra Petrobras Sinfônica e professor na UFRJ. &lt;/p&gt;
-&lt;p&gt;A gravação é um registro ao vivo, diz Pilger, acentuando que “traz uma sensação de realidade cada vez mais difícil de perceber em gravações realizadas em estúdio”. &lt;/p&gt;
-&lt;p&gt;Acreditem que esta é a primeira gravação do &lt;em&gt;Concerto para violoncelo&lt;/em&gt; de Radamés. Ele o considerava uma de suas melhores obras. Precisou esperar 83 anos para ser gravada. Pilger acrescenta que “provavelmente esta foi a quarta apresentação desse concerto [de 1941]". “A primeira foi em 1943, com Iberê Gomes Grosso ao violoncelo e o compositor na regência, durante a inauguração da antena de ondas curtas da Rádio Nacional. Depois, houve uma apresentação no Rio de Janeiro e uma na Paraíba na década de 80, tendo como solista Marcio Malard.”&lt;/p&gt;
-&lt;p&gt;Compor, para Radamés, era um ato de afeto. No livro &lt;em&gt;Radamés Gnattali&lt;/em&gt;, Aluísio Didier cita a seguinte frase do compositor: “Eu sempre escrevi música para os meus amigos. Quando eu fazia uma peça para violoncelo, era para o Iberê tocar. Ele tinha muita bossa, muito jeito para a música brasileira”.&lt;/p&gt;
-&lt;p&gt;São três os seus movimentos: Allegro Moderato; Lento; e Allegro Moderato. O Allegro moderato inicial é o mais longo, com uma duração que praticamente equivale à dos dois outros movimentos somados.  A bela cadenza do Allegro moderato é preparada com diálogos do cello solista com instrumentos como a harpa, até ele espraiar-se à vontade. Não é uma obra fácil para o solista, pois a rica orquestração tende a cobri-lo em alguns momentos. O que nunca acontece, graças ao equilíbrio entre o cello e a orquestra. Reflexo do incrível talento multiforme de Radamés na escrita orquestral. E do profundo conhecimento de cada família de instrumentos.&lt;/p&gt;
-&lt;p&gt;O Lento é uma comovente cantilena do solista, novamente assistido pelas diáfanas sonoridades da harpa, que Radamés explora com muita habilidade até o “atacca” que o liga, sem pausa, para o Allegro moderato final. Neste concerto, Radamés não está tão interessados em movimentos muito acelerados. Opta por dois “allegros moderato” emoldurando um belo movimento lento. Só na altura dos 5 minutos, uma marcha insinua-se, injetando um galope mais acelerado. Por pouco tempo, porém. O lirismo volta a reinar, até outra cadenza, e só cresce no último minuto. &lt;/p&gt;
-&lt;p&gt;O álbum completa-se com a deliciosa &lt;em&gt;Sinfonia Popular nº 1&lt;/em&gt;, de 1956. Aqui Radamés põe as formas europeias pra dançarem nos ritmos das músicas populares brasileiras. A estreia desta obra aconteceu no Theatro Municipal de São Paulo, com Armando Belardi regendo a Sinfônica Municipal.  No Allegro moderato incial, Radamés evoca as orquestras das rádios brasileiras dos anos 30/50; “Expressivo com fantasia” equivale ao adagio europeu, evocando as serestas através dos belos solos de flauta e oboé. No terceiro movimento, Baião (Com espírito), Radamés bota um baião no lugar do “scherzo” à europeia. Percussão e cordas em pizzicato tentam soar como a zabumba e a viola, enquanto os sopros mergulham em motivos modais nordestinos. O “Allegro” final promove uma apoteose em que brilham intensamente os metais. &lt;/p&gt;
-&lt;p&gt;Feliz aniversário, Radamés Gnattali. E parabéns ao ótimo violoncelista Hugo Pilger, solando o &lt;em&gt;Concerto para violoncelo&lt;/em&gt;. Atenção: foi a quinta vez, desde 1943, que esta obra foi executada em concerto; e a primeira gravação do concerto, que acontece 83 anos após sua estreia. &lt;/p&gt;
-&lt;p&gt;Felizmente, o álbum já está disponível nas plataformas de streaming. &lt;/p&gt;
-&lt;figure role="group" class="caption caption-img"&gt;
-&lt;img alt="O violoncelista Hugo Pilger [Divulgação/Leo Aversa]" data-entity-type="file" data-entity-uuid="325d85a1-4c16-4573-9463-4213470e68e2" src="http://concerto.com.br/sites/default/files/inline-images/w-Hugo-Pilger-foto-Leo-Aversa-1.jpg" /&gt;
-&lt;figcaption&gt;O violoncelista Hugo Pilger [Divulgação/Leo Aversa]&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/user/14702" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;João Marcos Coelho&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 21/12/2026 - 20:42&lt;/span&gt;
-
-  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-Hugo-Pilger-foto-Leo-Aversa-1.jpg" width="1460" height="859" alt="O violoncelista Hugo Pilger [Divulgação/Leo Aversa]" title="O violoncelista Hugo Pilger [Divulgação/Leo Aversa]" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/critica" hreflang="pt-br"&gt;Crítica&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-concerto-texts field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-curtir-texts field--type-like-dislike field--label-above"&gt;
-    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
-    &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUyMDgiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX3RleHRzIiwibGlrZXMiOiIxOSIsImRpc2xpa2VzIjoiMCJ9?token=9x-LyCchhwGADLFli52I0Q0AOTYo75AOVyu_0kcSk5Q?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
-    &lt;/div&gt;
-
-          &lt;span id="like" class="spanLike"&gt;19&lt;/span&gt;
-    &lt;/div&gt;
-
-&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 21 Dec 2026 20:42:05 +0000</pubDate>
-    <dc:creator>João Marcos Coelho</dc:creator>
-    <guid isPermaLink="false">285208 at http://concerto.com.br</guid>
-    <comments>http://concerto.com.br/textos/critica/feliz-aniversario-radames#comments</comments>
-    </item>
-<item>
-  <title>Adriana Kelner – piano</title>
-  <link>http://concerto.com.br/roteiros/adriana-kelner-piano-2</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Adriana Kelner – piano&lt;/span&gt;
+  <title>Orquestra Criança Cidadã </title>
+  <link>http://concerto.com.br/roteiros/orquestra-crianca-cidada-39</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Criança Cidadã &lt;/span&gt;
 &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 21/12/2026 - 20:39&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 22/12/2026 - 15:40&lt;/span&gt;
 
   &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
     &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Música no Museu 30 anos. Concertos de verão. Mês das mulheres. Programa: clássicos internacionais. &lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2027-03-10T12:30:00Z" class="datetime"&gt;qua, 10/03/2027 - 12:30&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1382" hreflang="pt-br"&gt;Rio de Janeiro, RJ&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/centro-cultural-banco-do-brasil-0" hreflang="pt-br"&gt;Centro Cultural Banco do Brasil (155 lugares)&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;Entrada franca.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 21 Dec 2026 20:39:45 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285206 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Orquestra Petrobras Sinfônica</title>
-  <link>http://concerto.com.br/roteiros/orquestra-petrobras-sinfonica-426</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Petrobras Sinfônica&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 21/12/2026 - 20:38&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Concerto Clássico. Isaac Karabtchevsky – regente. Favor confirmar horário em https://petrobrasinfonica.com.br/. &lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2027-03-06T19:00:00Z" class="datetime"&gt;sab, 06/03/2027 - 19:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1382" hreflang="pt-br"&gt;Rio de Janeiro, RJ&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/theatro-municipal-1" hreflang="pt-br"&gt;Theatro Municipal (2361 lugares)&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 21 Dec 2026 20:38:57 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285205 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Patricia Glatz – piano</title>
-  <link>http://concerto.com.br/roteiros/patricia-glatz-piano-1</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Patricia Glatz – piano&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 21/12/2026 - 20:38&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Música no Museu 30 anos. Mês das mulheres. Dia da Música Clássica. Homenagem aos 140 anos de Villa-Lobos. &lt;br /&gt;
-&lt;br /&gt;
- &lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2027-03-05T12:30:00Z" class="datetime"&gt;sex, 05/03/2027 - 12:30&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1382" hreflang="pt-br"&gt;Rio de Janeiro, RJ&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/node/225761" hreflang="pt-br"&gt;Museu da Justiça – Centro Cultural do Poder Judiciário (100 lugares)&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;Entrada franca.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 21 Dec 2026 20:38:04 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285204 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Fernanda Cruz – piano</title>
-  <link>http://concerto.com.br/roteiros/fernanda-cruz-piano-40</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Fernanda Cruz – piano&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 21/12/2026 - 20:37&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Música no Museu 30 anos. Mês das mulheres. Programa: clássicos. &lt;br /&gt;
+              &lt;div class="field__item"&gt;Concerto de Natal. Márcio Pereira - regente. Participação: Corais Anjos Querubins e Infantojuvenil Criança Cidadã. Programa: Tchaikovsky - O quebra-nozes: Trepak, além de clássicos natalinos como Jingle Bell Rock, Natal Branco. Hallelujah, Canção dos sinos, Ó, Noite Santa!, Noite Feliz e Bate o sino.&lt;br /&gt;
 &lt;br /&gt;
 &lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
     &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2027-03-03T12:30:00Z" class="datetime"&gt;qua, 03/03/2027 - 12:30&lt;/time&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-22T19:00:00Z" class="datetime"&gt;ter, 22/12/2026 - 19:00&lt;/time&gt;
 &lt;/div&gt;
           &lt;/div&gt;
 
@@ -372,7 +108,7 @@
 
   &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
     &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1382" hreflang="pt-br"&gt;Rio de Janeiro, RJ&lt;/a&gt;&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/2171" hreflang="pt-br"&gt;Ipojuca, PE&lt;/a&gt;&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
@@ -393,7 +129,7 @@
 
   &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
     &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/centro-cultural-banco-do-brasil-0" hreflang="pt-br"&gt;Centro Cultural Banco do Brasil (155 lugares)&lt;/a&gt;&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/node/235703" hreflang="pt-br"&gt;Igreja Matriz de Nossa Senhora do Ó &lt;/a&gt;&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
@@ -406,26 +142,26 @@
               &lt;div class="field__item"&gt;Não&lt;/div&gt;
           &lt;/div&gt;
 </description>
-  <pubDate>Mon, 21 Dec 2026 20:37:16 +0000</pubDate>
+  <pubDate>Tue, 22 Dec 2026 15:40:24 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285203 at http://concerto.com.br</guid>
+    <guid isPermaLink="false">285260 at http://concerto.com.br</guid>
     </item>
 <item>
-  <title>Victor Somma – flauta</title>
-  <link>http://concerto.com.br/roteiros/victor-somma-flauta-2</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Victor Somma – flauta&lt;/span&gt;
+  <title>Hércules Gomes – piano</title>
+  <link>http://concerto.com.br/roteiros/hercules-gomes-piano-29</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Hércules Gomes – piano&lt;/span&gt;
 &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 21/12/2026 - 20:36&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 22/12/2026 - 14:49&lt;/span&gt;
 
   &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
     &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Projeto Minimal Dreams. Programa: Victor Somma – Minimal Dreams nºs 3, 2, 7, 11, 6 e 8; Anônimo – Canon du Vent; e Luiz Gonzaga / Humberto Teixeira – Asa branca. Teatro da UFF.&lt;br /&gt;
+              &lt;div class="field__item"&gt;Concertos Watari. Favor confirmar horário.&lt;br /&gt;
 &lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
     &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2027-03-06T18:00:00Z" class="datetime"&gt;sab, 06/03/2027 - 18:00&lt;/time&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2027-02-20T19:00:00Z" class="datetime"&gt;sab, 20/02/2027 - 19:00&lt;/time&gt;
 &lt;/div&gt;
           &lt;/div&gt;
 
@@ -436,7 +172,7 @@
 
   &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
     &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/2795" hreflang="pt-br"&gt;Vassouras, RJ&lt;/a&gt;&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1408" hreflang="pt-br"&gt;Campinas, SP&lt;/a&gt;&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
@@ -457,12 +193,12 @@
 
   &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
     &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/node/283878" hreflang="pt-br"&gt;PIM – Programa Integração pela Música  &lt;/a&gt;&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/node/213164" hreflang="pt-br"&gt;Sala de Concertos Watari (200 lugares)&lt;/a&gt;&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
     &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;Entrada franca.&lt;/div&gt;
+              &lt;div class="field__item"&gt;R$ 120. Entrada solidária: R$ 50 + 1 kg de alimento não perecível.&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
@@ -470,31 +206,94 @@
               &lt;div class="field__item"&gt;Não&lt;/div&gt;
           &lt;/div&gt;
 </description>
-  <pubDate>Mon, 21 Dec 2026 20:36:33 +0000</pubDate>
+  <pubDate>Tue, 22 Dec 2026 14:49:04 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285202 at http://concerto.com.br</guid>
+    <guid isPermaLink="false">285259 at http://concerto.com.br</guid>
     </item>
 <item>
-  <title>Victor Somma – flauta</title>
-  <link>http://concerto.com.br/roteiros/victor-somma-flauta-1</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Victor Somma – flauta&lt;/span&gt;
+  <title>Orquestra Sinfônica Municipal de Campinas</title>
+  <link>http://concerto.com.br/roteiros/orquestra-sinfonica-municipal-de-campinas-406</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Sinfônica Municipal de Campinas&lt;/span&gt;
 &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 21/12/2026 - 20:35&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 22/12/2026 - 14:27&lt;/span&gt;
 
   &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
     &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Projeto Minimal Dreams. Programa: Victor Somma – Minimal Dreams nºs 3, 2, 7, 11, 6 e 8; Anônimo – Canon du Vent; e Luiz Gonzaga / Humberto Teixeira – Asa branca. Teatro da UFF. &lt;br /&gt;
+              &lt;div class="field__item"&gt;Concerto Sinfônico. Gustavo Fontana (Argentina) - regente. Ana Serova - viola. Programa: Cecil Forsyth – Concerto para viola em sol menor; e Beethoven – Sinfonia nº 7.&lt;br /&gt;
 &lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Data&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2027-02-27T19:00:00Z" class="datetime"&gt;sab, 27/02/2027 - 19:00&lt;/time&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1408" hreflang="pt-br"&gt;Campinas, SP&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Local&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/centro-de-convivencia-cultural-carlos-gomes" hreflang="und"&gt;Centro de Convivência Cultural Carlos Gomes&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
+              &lt;div class="field__item"&gt;R$ 30.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Tue, 22 Dec 2026 14:27:11 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285257 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Orquestra Sinfônica Municipal de Campinas</title>
+  <link>http://concerto.com.br/roteiros/orquestra-sinfonica-municipal-de-campinas-405</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Sinfônica Municipal de Campinas&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 22/12/2026 - 14:25&lt;/span&gt;
+
+  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
+              &lt;div class="field__item"&gt;Concerto Sinfônico. Gustavo Fontana (Argentina) - regente. Ana Serova - viola. Programa: Cecil Forsyth – Concerto para viola em sol menor; e Beethoven – Sinfonia nº 7.&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-representations field--type-string field--label-above"&gt;
     &lt;div class="field__label"&gt;Reapresentações&lt;/div&gt;
-              &lt;div class="field__item"&gt;Vassouras, RJ: dia 6/3 às 18h no PIM – Programa Integração pela Música.&lt;/div&gt;
+              &lt;div class="field__item"&gt;dia 27 às 19h.&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
     &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2027-03-02T19:00:00Z" class="datetime"&gt;ter, 02/03/2027 - 19:00&lt;/time&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2027-02-26T20:00:00Z" class="datetime"&gt;sex, 26/02/2027 - 20:00&lt;/time&gt;
 &lt;/div&gt;
           &lt;/div&gt;
 
@@ -505,7 +304,7 @@
 
   &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
     &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/2796" hreflang="pt-br"&gt;Niterói, RJ&lt;/a&gt;&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1408" hreflang="pt-br"&gt;Campinas, SP&lt;/a&gt;&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
@@ -526,12 +325,12 @@
 
   &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
     &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/centro-das-artes-da-uff" hreflang="und"&gt;Centro de Artes da UFF - Cine Arte UFF (525 lugares) e Teatro da UFF (396 lugares)&lt;/a&gt;&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/centro-de-convivencia-cultural-carlos-gomes" hreflang="und"&gt;Centro de Convivência Cultural Carlos Gomes&lt;/a&gt;&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
     &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;Entrada franca.&lt;/div&gt;
+              &lt;div class="field__item"&gt;R$ 30.&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
@@ -539,43 +338,27 @@
               &lt;div class="field__item"&gt;Não&lt;/div&gt;
           &lt;/div&gt;
 </description>
-  <pubDate>Mon, 21 Dec 2026 20:35:12 +0000</pubDate>
+  <pubDate>Tue, 22 Dec 2026 14:25:25 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285201 at http://concerto.com.br</guid>
+    <guid isPermaLink="false">285256 at http://concerto.com.br</guid>
     </item>
 <item>
-  <title>Um Tchaikovsky reflexivo e interior. E raro</title>
-  <link>http://concerto.com.br/textos/critica/um-tchaikovsky-reflexivo-e-interior-e-raro</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Um Tchaikovsky reflexivo e interior. E raro&lt;/span&gt;
+  <title>Orquestra Sinfônica Municipal de Campinas</title>
+  <link>http://concerto.com.br/roteiros/orquestra-sinfonica-municipal-de-campinas-404</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Sinfônica Municipal de Campinas&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 22/12/2026 - 14:24&lt;/span&gt;
 
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;Ariel Sanches interpretou o &lt;em&gt;Concerto para violino&lt;/em&gt; do compositor em apresentação com a Sinfônica de Limeira&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;O que é melhor para a música no Brasil do que um concerto da Filarmônica de Berlim a R$ 5 mil o ingresso – mesmo que seja para uma causa nobre? Tudo. E sobre esse tudo, a música de grande qualidade feita fora dos grandes centros.&lt;/p&gt;
-&lt;p&gt;Pensei nisso ao ouvir o excelente concerto ocorrido em Limeira, no dia 17 de dezembro, quinta-feira. Foi no Teatro Vitória, cujo ar-condicionado só tem o que lhe é pior, ou seja, o barulho, forte. Nenhum frescor: a sala virou um forno senegalesco, adjetivo condenado pelos manuais de redação, mas de que eu gosto, e pronto.&lt;/p&gt;
-&lt;p&gt;O que importa, porém, é a música. A noite foi consagrada a Tchaikovsky, com a Orquestra Sinfônica de Limeira, sob a direção de Rodrigo Müller. Abriu com o &lt;em&gt;Concerto para violino em ré maior&lt;/em&gt;, tendo o jovem Ariel Sanches como solista.&lt;/p&gt;
-&lt;p&gt;Sua interpretação foi o contrário da exibição superficial com que, por vezes, certos intérpretes agridem essa partitura buscando aplausos imediatos. Era a primeira vez que ele enfrentava essa obra nada fácil. No entanto, o que comunicou foi uma concepção muito madura.&lt;/p&gt;
-&lt;p&gt;Seu timbre é característico: encorpado e suave, comunica melancolia. Correspondeu perfeitamente às escolhas musicais do intérprete: andamento contido, meditado, um fraseado que afirma o percurso da melodia, um vibrato discreto e controlado. A orquestra soube secundá-lo. Essa escolha por uma concepção meditativa expressou a beleza do primeiro movimento e o devaneio do segundo, a Canzonetta. Mas mesmo o Allegro vivacissimo do terceiro, desenvolvendo-se sem rédeas soltas, revelou sua estrutura com tranquila clareza. &lt;/p&gt;
-&lt;p&gt;O resultado, hipnótico, ofereceu um Tchaikovsky reflexivo e interior, por isso mesmo raro. E, paradoxalmente para essa obra tão conhecida, a ponto de parecer uma revelação. Fico torcendo para que Ariel Sanches possa apresentar sua interpretação de tão alta categoria para outras orquestras e outros públicos.&lt;/p&gt;
-&lt;p&gt;O concerto prosseguiu com uma suíte extraída do balé &lt;em&gt;O quebra-nozes&lt;/em&gt;, em que a orquestra de Limeira destacou, em especial, a bela sonoridade de suas madeiras e de seus metais. O maestro Müller teve a ótima ideia de oferecer, como bis,&lt;em&gt; A Christmas Festival,&lt;/em&gt; pot-pourri de canções natalinas maravilhosamente orquestrado por Leroy Anderson, um finale muito festivo.&lt;/p&gt;
-&lt;p&gt;Ao meu lado sentaram-se dois garotos de uns quinze anos. Perguntei a eles se gostavam de música clássica. Responderam que sim, com entusiasmo. Haviam começado a estudar violino na Escola Livre de Música da Orquestra Sinfônica de Limeira, gratuita (pensei comigo: viva o dinheiro público bem gasto!). Estavam eufóricos porque iam ouvir, pela primeira vez na vida, um violino solista com orquestra. &lt;/p&gt;
-&lt;figure role="group" class="caption caption-img"&gt;
-&lt;img alt="O violinista Ariel Sanches [Reprodução/Instagram/@ariel_sanches]" data-entity-type="file" data-entity-uuid="2bc7165c-c49e-42a6-8bf6-e3ab58fbd988" src="http://concerto.com.br/sites/default/files/inline-images/w-ariel_sanches.jpg" /&gt;
-&lt;figcaption&gt;O violinista Ariel Sanches [Reprodução/Instagram/@ariel_sanches]&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/user/15068" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Jorge Coli&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 21/12/2026 - 20:35&lt;/span&gt;
-
-  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-ariel_sanches.jpg" width="900" height="587" alt="O violinista Ariel Sanches [Reprodução/Instagram/@ariel_sanches]" title="O violinista Ariel Sanches [Reprodução/Instagram/@ariel_sanches]" typeof="foaf:Image" /&gt;
-
+  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
+              &lt;div class="field__item"&gt;Entre paixão e fantasia. Evandro Matté - regente. Cristian Budu - piano. Programa: Tchaikovsky – Concerto para piano nº 1; e Rimsky-Korsakov – Scheherazade.&lt;br /&gt;
 &lt;/div&gt;
           &lt;/div&gt;
 
-  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/critica" hreflang="pt-br"&gt;Crítica&lt;/a&gt;&lt;/div&gt;
+  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Data&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2027-02-20T19:00:00Z" class="datetime"&gt;sab, 20/02/2027 - 19:00&lt;/time&gt;
+&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
@@ -583,40 +366,235 @@
               &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
           &lt;/div&gt;
 
+  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1408" hreflang="pt-br"&gt;Campinas, SP&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
   &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
     &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
               &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
           &lt;/div&gt;
-&lt;section class="field field--name-comment-node-concerto-texts field--type-comment field--label-hidden comment-wrapper"&gt;
+&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
   
   
 
   
 &lt;/section&gt;
 
+  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Local&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/centro-de-convivencia-cultural-carlos-gomes" hreflang="und"&gt;Centro de Convivência Cultural Carlos Gomes&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;R$ 30.&lt;/p&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
   &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
     &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
               &lt;div class="field__item"&gt;Não&lt;/div&gt;
           &lt;/div&gt;
+</description>
+  <pubDate>Tue, 22 Dec 2026 14:24:31 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285255 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Orquestra Sinfônica Municipal de Campinas</title>
+  <link>http://concerto.com.br/roteiros/orquestra-sinfonica-municipal-de-campinas-403</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Sinfônica Municipal de Campinas&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 22/12/2026 - 14:22&lt;/span&gt;
 
-  &lt;div class="field field--name-field-curtir-texts field--type-like-dislike field--label-above"&gt;
-    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
-    &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUyMDciLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX3RleHRzIiwibGlrZXMiOiIyMSIsImRpc2xpa2VzIjoiMCJ9?token=kfHZVhyNbM4E-M9QwIjJPLgz41S80ZR1O-hA_gDqKRc?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
-    &lt;/div&gt;
+  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
+              &lt;div class="field__item"&gt;Entre paixão e fantasia. Evandro Matté - regente. Cristian Budu - piano. Programa: Tchaikovsky – Concerto para piano nº 1; e Rimsky-Korsakov – Scheherazade. &lt;/div&gt;
+          &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;21&lt;/span&gt;
-    &lt;/div&gt;
+  &lt;div class="field field--name-field-representations field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Reapresentações&lt;/div&gt;
+              &lt;div class="field__item"&gt;dia 20 às 19h.&lt;/div&gt;
+          &lt;/div&gt;
 
-&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Data&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2027-02-19T20:00:00Z" class="datetime"&gt;sex, 19/02/2027 - 20:00&lt;/time&gt;
 &lt;/div&gt;
           &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1408" hreflang="pt-br"&gt;Campinas, SP&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Local&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/centro-de-convivencia-cultural-carlos-gomes" hreflang="und"&gt;Centro de Convivência Cultural Carlos Gomes&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
+              &lt;div class="field__item"&gt;R$ 30.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
 </description>
-  <pubDate>Mon, 21 Dec 2026 20:35:04 +0000</pubDate>
-    <dc:creator>Jorge Coli</dc:creator>
-    <guid isPermaLink="false">285207 at http://concerto.com.br</guid>
-    <comments>http://concerto.com.br/textos/critica/um-tchaikovsky-reflexivo-e-interior-e-raro#comments</comments>
+  <pubDate>Tue, 22 Dec 2026 14:22:34 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285254 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Orquestra Sinfônica do Estado do Espírito Santo</title>
+  <link>http://concerto.com.br/roteiros/orquestra-sinfonica-do-estado-do-espirito-santo-390</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Sinfônica do Estado do Espírito Santo&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 22/12/2026 - 14:21&lt;/span&gt;
+
+  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
+              &lt;div class="field__item"&gt;Oses 50 anos. Série Sábado Clássico. André Cardoso – regente. Luciana Bueno – mezzo soprano e Fabio Bezutti – piano. Programa: Louise Farrenc – Overture nº 1 op. 23; Mozart – Ch’io mi scordi di te: Non temer, amato bene K 505; e Beethoven – Sinfonia nº 4. &lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Data&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2027-03-13T20:00:00Z" class="datetime"&gt;sab, 13/03/2027 - 20:00&lt;/time&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1407" hreflang="pt-br"&gt;Vitória, ES&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Local&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/node/276867" hreflang="pt-br"&gt;Theatro Carlos Gomes&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Tue, 22 Dec 2026 14:21:30 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285253 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Orquestra Sinfônica do Estado do Espírito Santo</title>
+  <link>http://concerto.com.br/roteiros/orquestra-sinfonica-do-estado-do-espirito-santo-389</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Sinfônica do Estado do Espírito Santo&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 22/12/2026 - 14:20&lt;/span&gt;
+
+  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
+    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
+              &lt;div class="field__item"&gt;Oses 50 anos. Série Sexta Clássica. André Cardoso – regente. Luciana Bueno – mezzo soprano e Fabio Bezutti – piano. Programa: Louise Farrenc – Overture nº 1 op. 23; Mozart – Ch’io mi scordi di te: Non temer, amato bene K 505; e Beethoven – Sinfonia nº 4. &lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-representations field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Reapresentações&lt;/div&gt;
+              &lt;div class="field__item"&gt;dia 13 às 20h, pela série Sábado Clássico.&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Data&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2027-03-12T20:00:00Z" class="datetime"&gt;sex, 12/03/2027 - 20:00&lt;/time&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1407" hreflang="pt-br"&gt;Vitória, ES&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Local&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/node/276867" hreflang="pt-br"&gt;Theatro Carlos Gomes&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Tue, 22 Dec 2026 14:20:49 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285252 at http://concerto.com.br</guid>
     </item>
 
   </channel>

@@ -6,7 +6,14 @@
 <link>https://wiki.heptabase.com/changelog</link>
 <description>Heptabase version release notes (per version)</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 06:52:46 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 16:04:22 +0000</lastBuildDate>
+<item>
+<title>v1.120.1</title>
+<link>https://wiki.heptabase.com/changelog/changelog#v11201</link>
+<guid isPermaLink="true">https://wiki.heptabase.com/changelog/changelog#v11201</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<description>AI Agent: Support Claude Opus 5.6 and Claude Sonnet 5.6 models, and hide Claude Opus 5.5 and Claude Sonnet 5.5 by default.; The desktop app now requires macOS 12 Monterey or later.; Fix an issue where bookmark previews did not load for some websites in the desktop app.; Fix an issue on Windows where a handwriting stroke could leave a copy on the screen that could not be erased.</description>
+</item>
 <item>
 <title>v1.120.0</title>
 <link>https://wiki.heptabase.com/changelog/changelog#v11200</link>
@@ -559,13 +566,6 @@
 <guid isPermaLink="true">https://wiki.heptabase.com/changelog/changelog#v1963</guid>
 <pubDate>Mon, 25 May 2026 00:00:00 +0000</pubDate>
 <description>Fix issues where stale database filters or duplicate tag database data could break related database views.</description>
-</item>
-<item>
-<title>v1.96.2</title>
-<link>https://wiki.heptabase.com/changelog/changelog#v1962</link>
-<guid isPermaLink="true">https://wiki.heptabase.com/changelog/changelog#v1962</guid>
-<pubDate>Sun, 24 May 2026 00:00:00 +0000</pubDate>
-<description>Improve the overall experiences of the AI Tutor.</description>
 </item>
 </channel>
 </rss>
