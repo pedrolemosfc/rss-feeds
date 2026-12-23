@@ -67,9 +67,9 @@
     "name": "billboard-br-sergio-martins",
     "source_url": "https://billboard.com.br/author/sergio-martins/",
     "output": "out/billboard-br-sergio-martins.xml",
-    "items": 20,
-    "ok": true,
-    "notes": "scraped 20 items"
+    "items": 0,
+    "ok": false,
+    "notes": "fetch failed: HTTPError: HTTP Error 403: Forbidden"
   },
   {
     "name": "asil-insights",
@@ -306,9 +306,9 @@
     "name": "teatro-bradesco",
     "source_url": "https://sites.opusentretenimento.com/api/tbsp/events",
     "output": "feeds/teatro-bradesco.xml",
-    "items": 36,
+    "items": 38,
     "ok": true,
-    "notes": "scraped 36 events",
+    "notes": "scraped 38 events",
     "kind": "venue-scrape"
   },
   {
@@ -693,18 +693,18 @@
     "name": "sest-senat",
     "source_url": "https://www.sestsenat.org.br/noticias",
     "output": "feeds/sest-senat.xml",
-    "items": 0,
-    "ok": false,
-    "notes": "no event items found",
+    "items": 40,
+    "ok": true,
+    "notes": "scraped 40 events",
     "kind": "venue-scrape"
   },
   {
     "name": "cly-blog",
     "source_url": "https://cly-blog.blogspot.com/",
     "output": "feeds/cly-blog.xml",
-    "items": 0,
-    "ok": false,
-    "notes": "no event items found",
+    "items": 50,
+    "ok": true,
+    "notes": "scraped 50 events",
     "kind": "venue-scrape"
   },
   {
