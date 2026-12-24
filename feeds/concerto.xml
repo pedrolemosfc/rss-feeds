@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="http://concerto.com.br/">
   <channel>
-<lastBuildDate>Thu, 24 Dec 2026 08:59:02 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 17:20:45 +0000</lastBuildDate>
     <title>Concerto (revista) — RSS</title>
     <link>https://concerto.com.br/</link>
     <description/>
@@ -67,7 +67,7 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg4MCIsImRpc2xpa2VzIjoiMCJ9?token=bLCJ2AA0gTKmSegFHpB6QG2DD6begxg9qN5nsvDwK9Q?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg4MCIsImRpc2xpa2VzIjoiMCJ9?token=-Y41TZxYqoIJ5qmvn2aGX2Y0hVyGyXFlClyqC3heKIw?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
           &lt;span id="like" class="spanLike"&gt;880&lt;/span&gt;
@@ -80,6 +80,75 @@
   <pubDate>Sat, 18 May 2030 23:19:43 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">272981 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Boas Festas e um Feliz Ano Novo</title>
+  <link>http://concerto.com.br/noticias/boas-festas-e-um-feliz-ano-novo-1</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Boas Festas e um Feliz Ano Novo&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;A Revista CONCERTO deseja Boas Festas e um Feliz Ano Novo, repleto de paz e música!&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Assista abaixo ao vídeo com o conjunto vocal VOCES8 cantando “Es ist ein Ros entsprungen”, tradicional canção natalina alemã do final do século XVI, cujo arranjo mais conhecido foi composto por Michael Praetorius em 1609.&lt;/p&gt;
+&lt;div class="video-embed-field-provider-youtube video-embed-field-responsive-video"&gt;
+&lt;iframe width="854" height="480" frameborder="0" allowfullscreen="allowfullscreen" src="https://www.youtube.com/embed/7RjAXOcTebI?autoplay=1&amp;start=0&amp;rel=0"&gt;&lt;/iframe&gt;&lt;/div&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;&lt;img alt="Natal 2026" data-entity-type="file" data-entity-uuid="9d14ad59-4d1a-42d1-9aa1-4831a2a348bc" src="http://concerto.com.br/sites/default/files/inline-images/w-NATAL_2026.jpg" /&gt;&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qui, 24/12/2026 - 11:00&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-NATAL_2026.jpg" width="900" height="600" alt="Natal 2026" title="Natal 2026" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Tags&lt;/div&gt;
+          &lt;div class="field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/2201" hreflang="pt-br"&gt;Natal&lt;/a&gt;&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUyNjkiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjEyIiwiZGlzbGlrZXMiOiIwIn0%3D?token=6aQovBMWEe-0_RcvAANWxf_SH0b8xz7QPo8QfGrU8cg?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;12&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Thu, 24 Dec 2026 11:00:24 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285269 at http://concerto.com.br</guid>
     </item>
 <item>
   <title>Sesc 80 anos: presente amargo</title>
@@ -97,7 +166,7 @@
 &lt;p&gt;Talvez até por seu impacto social, o Sesc e o Sistema S sempre entram na mira da política nacional. Ou ele é ameaçado pela direita, que implica com taxas e impostos – e não entende que esse recurso tem destinação certa, repercussão comprovada e prestação de contas exemplar; ou ele é ameaçado pela esquerda, que acha que os recursos públicos estão sendo “privatizados” – e que não quer ver que o serviço é de inequívoco interesse público e que a gestão privada é uma das razões de sua eficiência.&lt;/p&gt;
 &lt;p&gt;O Sesc, em seus 80 anos de serviços prestados, não merece esse presente. &lt;/p&gt;
 &lt;p&gt;Mas ainda é possível evitar o retrocesso. Logo após a sanção da nefasta lei dos 7%, o deputado Mendonça Filho (PL-PE) apresentou o Projeto de Lei nº 6.375/2026, que propõe restabelecer a retenção de 3,5%. &lt;/p&gt;
-&lt;p&gt;Não é aceitável que, em nome do ajuste fiscal, se comprometa o funcionamento de um modelo de promoção social brasileiro exemplar, o Sistema S, que há oitenta anos oferece educação, cultura, lazer, saúde e assistência social a milhões de brasileiros. Vamos pressionar o Congresso Nacional!&lt;/p&gt;
+&lt;p&gt;Não é aceitável que, em nome do ajuste fiscal, se comprometa o funcionamento de um modelo exemplar de promoção social brasileiro, o Sistema S, que há oitenta anos oferece educação, cultura, lazer, saúde e assistência social a milhões de brasileiros. Vamos pressionar o Congresso Nacional!&lt;/p&gt;
 &lt;p&gt;Em 2008, portanto há 18 anos, colaborei com um texto para o livro “Ópera à brasileira”, organizado por João Luiz Sampaio. Coube a mim escrever um ensaio sobre financiamento, políticas culturais e instituições públicas e produzi um ensaio com uma defesa apaixonada pelo então relativamente novo modelo de gestão por meio de organizações sociais (OSs). Se hoje algumas passagens lá soam um tanto otimistas – pois é, a realidade sempre se impõe e é um pouco mais complicada do que o desejado – no fundo sigo convicto da premissa básica: há áreas em que o melhor atendimento ao interesse público é aquele realizado por organizações da sociedade civil sem fins lucrativos, financiadas e fiscalizadas pelo Estado. O texto chamava a atenção para dois fundamentos do modelo de OS: financiamento seguro e autonomia de gestão (é só ver o que se passa no Theatro Municipal de São Paulo para reconhecer que a questão segue atualíssima).&lt;/p&gt;
 &lt;p&gt;Na época, como exemplo, citei o Sesc, em texto que reproduzo abaixo:&lt;/p&gt;
 &lt;p&gt;“[...] Não quero deixar de mencionar uma instituição brasileira elogiada no mundo por sua eficácia e qualidade. Trata-se do Sesc, Serviço Social do Comércio, entidade de direito privado criada pelo setor comercial e de serviços, que existe há 60 anos e que, apenas em São Paulo, possui mais de 30 unidades. O Sesc estabeleceu um paradigma no cumprimento de sua missão pública e serve de ótimo exemplo, também, como instituição bem-sucedida que funciona sob as duas condições fundamentais tratadas acima: financiamento garantido e autonomia de gestão. [...] Aqueles otimistas (ou ingênuos), que julgam que a história e atuação do Sesc são um patrimônio inviolável do Brasil que deu certo – atenção! O Sesc é constantemente ameaçado por ideias que se pretendem “renovadoras” e contestado em sua transparência e ação pública. As críticas ignoram os controles aos quais a entidade responde, com prestação de contas a diversos órgãos de fiscalização (controladoria geral, tribunal de contas e outros). Também aqui é preciso ficar vigilante, sob risco de retrocesso a modelos antiquados, centralizadores e estatizantes que ferem o interesse público”. &lt;/p&gt;
@@ -155,10 +224,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUyNjciLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX3RleHRzIiwibGlrZXMiOiIyNCIsImRpc2xpa2VzIjoiMCJ9?token=dzPob8pWHwefdq7cNjTGf6SbirhYhy1puAkURVw2VOY?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUyNjciLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX3RleHRzIiwibGlrZXMiOiIzMSIsImRpc2xpa2VzIjoiMCJ9?token=3mmhLn7rNBgS6z4DBk1m10j83Xxjjr0z65NNTBGE4bY?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;24&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;31&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -562,71 +631,6 @@
   <pubDate>Tue, 22 Dec 2026 14:25:25 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">285256 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Orquestra Sinfônica Municipal de Campinas</title>
-  <link>http://concerto.com.br/roteiros/orquestra-sinfonica-municipal-de-campinas-404</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Sinfônica Municipal de Campinas&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 22/12/2026 - 14:24&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Entre paixão e fantasia. Evandro Matté - regente. Cristian Budu - piano. Programa: Tchaikovsky – Concerto para piano nº 1; e Rimsky-Korsakov – Scheherazade.&lt;br /&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2027-02-20T19:00:00Z" class="datetime"&gt;sab, 20/02/2027 - 19:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1408" hreflang="pt-br"&gt;Campinas, SP&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/centro-de-convivencia-cultural-carlos-gomes" hreflang="und"&gt;Centro de Convivência Cultural Carlos Gomes&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;p&gt;R$ 30.&lt;/p&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Tue, 22 Dec 2026 14:24:31 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285255 at http://concerto.com.br</guid>
     </item>
 
   </channel>

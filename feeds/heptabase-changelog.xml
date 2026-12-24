@@ -6,7 +6,14 @@
 <link>https://wiki.heptabase.com/changelog</link>
 <description>Heptabase version release notes (per version)</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 09:01:01 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 17:22:29 +0000</lastBuildDate>
+<item>
+<title>v1.120.2</title>
+<link>https://wiki.heptabase.com/changelog/changelog#v11202</link>
+<guid isPermaLink="true">https://wiki.heptabase.com/changelog/changelog#v11202</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+<description>Fix an issue on Windows where the desktop app did not start and stayed on "Setting up your Heptabase…" when Smart App Control was on.; Fix an issue where newly added cards, such as imported PDFs, did not appear in the Card Library and the import panel.; Heptabase CLI &amp; AI Agent: Fix an issue where search could miss cards that were just created or edited.; Fix an issue where sketch mode stayed on after you clicked another card in the right sidebar.; Fix an issue where the web app could crash o...</description>
+</item>
 <item>
 <title>v1.120.1</title>
 <link>https://wiki.heptabase.com/changelog/changelog#v11201</link>
@@ -559,13 +566,6 @@
 <guid isPermaLink="true">https://wiki.heptabase.com/changelog/changelog#v1970</guid>
 <pubDate>Fri, 29 May 2026 00:00:00 +0000</pubDate>
 <description>Heptabase CLI 0.4.0: File, PDF &amp; media transcript commands What the CLI can do: read images, read parsed PDF content page by page, and read audio and video transcripts.; What the CLI can't do yet: create new PDF, image, audio, or video cards by uploading files from your machine.; Please ask your agent to update/install the Official Heptabase CLI Skills and use heptabase pdf -h , heptabase audio -h , heptabase video -h , and heptabase file -h to learn new commands.</description>
-</item>
-<item>
-<title>v1.96.3</title>
-<link>https://wiki.heptabase.com/changelog/changelog#v1963</link>
-<guid isPermaLink="true">https://wiki.heptabase.com/changelog/changelog#v1963</guid>
-<pubDate>Mon, 25 May 2026 00:00:00 +0000</pubDate>
-<description>Fix issues where stale database filters or duplicate tag database data could break related database views.</description>
 </item>
 </channel>
 </rss>
