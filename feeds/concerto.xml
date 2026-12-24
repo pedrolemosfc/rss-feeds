@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="http://concerto.com.br/">
   <channel>
-<lastBuildDate>Wed, 23 Dec 2026 19:07:23 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 00:30:21 +0000</lastBuildDate>
     <title>Concerto (revista) — RSS</title>
     <link>https://concerto.com.br/</link>
     <description/>
@@ -67,10 +67,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg3OSIsImRpc2xpa2VzIjoiMCJ9?token=vv8y8SrunB3tm5MsjaAeYkjBAdaXL6b29hV83u1X3eg?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg4MCIsImRpc2xpa2VzIjoiMCJ9?token=H1mc_DxyOsKrRb23nJDN3ilY_gDH6YBzsG2LINdl0lg?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;879&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;880&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -80,6 +80,95 @@
   <pubDate>Sat, 18 May 2030 23:19:43 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">272981 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Sesc 80 anos: presente amargo</title>
+  <link>http://concerto.com.br/textos/opiniao/sesc-80-anos-presente-amargo</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Sesc 80 anos: presente amargo&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;Em “comemoração” aos seus oitentas anos, o Sesc acaba de ganhar um presente amargo: uma medida que poderá retirar quase R$ 600 milhões dos recursos destinados a ele e ao Senac em 2027; é lamentável constatar que ainda precisamos defender aquilo que o Brasil tem de melhor&lt;/strong&gt;&lt;/p&gt;
+&lt;!--ScriptorEndFragment--&gt;
+&lt;p&gt;No último dia 15 de dezembro, o Congresso Nacional, durante a negociação do pacote de ajuste fiscal do governo federal, ampliou a retenção dos recursos destinados ao Sistema S (formado por Sesc, Senac, Sesi, Senai, Sebrae e outras entidades não governamentais), para assim reforçar o caixa e contribuir para o equilíbrio das contas públicas. A taxa foi de 3,5% para 7% – simplesmente o dobro! Com a lei, os nobres congressistas evitaram cortar muito das perversas emendas parlamentares, talvez a principal distorção do sistema legislativo brasileiro.&lt;/p&gt;
+&lt;p&gt;A medida é um acinte à sociedade brasileira! Segundo o texto publicado no dia 18 de dezembro no portal do Sesc (&lt;u&gt;&lt;a href="https://www.sesc.com.br/institucional/sesc-e-senac-devem-perder-r-589-milhoes-e-reduzir-servicos-em-664-unidades-no-pais/" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;clique aqui&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;), a mudança provocará uma redução estimada de R$ 589 milhões nos recursos disponíveis para o Sesc e o Senac em 2027. O levantamento apresenta as seguintes projeções: 664 unidades com redução dos serviços oferecidos; 8 unidades com possibilidade de fechamento; suspensão de inauguração prevista de 20 novas unidades. Sesc e Senac estimam uma redução de R$ 263,8 milhões dos recursos destinados aos programas de gratuidade, voltados principalmente à população de baixa renda.&lt;/p&gt;
+&lt;p&gt;Com os cortes na área cultural, o Sesc aponta que 4,7 mil atividades deixarão de ser realizadas, deixando 2,51 milhões de pessoas sem o acesso à sua programação. Com a previsão de que 7,9 mil contratações artísticas deixarão de ser realizadas, a diminuição dos recursos também terá efeitos sobre a cadeia produtiva da cultura, afetando todo o ecossistema da economia criativa. As perdas são igualmente preocupantes na educação, na saúde, na assistência social e no lazer. &lt;/p&gt;
+&lt;p&gt;Criado em 1946, o Sesc, Serviço Social do Comércio, é uma das mais bem-sucedidas políticas públicas para a promoção social e cultural da história do Brasil. Organização privada sem fins lucrativos, mantida sobretudo por contribuições obrigatórias do empresariado do comércio, o Sesc presta serviços de interesse público e é fiscalizado pelos órgãos de controle do Estado. Ao longo de oito décadas, o Sesc construiu uma impressionante rede de equipamentos culturais, educacionais, esportivos, de saúde e assistência social, oferecendo à população serviços de qualidade, gratuitos ou a preços acessíveis.  Particularmente na cultura, o Sesc desempenha um papel importantíssimo na democratização do acesso à música, ao teatro, à dança e às artes visuais, oferecendo programação de alto nível e oportunidades de trabalho a milhares de artistas. &lt;/p&gt;
+&lt;p&gt;O Sesc é um modelo institucional paradigmático de reconhecido sucesso, que combina atendimento público, gestão privada, financiamento estável e mecanismos de fiscalização pelo poder público. É uma dessas experiências brasileiras que deveriam nos encher de orgulho! Enfim uma parceria público-privada que deu certo!&lt;/p&gt;
+&lt;p&gt;Mas não. &lt;/p&gt;
+&lt;p&gt;Talvez até por seu impacto social, o Sesc e o Sistema S sempre entram na mira da política nacional. Ou ele é ameaçado pela direita, que implica com taxas e impostos – e não entende que esse recurso tem destinação certa, repercussão comprovada e prestação de contas exemplar; ou ele é ameaçado pela esquerda, que acha que os recursos públicos estão sendo “privatizados” – e que não quer ver que o serviço é de inequívoco interesse público e que a gestão privada é uma das razões de sua eficiência.&lt;/p&gt;
+&lt;p&gt;O Sesc, em seus 80 anos de serviços prestados, não merece esse presente. &lt;/p&gt;
+&lt;p&gt;Mas ainda é possível evitar o retrocesso. Logo após a sanção da nefasta lei dos 7%, o deputado Mendonça Filho (PL-PE) apresentou o Projeto de Lei nº 6.375/2026, que propõe restabelecer a retenção de 3,5%. &lt;/p&gt;
+&lt;p&gt;Não é aceitável que, em nome do ajuste fiscal, se comprometa o funcionamento de um modelo de promoção social brasileiro exemplar, o Sistema S, que há oitenta anos oferece educação, cultura, lazer, saúde e assistência social a milhões de brasileiros. Vamos pressionar o Congresso Nacional!&lt;/p&gt;
+&lt;p&gt;Em 2008, portanto há 18 anos, colaborei com um texto para o livro “Ópera à brasileira”, organizado por João Luiz Sampaio. Coube a mim escrever um ensaio sobre financiamento, políticas culturais e instituições públicas e produzi um ensaio com uma defesa apaixonada pelo então relativamente novo modelo de gestão por meio de organizações sociais (OSs). Se hoje algumas passagens lá soam um tanto otimistas – pois é, a realidade sempre se impõe e é um pouco mais complicada do que o desejado – no fundo sigo convicto da premissa básica: há áreas em que o melhor atendimento ao interesse público é aquele realizado por organizações da sociedade civil sem fins lucrativos, financiadas e fiscalizadas pelo Estado. O texto chamava a atenção para dois fundamentos do modelo de OS: financiamento seguro e autonomia de gestão (é só ver o que se passa no Theatro Municipal de São Paulo para reconhecer que a questão segue atualíssima).&lt;/p&gt;
+&lt;p&gt;Na época, como exemplo, citei o Sesc, em texto que reproduzo abaixo:&lt;/p&gt;
+&lt;p&gt;“[...] Não quero deixar de mencionar uma instituição brasileira elogiada no mundo por sua eficácia e qualidade. Trata-se do Sesc, Serviço Social do Comércio, entidade de direito privado criada pelo setor comercial e de serviços, que existe há 60 anos e que, apenas em São Paulo, possui mais de 30 unidades. O Sesc estabeleceu um paradigma no cumprimento de sua missão pública e serve de ótimo exemplo, também, como instituição bem-sucedida que funciona sob as duas condições fundamentais tratadas acima: financiamento garantido e autonomia de gestão. [...] Aqueles otimistas (ou ingênuos), que julgam que a história e atuação do Sesc são um patrimônio inviolável do Brasil que deu certo – atenção! O Sesc é constantemente ameaçado por ideias que se pretendem “renovadoras” e contestado em sua transparência e ação pública. As críticas ignoram os controles aos quais a entidade responde, com prestação de contas a diversos órgãos de fiscalização (controladoria geral, tribunal de contas e outros). Também aqui é preciso ficar vigilante, sob risco de retrocesso a modelos antiquados, centralizadores e estatizantes que ferem o interesse público”. &lt;/p&gt;
+&lt;p&gt;Dezoito anos depois, é lamentável constatar que ainda precisamos defender aquilo que o Brasil tem de melhor. Vida longa ao Sesc!&lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Ilustração gerada por IA" data-entity-type="file" data-entity-uuid="4ce47f3c-7aa7-4370-bb2f-f6e2f26ef203" src="http://concerto.com.br/sites/default/files/inline-images/w-Sesc_IA.jpg" /&gt;
+&lt;figcaption&gt;Imagem gerada por IA&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/user/15347" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Nelson Rubens Kunze&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qua, 23/12/2026 - 14:56&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-Sesc_IA.jpg" width="900" height="600" alt="Imagem gerada por IA" title="Imagem gerada por IA" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/opiniao" hreflang="pt-br"&gt;Opinião&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Tags&lt;/div&gt;
+          &lt;div class="field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1809" hreflang="pt-br"&gt;SESC&lt;/a&gt;&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-concerto-texts field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-curtir-texts field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUyNjciLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX3RleHRzIiwibGlrZXMiOiIxMSIsImRpc2xpa2VzIjoiMCJ9?token=VH-gNi3JnrRRutcoogqC1XgVMFiMcGOnz4dh1sLzUas?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;11&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Wed, 23 Dec 2026 14:56:46 +0000</pubDate>
+    <dc:creator>Nelson Rubens Kunze</dc:creator>
+    <guid isPermaLink="false">285267 at http://concerto.com.br</guid>
+    <comments>http://concerto.com.br/textos/opiniao/sesc-80-anos-presente-amargo#comments</comments>
     </item>
 <item>
   <title>Ópera do Sertão</title>
@@ -538,74 +627,6 @@
   <pubDate>Tue, 22 Dec 2026 14:24:31 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">285255 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Orquestra Sinfônica Municipal de Campinas</title>
-  <link>http://concerto.com.br/roteiros/orquestra-sinfonica-municipal-de-campinas-403</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Sinfônica Municipal de Campinas&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 22/12/2026 - 14:22&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Entre paixão e fantasia. Evandro Matté - regente. Cristian Budu - piano. Programa: Tchaikovsky – Concerto para piano nº 1; e Rimsky-Korsakov – Scheherazade. &lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-representations field--type-string field--label-above"&gt;
-    &lt;div class="field__label"&gt;Reapresentações&lt;/div&gt;
-              &lt;div class="field__item"&gt;dia 20 às 19h.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2027-02-19T20:00:00Z" class="datetime"&gt;sex, 19/02/2027 - 20:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1408" hreflang="pt-br"&gt;Campinas, SP&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/centro-de-convivencia-cultural-carlos-gomes" hreflang="und"&gt;Centro de Convivência Cultural Carlos Gomes&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;R$ 30.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Tue, 22 Dec 2026 14:22:34 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285254 at http://concerto.com.br</guid>
     </item>
 
   </channel>
