@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="http://concerto.com.br/">
   <channel>
-<lastBuildDate>Mon, 28 Dec 2026 06:53:23 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 19:12:44 +0000</lastBuildDate>
     <title>Concerto (revista) — RSS</title>
     <link>https://concerto.com.br/</link>
     <description/>
@@ -67,10 +67,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg4NyIsImRpc2xpa2VzIjoiMCJ9?token=50RmwDOFQ0VHw0cBHTqOgYwXLJ_jQT-xdLj6aYH_zJg?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg5MCIsImRpc2xpa2VzIjoiMCJ9?token=6kChD6X2CUbZIERGj8md_xBC1V6mgIWKEomEMHHmT7U?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;887&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;890&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -80,6 +80,262 @@
   <pubDate>Sat, 18 May 2030 23:19:43 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">272981 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Local e universal </title>
+  <link>http://concerto.com.br/node/285282</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Local e universal &lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p data-pm-slice="0 0 []"&gt;&lt;strong&gt;Em sua 22ª edição, o Festival de Música de Santa Catarina vai reunir quatrocentos jovens músicos de 26 países, sob direção de Alex Klein&lt;/strong&gt; &lt;/p&gt;
+&lt;p&gt;O que leva centenas de jovens músicos a se reunirem numa pequena cidade, em pleno calor, às vezes viajando milhares de quilômetros para passar 10 ou 15 dias tocando seu instrumento? A resposta não é difícil: aprender, praticar, entrar em contato com grandes mestres, conhecer gente do mundo todo e – por que não? – se divertir. Entre os festivais de verão, tradição da música de concerto pelo mundo, salta aos olhos o brasileiro Femusc, Festival de Música de Santa Catarina, que em janeiro de 2027 chega à 22ª edição, sempre capitaneado pelo oboísta, regente e professor Alex Klein.  &lt;/p&gt;
+&lt;p&gt;“Nesse ano nós tivemos 1.863 inscritos, de 32 países”, conta Klein, em videochamada de Calgary, no Canadá. “E sem propaganda alguma. Tudo no boca a boca.” Nos 14 dias de festival, os quatrocentos jovens músicos de 26 países, que passaram por audições em vídeo, encontram 35 professores brasileiros e estrangeiros e milhares de espectadores para imergir na música de concerto e na ópera, em mais de duzentos eventos gratuitos nos vários programas oferecidos. O programa para os rapazes e as moças é intenso: 12 horas de trabalho diário. “Mas os eventos terminam às dez da noite e os alojamentos fecham só à uma da manhã. O social é parte do currículo. Almoçamos, vamos a bares, convivemos.” &lt;/p&gt;
+&lt;p&gt;A história do Femusc começou em 2006. Klein, um dos maiores músicos brasileiros, com carreira internacional, vencedor de um Grammy pela gravação do &lt;em&gt;Concerto para oboé&lt;/em&gt; de Richard Strauss com a Sinfônica de Chicago regida por Daniel Barenboim, afastou-se aos 37 anos das estantes da orquestra, onde era o primeiro oboé, ao ser diagnosticado com distonia focal, um distúrbio neuromuscular. “Com o que eu tinha acumulado, a experiência, as amizades e colegas, o que posso tirar desse chapéu?”, ele se perguntou. “Fomos ao governador de Santa Catarina, Luiz Henrique Silveira, que sugeriu Jaraguá do Sul para um festival.” &lt;/p&gt;
+&lt;p&gt;A cidade tem um passado de colonização suíça e os empresários locais já mantinham a Scar, Sociedade de Cultura Artística, dedicada à promoção da arte e à formação artística e que assina a realização do Femusc por meio da Lei Rouanet. “É muito intensa a vida cultural de Jaraguá do Sul, que continua sendo uma cidade brasileira em tudo o que temos de melhor, a receptividade, o convívio. Os professores, além de especialistas na parte artística, com o conhecimento e a experiência, têm de ser humanistas. É condição essencial.” &lt;/p&gt;
+&lt;p&gt;Dos muitos nomes de proa que deram aulas e master classes, Klein destaca dois spallas de fama internacional: Chaim Taub, da Filarmônica de Israel, e Leon Spierer. “Taub foi um monstro de professor; Spierer, spalla da Filarmônica de Berlim por 26 anos, criou uma orquestra sem maestro no Femusc, ensinou como na orquestra alemã os músicos se ouvem, se entendem e exigem de si independentemente do maestro, seja quem for.” &lt;/p&gt;
+&lt;p&gt;O festival oferece aulas e workshops, concertos e recitais solo, em grandes ou pequenos grupos. “Todos passam por essas atividades, instrumentistas, cantores. Formamos 15, 20 orquestras no festival. E temos os programas e concertos sociais”, ressalta Klein. “O Femusc Jovem, que faz audições, e o Femuskinho são essenciais para manter girando e crescendo o interesse das famílias e das crianças. Para quem tem de 6 a 12 anos, abrimos vagas, que dez minutos depois já se esgotaram. Os concertos para as crianças são sensacionais, maestro vem vestido de astronauta, flutuando, tocam &lt;em&gt;Zaratustra&lt;/em&gt;, emendam com Mahler… dali a pouco tem fila para descobrir como entrar”, atesta Klein. &lt;/p&gt;
+&lt;p&gt;Um dos programas do festival foca quartetos de cordas, que são “uma solução para os problemas que as orquestras regionais enfrentam”, diz o diretor. “Um quarteto toca peças dos maiores compositores e pode se apresentar num porão, num caminhão, numa igreja; é uma minissinfônica. E no Brasil há pouquíssimos. Hoje, temos trinta inscrições no festival.” Outro braço de estímulo do Femusc é a ópera. Nesse ano, &lt;em&gt;Carmen,&lt;/em&gt; de Bizet, é o título escolhido – e vai incluir um manifesto contra o feminicídio.  &lt;/p&gt;
+&lt;p&gt;“Já fizemos uma &lt;em&gt;Bohème&lt;/em&gt; com R$ 1.600! Usamos nas montagens material reciclado das indústrias para cenários, roupas comuns… O importante é que são cantores maravilhosos, maestro experiente, qualidade máxima. O Brasil tem muito pouca ópera.” &lt;/p&gt;
+&lt;p&gt;Além dos rapazes e das moças brasileiros e latino-americanos (“temos a mesma história”, enfatiza Klein), da África, da Austrália, da Rússia e até do Irã, toda a cidade catarinense se veste de música nesses dias. “É bom para a economia local, eu contrato equipes de Jaraguá, todo mundo ganha. E os alunos das primeiras edições hoje já mandam seus próprios alunos. Já é a terceira geração. Não é fantástico?”  &lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="(Divulgação, Diego Redel)" data-entity-type="file" data-entity-uuid="fcc11607-acaf-46ca-b1b7-350cd9682490" src="http://concerto.com.br/sites/default/files/inline-images/w-AlexKlein_20260111_FotoDiegoRedel.jpg" /&gt;
+&lt;figcaption&gt;(Divulgação, Diego Redel)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;AGENDA&lt;/strong&gt; &lt;/span&gt;&lt;br /&gt;
+&lt;strong&gt;22º FEMUSC&lt;/strong&gt; &lt;br /&gt;
+&lt;strong&gt;Festival Internacional de Música de Santa Catarina&lt;/strong&gt; &lt;br /&gt;
+De &lt;strong&gt;10 a 23 de janeiro&lt;/strong&gt;,&lt;strong&gt; &lt;/strong&gt;Jaraguá do Sul, SC &lt;br /&gt;
+Direção artística: &lt;em&gt;Alex Klein&lt;/em&gt; &lt;br /&gt;
+Programação: &lt;a href="http://www.femusc.com.br"&gt;www.femusc.com.br&lt;/a&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/user/14503" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Luciana Medeiros&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sex, 01/01/2027 - 05:01&lt;/span&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-AlexKlein_20260111_FotoDiegoRedel.jpg" width="900" height="600" alt="" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-hat field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Chapéu&lt;/div&gt;
+              &lt;div class="field__item"&gt;Fermata&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Sim&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 01 Jan 2027 05:01:55 +0000</pubDate>
+    <dc:creator>Luciana Medeiros</dc:creator>
+    <guid isPermaLink="false">285282 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Capa Rev Digital 0127</title>
+  <link>http://concerto.com.br/node/285281</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Capa Rev Digital 0127&lt;/span&gt;
+
+  &lt;div class="field field--name-field-imagem-card field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/2026-12/0127_capa_revdig.jpg" width="380" height="490" alt="Capa 0127" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 28/12/2026 - 18:56&lt;/span&gt;
+
+  &lt;div class="field field--name-field-link-card field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Link&lt;/div&gt;
+              &lt;div class="field__item"&gt;https://concerto.com.br/system/files/revistas/CardFlipbook-janfev27.pdf&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-posicao-card field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Posição&lt;/div&gt;
+              &lt;div class="field__item"&gt;1&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-visualizacoes-publicidade field--type-integer field--label-above"&gt;
+    &lt;div class="field__label"&gt;Visualizações&lt;/div&gt;
+              &lt;div class="field__item"&gt;1&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-controle-banner field--type-list-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Controle Banner&lt;/div&gt;
+              &lt;div class="field__item"&gt;Nenhuma Opção&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-flag-publicidade field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Não exibir flag de Publicidade&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Mon, 28 Dec 2026 18:56:34 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285281 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Fórum Brasileiro de Ópera e Música de Concerto questiona ausência do setor na posse de Lula</title>
+  <link>http://concerto.com.br/noticias/politica-cultural/forum-brasileiro-de-opera-e-musica-de-concerto-questiona-ausencia-do</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Fórum Brasileiro de Ópera e Música de Concerto questiona ausência do setor na posse de Lula&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;O Fórum Brasileiro de Ópera e Música de Concerto divulgou uma carta aberta à primeira-dama Janja Lula da Silva, coordenadora da cerimônia de posse presidencial, manifestando preocupação com a ausência dessas linguagens artísticas na programação cultural do evento. &lt;/p&gt;
+&lt;p&gt;“Recebemos com pesar a ausência da música de concerto e da ópera na programação da posse, momento de celebração democrática para o qual nossa classe também contribuiu ativamente, nas ruas e nos palcos”, diz o documento.&lt;/p&gt;
+&lt;p&gt;“Cientes da sensibilidade de Vossa Excelência para com a pluralidade cultural brasileira, colocamo-nos à disposição para sugerir participações artísticas nas festividades oficiais.”&lt;/p&gt;
+&lt;p&gt;Ainda segundo o documento, “essa inclusão enviaria uma importante mensagem de reconhecimento e apoio à nossa área enquanto política pública”.&lt;/p&gt;
+&lt;p&gt;A festa da posse ocorre no dia 5 de janeiro e vai contar com a participação de artistas como Ney Matogrosso, Alceu Valença, Pabllo Vittar, Seu Jorge, Nando Reis, Marina Lima, Zeca Baleiro, BaianaSystem, Baco Exu do Blues, Plebe Rude, Tati Quebra Barraco e a ministra da Cultura, Margareth Menezes. O festival terá ainda atrações internacionais, como Roger Waters, Tom Morello e Manu Chao.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Leia a íntegra da carta aberta divulgada pelo Fórum Brasileiro de Ópera e Música de Concerto:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;"Prezada Senhora,&lt;/p&gt;
+&lt;p&gt;Cumprimentando-a cordialmente, o Fórum Brasileiro de Ópera e Música de Concerto–  articulação nacional de artistas, técnicos, gestores, orquestras, teatros e instituições de ensino musical – dirige-se respeitosamente a Vossa Excelência acerca da programação artística da posse presidencial.&lt;/p&gt;
+&lt;p&gt;O Brasil é reconhecido mundialmente por sua diversidade sonora, do samba à ópera, da música popular à de concerto. A pátria de Carlos Gomes, Villa-Lobos, Chiquinha Gonzaga, Guiomar Novaes, dentre tantos artistas brasileiros da área com reconhecimento no exterior, possui um patrimônio sustentado por milhares de trabalhadores da cultura que movimentam a economia criativa e promovem inclusão social no país.&lt;/p&gt;
+&lt;p&gt;Por isso, recebemos com pesar a ausência da música de concerto e da ópera na programação da posse, momento de celebração democrática para o qual nossa classe também contribuiu ativamente, nas ruas e nos palcos. A própria capital federal dispõe da histórica Orquestra Sinfônica do Teatro Nacional Claudio Santoro — vinculada a um teatro cuja revitalização é anseio histórico do setor – como representante natural dessa expressão artística.&lt;/p&gt;
+&lt;p&gt;Cientes da sensibilidade de Vossa Excelência para com a pluralidade cultural brasileira, colocamo-nos à disposição para sugerir participações artísticas nas festividades oficiais.&lt;/p&gt;
+&lt;p&gt;Essa inclusão enviaria uma importante mensagem de reconhecimento e apoio à nossa área enquanto política pública.&lt;/p&gt;
+&lt;p&gt;Renovando nossos votos de pleno êxito, despedimo-nos com elevada estima e consideração.&lt;/p&gt;
+&lt;p&gt;Atenciosamente,&lt;/p&gt;
+&lt;p&gt;Fórum Brasileiro de Ópera e Música de Concerto (FB-OMC)"&lt;/p&gt;
+&lt;p&gt;&lt;img alt="FORUM" data-entity-type="file" data-entity-uuid="caa83e14-102d-48c8-bcc7-c20f50bd5a9d" src="http://concerto.com.br/sites/default/files/inline-images/forum_0.jpg" /&gt;&lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 28/12/2026 - 12:12&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/forum.jpg" width="838" height="572" alt="Fórum Brasileiro de Ópera e Música de Concerto" title="Fórum Brasileiro de Ópera e Música de Concerto" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/politica-cultural" hreflang="pt-br"&gt;Política Cultural&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUyNzYiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjE5IiwiZGlzbGlrZXMiOiIwIn0%3D?token=B1LKEDozpZGeAzeGOCYhOeDdoOzZ0oZOsYr6rSqaTTA?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;19&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Mon, 28 Dec 2026 12:12:03 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285276 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Valdilice de Carvalho (1941-2026)</title>
+  <link>http://concerto.com.br/noticias/musica-classica/valdilice-de-carvalho-1941-2026</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Valdilice de Carvalho (1941-2026)&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Grande intérprete da música brasileira, a pianista Valdilice de Carvalho morreu no dia 13 de dezembro. Sua trajetória foi marcada pela pesquisa e interpretação, com a estreia de dezenas de obras e o resgate de autores do século XIX.  &lt;/p&gt;
+&lt;p&gt;Valdilice começou seus estudos com Margarida Viserta e diplomou-se pelo Conservatório Musical Carlos Gomes, de São Paulo, na classe de Sarah Lima. Aperfeiçoou-se mais tarde com Helena Plaut, uma das principais assistentes de Magda Tagliaferro – há o registro em vídeo de uma aula pública em que Valdilice é orientada pela própria Magda Tagliaferro, disponibilizada pelo Instituto Piano Brasileiro (veja &lt;u&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=igyuxVzkhbE&amp;feature=youtu.be" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;aqui&lt;/span&gt;&lt;/a&gt;&lt;/strong&gt;&lt;/u&gt;).&lt;/p&gt;
+&lt;p&gt;Em seguida, a pianista partiu para a Europa, para estudos em Santiago de Compostela (Espanha), Saint Preux (Suíça), Salzburgo (Áustria) e na Holanda, no Conservatório Real de Haia. Também teve aulas com Bruno Seidlhofer, Werner Genuit, Jacques Klein, Gilberto Tinetti, Homero de Magalhães e Francisco Mignone.&lt;/p&gt;
+&lt;p&gt;Ao longo da carreira, ela gravou diversos discos, com foco na música brasileira. Nos anos 1990, por exemplo, reuniu obras dos irmãos Luiz e Alexandre Levy. E viriam mais tarde registros de compositores como Barrozo Netto, Villa-Lobos, Lorenzo Fernandez, Mignone, Fructuoso Vianna, Radamés Gnattali, Camargo Guarnieri, Osvaldo Lacerda, Almeida Prado, Marlos Nobre, Emília de Benedictis, Clarisse Leite, Dinah Menezes e Najla Jabor.&lt;/p&gt;
+&lt;p&gt;A pesquisa e a interpretação da obra de compositoras foi, por sinal, um dos focos de sua trajetória. Seu terceiro disco, &lt;em&gt;Paisagens brasileiras&lt;/em&gt;, por exemplo, trazia obras de Clarisse Leite, Sandra Abrão, Maria Apparecida Côrtes Macedo, Norzinha Pierri Martins e Najla Jabor. Já no disco &lt;em&gt;Viagem&lt;/em&gt;, reuniu a obra de autores brasileiros com a de compositores, cubanos, espanhóis e portugueses.&lt;/p&gt;
+&lt;p&gt;Gravou também um álbum inteiramente dedicado à obra de Sérgio de Vasconcellos-Corrêa, de quem estreou peças como o &lt;em&gt;Concertinho para piano&lt;/em&gt;, em 2024, com a Orquestra Sinfônica da UFRJ. E participou da gravação da integral da obra para piano de Osvaldo Lacerda. Em duos, formou parcerias musicais com artistas como o tenor Tomasino Castelli, o violonista Marcelo Fernandes e  a violinista Cristiane de León.&lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="A pianista Valdilice de Carvalho [Acervo Pessoal]" data-entity-type="file" data-entity-uuid="e8693aa7-daf7-4c26-8773-4d5f8ffd0bdb" src="http://concerto.com.br/sites/default/files/inline-images/w-Valdilice.jpg" /&gt;
+&lt;figcaption&gt;A pianista Valdilice de Carvalho [Acervo Pessoal]&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 28/12/2026 - 11:09&lt;/span&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-Valdilice.jpg" width="900" height="573" alt="A pianista Valdilice de Carvalho [Acervo Pessoal]" title="A pianista Valdilice de Carvalho [Acervo Pessoal]" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
+    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
+    &lt;div class="like btnLike"&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUyNzUiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjIxIiwiZGlzbGlrZXMiOiIwIn0%3D?token=SBSbIpl-iNN_pZ0Nhaf61N3QzyZJrMjCKK3nEJIY_Ts?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+    &lt;/div&gt;
+
+          &lt;span id="like" class="spanLike"&gt;21&lt;/span&gt;
+    &lt;/div&gt;
+
+&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Mon, 28 Dec 2026 11:09:24 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285275 at http://concerto.com.br</guid>
     </item>
 <item>
   <title>Teatro de Vermelhos tem programação especial de final de ano</title>
@@ -138,10 +394,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUyNzMiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjQwIiwiZGlzbGlrZXMiOiIwIn0%3D?token=3qRQ9YTCH-e85ODbB3ecmpnr40P4un5bhLjUS2XVc8Q?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUyNzMiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjUwIiwiZGlzbGlrZXMiOiIwIn0%3D?token=ZJN0JDHAtWulXAMag8bWrzbQyc8Ap1vtVQUUFhLjZnk?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;40&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;50&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -207,10 +463,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUyNjkiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijc0IiwiZGlzbGlrZXMiOiIwIn0%3D?token=DTFqqKaIZShBEgAxAv_Biyx7r_WP7iFYl4USLouFt-w?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUyNjkiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjgwIiwiZGlzbGlrZXMiOiIwIn0%3D?token=xcVz9SrW3JH1iR2vlsx31sX2QQHv7Nm2Zvuh3khT_88?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;74&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;80&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -295,10 +551,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUyNjciLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX3RleHRzIiwibGlrZXMiOiI4NSIsImRpc2xpa2VzIjoiMCJ9?token=NRZ5BaDer12828rd3m1XhM7-k7kpWkjeXiLYb7nkYqU?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUyNjciLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX3RleHRzIiwibGlrZXMiOiI5MyIsImRpc2xpa2VzIjoiMCJ9?token=qP_ckTbbJ_MbshHsrNoPxNn8H4jP1bdc3DMWHJL-S8k?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;85&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;93&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -373,267 +629,6 @@
   <pubDate>Tue, 22 Dec 2026 20:30:36 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">285262 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Ópera do Sertão</title>
-  <link>http://concerto.com.br/roteiros/opera-do-sertao</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Ópera do Sertão&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 22/12/2026 - 20:25&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Thiago Arancam - tenor e idealização. Rodrigo Soalheiro - dramaturgia. José Mauro Brant - direção de concepção cênica. Rafael Waisman - direção musical e arranjos. Larissa Lopes - direção geral. Participação: Corpo de baile. Programa: canções Disparada, Menino da porteira, Asa branca, Romaria, Tocando em frente, Evidências e Luar do sertão, entre outras.  Jeferson Rocha - produção executiva. Grand’Arte Produções / LOPALCO Soluções / Produzzi - produção.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-representations field--type-string field--label-above"&gt;
-    &lt;div class="field__label"&gt;Reapresentações&lt;/div&gt;
-              &lt;div class="field__item"&gt;às 19h30.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2027-01-30T16:00:00Z" class="datetime"&gt;sab, 30/01/2027 - 16:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1382" hreflang="pt-br"&gt;Rio de Janeiro, RJ&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/cidade-das-artes" hreflang="und"&gt;Cidade das Artes Grande Sala (1238 lugares) e Teatro de Câmara (439 lugares)&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;R$ 25 a R$ 220. Vendas: https://bileto.sympla.com.br/event/131325/d/434886.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Tue, 22 Dec 2026 20:25:25 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285261 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Orquestra Criança Cidadã </title>
-  <link>http://concerto.com.br/roteiros/orquestra-crianca-cidada-39</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Criança Cidadã &lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 22/12/2026 - 15:40&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Concerto de Natal. Márcio Pereira - regente. Participação: Corais Anjos Querubins e Infantojuvenil Criança Cidadã. Programa: Tchaikovsky - O quebra-nozes: Trepak, além de clássicos natalinos como Jingle Bell Rock, Natal Branco. Hallelujah, Canção dos sinos, Ó, Noite Santa!, Noite Feliz e Bate o sino.&lt;br /&gt;
-&lt;br /&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2026-12-22T19:00:00Z" class="datetime"&gt;ter, 22/12/2026 - 19:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/2171" hreflang="pt-br"&gt;Ipojuca, PE&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/node/235703" hreflang="pt-br"&gt;Igreja Matriz de Nossa Senhora do Ó &lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;Entrada franca.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Tue, 22 Dec 2026 15:40:24 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285260 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Hércules Gomes – piano</title>
-  <link>http://concerto.com.br/roteiros/hercules-gomes-piano-29</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Hércules Gomes – piano&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 22/12/2026 - 14:49&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Concertos Watari. Favor confirmar horário.&lt;br /&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2027-02-20T19:00:00Z" class="datetime"&gt;sab, 20/02/2027 - 19:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1408" hreflang="pt-br"&gt;Campinas, SP&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/node/213164" hreflang="pt-br"&gt;Sala de Concertos Watari (200 lugares)&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;R$ 120. Entrada solidária: R$ 50 + 1 kg de alimento não perecível.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Tue, 22 Dec 2026 14:49:04 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285259 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Orquestra Sinfônica Municipal de Campinas</title>
-  <link>http://concerto.com.br/roteiros/orquestra-sinfonica-municipal-de-campinas-406</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Sinfônica Municipal de Campinas&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 22/12/2026 - 14:27&lt;/span&gt;
-
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Concerto Sinfônico. Gustavo Fontana (Argentina) - regente. Ana Serova - viola. Programa: Cecil Forsyth – Concerto para viola em sol menor; e Beethoven – Sinfonia nº 7.&lt;br /&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2027-02-27T19:00:00Z" class="datetime"&gt;sab, 27/02/2027 - 19:00&lt;/time&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1408" hreflang="pt-br"&gt;Campinas, SP&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/centro-de-convivencia-cultural-carlos-gomes" hreflang="und"&gt;Centro de Convivência Cultural Carlos Gomes&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;R$ 30.&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Tue, 22 Dec 2026 14:27:11 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285257 at http://concerto.com.br</guid>
     </item>
 
   </channel>
