@@ -621,9 +621,9 @@
     "name": "heptabase-changelog",
     "source_url": "https://wiki.heptabase.com/changelog",
     "output": "feeds/heptabase-changelog.xml",
-    "items": 80,
-    "ok": true,
-    "notes": "scraped 80 events",
+    "items": 0,
+    "ok": false,
+    "notes": "no event items found",
     "kind": "venue-scrape"
   },
   {
@@ -702,9 +702,9 @@
     "name": "cly-blog",
     "source_url": "https://cly-blog.blogspot.com/",
     "output": "feeds/cly-blog.xml",
-    "items": 5,
-    "ok": true,
-    "notes": "scraped 5 events",
+    "items": 0,
+    "ok": false,
+    "notes": "no event items found",
     "kind": "venue-scrape"
   },
   {

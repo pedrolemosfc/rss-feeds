@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="http://concerto.com.br/">
   <channel>
-<lastBuildDate>Mon, 28 Dec 2026 19:12:44 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 03:03:10 +0000</lastBuildDate>
     <title>Concerto (revista) — RSS</title>
     <link>https://concerto.com.br/</link>
     <description/>
@@ -67,7 +67,7 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg5MCIsImRpc2xpa2VzIjoiMCJ9?token=6kChD6X2CUbZIERGj8md_xBC1V6mgIWKEomEMHHmT7U?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg5MCIsImRpc2xpa2VzIjoiMCJ9?token=91OP3soawbzDOsNKHiykRcm048SQd7XZTgB3U_4dH2M?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
           &lt;span id="like" class="spanLike"&gt;890&lt;/span&gt;
@@ -82,43 +82,31 @@
     <guid isPermaLink="false">272981 at http://concerto.com.br</guid>
     </item>
 <item>
-  <title>Local e universal </title>
-  <link>http://concerto.com.br/node/285282</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Local e universal &lt;/span&gt;
+  <title>Prezada leitora, prezado leitor,</title>
+  <link>http://concerto.com.br/node/285310</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Prezada leitora, prezado leitor,&lt;/span&gt;
 
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p data-pm-slice="0 0 []"&gt;&lt;strong&gt;Em sua 22ª edição, o Festival de Música de Santa Catarina vai reunir quatrocentos jovens músicos de 26 países, sob direção de Alex Klein&lt;/strong&gt; &lt;/p&gt;
-&lt;p&gt;O que leva centenas de jovens músicos a se reunirem numa pequena cidade, em pleno calor, às vezes viajando milhares de quilômetros para passar 10 ou 15 dias tocando seu instrumento? A resposta não é difícil: aprender, praticar, entrar em contato com grandes mestres, conhecer gente do mundo todo e – por que não? – se divertir. Entre os festivais de verão, tradição da música de concerto pelo mundo, salta aos olhos o brasileiro Femusc, Festival de Música de Santa Catarina, que em janeiro de 2027 chega à 22ª edição, sempre capitaneado pelo oboísta, regente e professor Alex Klein.  &lt;/p&gt;
-&lt;p&gt;“Nesse ano nós tivemos 1.863 inscritos, de 32 países”, conta Klein, em videochamada de Calgary, no Canadá. “E sem propaganda alguma. Tudo no boca a boca.” Nos 14 dias de festival, os quatrocentos jovens músicos de 26 países, que passaram por audições em vídeo, encontram 35 professores brasileiros e estrangeiros e milhares de espectadores para imergir na música de concerto e na ópera, em mais de duzentos eventos gratuitos nos vários programas oferecidos. O programa para os rapazes e as moças é intenso: 12 horas de trabalho diário. “Mas os eventos terminam às dez da noite e os alojamentos fecham só à uma da manhã. O social é parte do currículo. Almoçamos, vamos a bares, convivemos.” &lt;/p&gt;
-&lt;p&gt;A história do Femusc começou em 2006. Klein, um dos maiores músicos brasileiros, com carreira internacional, vencedor de um Grammy pela gravação do &lt;em&gt;Concerto para oboé&lt;/em&gt; de Richard Strauss com a Sinfônica de Chicago regida por Daniel Barenboim, afastou-se aos 37 anos das estantes da orquestra, onde era o primeiro oboé, ao ser diagnosticado com distonia focal, um distúrbio neuromuscular. “Com o que eu tinha acumulado, a experiência, as amizades e colegas, o que posso tirar desse chapéu?”, ele se perguntou. “Fomos ao governador de Santa Catarina, Luiz Henrique Silveira, que sugeriu Jaraguá do Sul para um festival.” &lt;/p&gt;
-&lt;p&gt;A cidade tem um passado de colonização suíça e os empresários locais já mantinham a Scar, Sociedade de Cultura Artística, dedicada à promoção da arte e à formação artística e que assina a realização do Femusc por meio da Lei Rouanet. “É muito intensa a vida cultural de Jaraguá do Sul, que continua sendo uma cidade brasileira em tudo o que temos de melhor, a receptividade, o convívio. Os professores, além de especialistas na parte artística, com o conhecimento e a experiência, têm de ser humanistas. É condição essencial.” &lt;/p&gt;
-&lt;p&gt;Dos muitos nomes de proa que deram aulas e master classes, Klein destaca dois spallas de fama internacional: Chaim Taub, da Filarmônica de Israel, e Leon Spierer. “Taub foi um monstro de professor; Spierer, spalla da Filarmônica de Berlim por 26 anos, criou uma orquestra sem maestro no Femusc, ensinou como na orquestra alemã os músicos se ouvem, se entendem e exigem de si independentemente do maestro, seja quem for.” &lt;/p&gt;
-&lt;p&gt;O festival oferece aulas e workshops, concertos e recitais solo, em grandes ou pequenos grupos. “Todos passam por essas atividades, instrumentistas, cantores. Formamos 15, 20 orquestras no festival. E temos os programas e concertos sociais”, ressalta Klein. “O Femusc Jovem, que faz audições, e o Femuskinho são essenciais para manter girando e crescendo o interesse das famílias e das crianças. Para quem tem de 6 a 12 anos, abrimos vagas, que dez minutos depois já se esgotaram. Os concertos para as crianças são sensacionais, maestro vem vestido de astronauta, flutuando, tocam &lt;em&gt;Zaratustra&lt;/em&gt;, emendam com Mahler… dali a pouco tem fila para descobrir como entrar”, atesta Klein. &lt;/p&gt;
-&lt;p&gt;Um dos programas do festival foca quartetos de cordas, que são “uma solução para os problemas que as orquestras regionais enfrentam”, diz o diretor. “Um quarteto toca peças dos maiores compositores e pode se apresentar num porão, num caminhão, numa igreja; é uma minissinfônica. E no Brasil há pouquíssimos. Hoje, temos trinta inscrições no festival.” Outro braço de estímulo do Femusc é a ópera. Nesse ano, &lt;em&gt;Carmen,&lt;/em&gt; de Bizet, é o título escolhido – e vai incluir um manifesto contra o feminicídio.  &lt;/p&gt;
-&lt;p&gt;“Já fizemos uma &lt;em&gt;Bohème&lt;/em&gt; com R$ 1.600! Usamos nas montagens material reciclado das indústrias para cenários, roupas comuns… O importante é que são cantores maravilhosos, maestro experiente, qualidade máxima. O Brasil tem muito pouca ópera.” &lt;/p&gt;
-&lt;p&gt;Além dos rapazes e das moças brasileiros e latino-americanos (“temos a mesma história”, enfatiza Klein), da África, da Austrália, da Rússia e até do Irã, toda a cidade catarinense se veste de música nesses dias. “É bom para a economia local, eu contrato equipes de Jaraguá, todo mundo ganha. E os alunos das primeiras edições hoje já mandam seus próprios alunos. Já é a terceira geração. Não é fantástico?”  &lt;/p&gt;
-&lt;figure role="group" class="caption caption-img"&gt;
-&lt;img alt="(Divulgação, Diego Redel)" data-entity-type="file" data-entity-uuid="fcc11607-acaf-46ca-b1b7-350cd9682490" src="http://concerto.com.br/sites/default/files/inline-images/w-AlexKlein_20260111_FotoDiegoRedel.jpg" /&gt;
-&lt;figcaption&gt;(Divulgação, Diego Redel)&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;AGENDA&lt;/strong&gt; &lt;/span&gt;&lt;br /&gt;
-&lt;strong&gt;22º FEMUSC&lt;/strong&gt; &lt;br /&gt;
-&lt;strong&gt;Festival Internacional de Música de Santa Catarina&lt;/strong&gt; &lt;br /&gt;
-De &lt;strong&gt;10 a 23 de janeiro&lt;/strong&gt;,&lt;strong&gt; &lt;/strong&gt;Jaraguá do Sul, SC &lt;br /&gt;
-Direção artística: &lt;em&gt;Alex Klein&lt;/em&gt; &lt;br /&gt;
-Programação: &lt;a href="http://www.femusc.com.br"&gt;www.femusc.com.br&lt;/a&gt; &lt;/p&gt;
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p data-pm-slice="0 0 []"&gt;A compositora Jocy de Oliveira, que em 2026 completou 90 anos de idade, é a grande vencedora do Prêmio CONCERTO 2026. Jocy, que segue em plena atividade, ganhou tanto na votação da crítica quanto na do público. Confira, a partir da página 20, quem foram os finalistas e premiados nas demais categorias. Parabéns a todos os concorrentes! E obrigado pelo envolvimento maciço do meio musical – o prêmio do público contou nesta edição com a participação recorde de mais de 20.000 votantes. &lt;/p&gt;
+&lt;p&gt;Esta edição especial bimestral de janeiro-fevereiro traz também a tradicional &lt;em&gt;Retrospectiva Musical&lt;/em&gt; de 2026. Reunimos depoimentos de mais de quarenta profissionais ligados à atividade clássica – críticos, músicos e promotores – para redigir a matéria da página 27. Como complemento ao artigo, os depoimentos serão publicados diariamente, na íntegra, a partir de 1º de janeiro, no Site CONCERTO (&lt;a href="http://www.concerto.com.br"&gt;www.concerto.com.br&lt;/a&gt;). &lt;/p&gt;
+&lt;p&gt;O entrevistado do mês é o musicólogo, compositor e educador musical Carlos Kater. Em conversa com a jornalista Ana Cursino Guariglia, Kater fala de seu novo livro, &lt;em&gt;Vozes da modernidade&lt;/em&gt;, centrado na atividade de Hans-Joachim Koellreutter e no potencial revolucionário da arte e da educação musical. &lt;/p&gt;
+&lt;p&gt;Publicamos também nesta edição as agendas clássicas de diversas cidades do Brasil. Um dos eventos, que destacamos na seção &lt;em&gt;Acontece&lt;/em&gt;, é a apresentação da monumental &lt;em&gt;Missa de Santa Cecília&lt;/em&gt;, de José Maurício Nunes Garcia, no Palácio das Artes de Belo Horizonte. O jornalista Irineu Franco Perpetuo conversou com o maestro e cravista brasileiro Bruno Procópio, que dirige a apresentação. &lt;/p&gt;
+&lt;p&gt;Na seção &lt;em&gt;Roteiro Musical Festivais&lt;/em&gt;, apresentamos as informações sobre os principais festivais de verão que acontecem no país. Para falar do Femusc, Festival Internacional de Música de Santa Catarina, a jornalista Luciana Medeiros conversou com o seu diretor artístico, o maestro e oboísta Alex Klein, e preparou o texto publicado na seção &lt;em&gt;Fermata&lt;/em&gt;. &lt;/p&gt;
+&lt;p&gt;Leia, ainda nesta edição, a seção &lt;em&gt;Temporadas 2027&lt;/em&gt;, com as programações previstas para o novo ano, bem como os artigos de nossos colunistas: Camila Fresca (música e inteligência artificial); João Marcos Coelho (crítica musical); Jorge Coli (&lt;em&gt;Os pescadores de pérolas&lt;/em&gt;, de Bizet); e Júlio Medaglia (sobre os 100 anos de Tom Jobim). E não deixe de consultar, a partir da página 44, a seção &lt;em&gt;Vitrine Musical&lt;/em&gt;, com o classificado especial da Revista CONCERTO, exclusivo desta edição. &lt;/p&gt;
+&lt;p&gt;Desejamos a todos um ótimo 2027, com paz, saúde e muita música. Voltamos em março com todas as programações da temporada clássica brasileira. Até lá! &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Nelson Rubens Kunze&lt;/strong&gt; &lt;br /&gt;
+&lt;em&gt;diretor-editor&lt;/em&gt; &lt;/p&gt;
 &lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/user/14503" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Luciana Medeiros&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sex, 01/01/2027 - 05:01&lt;/span&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/user/15347" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Nelson Rubens Kunze&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sex, 01/01/2027 - 23:33&lt;/span&gt;
 
   &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
     &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/editorial" hreflang="pt-br"&gt;Editorial&lt;/a&gt;&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
     &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-AlexKlein_20260111_FotoDiegoRedel.jpg" width="900" height="600" alt="" typeof="foaf:Image" /&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-Imagemdedestaque_38.jpg" width="307" height="169" alt="" typeof="foaf:Image" /&gt;
 
 &lt;/div&gt;
           &lt;/div&gt;
@@ -128,9 +116,16 @@ Programação: &lt;a href="http://www.femusc.com.br"&gt;www.femusc.com.br&lt;/a&
               &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
           &lt;/div&gt;
 
+  &lt;div class="field field--name-field-magazine-cover field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Foto de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-fotodedestaque_38.jpg" width="1900" height="600" alt="" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
   &lt;div class="field field--name-field-hat field--type-string field--label-above"&gt;
     &lt;div class="field__label"&gt;Chapéu&lt;/div&gt;
-              &lt;div class="field__item"&gt;Fermata&lt;/div&gt;
+              &lt;div class="field__item"&gt;Editorial&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
@@ -143,445 +138,95 @@ Programação: &lt;a href="http://www.femusc.com.br"&gt;www.femusc.com.br&lt;/a&
               &lt;div class="field__item"&gt;Sim&lt;/div&gt;
           &lt;/div&gt;
 </description>
-  <pubDate>Fri, 01 Jan 2027 05:01:55 +0000</pubDate>
-    <dc:creator>Luciana Medeiros</dc:creator>
-    <guid isPermaLink="false">285282 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Capa Rev Digital 0127</title>
-  <link>http://concerto.com.br/node/285281</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Capa Rev Digital 0127&lt;/span&gt;
-
-  &lt;div class="field field--name-field-imagem-card field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/2026-12/0127_capa_revdig.jpg" width="380" height="490" alt="Capa 0127" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 28/12/2026 - 18:56&lt;/span&gt;
-
-  &lt;div class="field field--name-field-link-card field--type-string field--label-above"&gt;
-    &lt;div class="field__label"&gt;Link&lt;/div&gt;
-              &lt;div class="field__item"&gt;https://concerto.com.br/system/files/revistas/CardFlipbook-janfev27.pdf&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-posicao-card field--type-string field--label-above"&gt;
-    &lt;div class="field__label"&gt;Posição&lt;/div&gt;
-              &lt;div class="field__item"&gt;1&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-visualizacoes-publicidade field--type-integer field--label-above"&gt;
-    &lt;div class="field__label"&gt;Visualizações&lt;/div&gt;
-              &lt;div class="field__item"&gt;1&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-controle-banner field--type-list-string field--label-above"&gt;
-    &lt;div class="field__label"&gt;Controle Banner&lt;/div&gt;
-              &lt;div class="field__item"&gt;Nenhuma Opção&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-flag-publicidade field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Não exibir flag de Publicidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 28 Dec 2026 18:56:34 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285281 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Fórum Brasileiro de Ópera e Música de Concerto questiona ausência do setor na posse de Lula</title>
-  <link>http://concerto.com.br/noticias/politica-cultural/forum-brasileiro-de-opera-e-musica-de-concerto-questiona-ausencia-do</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Fórum Brasileiro de Ópera e Música de Concerto questiona ausência do setor na posse de Lula&lt;/span&gt;
-
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;O Fórum Brasileiro de Ópera e Música de Concerto divulgou uma carta aberta à primeira-dama Janja Lula da Silva, coordenadora da cerimônia de posse presidencial, manifestando preocupação com a ausência dessas linguagens artísticas na programação cultural do evento. &lt;/p&gt;
-&lt;p&gt;“Recebemos com pesar a ausência da música de concerto e da ópera na programação da posse, momento de celebração democrática para o qual nossa classe também contribuiu ativamente, nas ruas e nos palcos”, diz o documento.&lt;/p&gt;
-&lt;p&gt;“Cientes da sensibilidade de Vossa Excelência para com a pluralidade cultural brasileira, colocamo-nos à disposição para sugerir participações artísticas nas festividades oficiais.”&lt;/p&gt;
-&lt;p&gt;Ainda segundo o documento, “essa inclusão enviaria uma importante mensagem de reconhecimento e apoio à nossa área enquanto política pública”.&lt;/p&gt;
-&lt;p&gt;A festa da posse ocorre no dia 5 de janeiro e vai contar com a participação de artistas como Ney Matogrosso, Alceu Valença, Pabllo Vittar, Seu Jorge, Nando Reis, Marina Lima, Zeca Baleiro, BaianaSystem, Baco Exu do Blues, Plebe Rude, Tati Quebra Barraco e a ministra da Cultura, Margareth Menezes. O festival terá ainda atrações internacionais, como Roger Waters, Tom Morello e Manu Chao.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Leia a íntegra da carta aberta divulgada pelo Fórum Brasileiro de Ópera e Música de Concerto:&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;"Prezada Senhora,&lt;/p&gt;
-&lt;p&gt;Cumprimentando-a cordialmente, o Fórum Brasileiro de Ópera e Música de Concerto–  articulação nacional de artistas, técnicos, gestores, orquestras, teatros e instituições de ensino musical – dirige-se respeitosamente a Vossa Excelência acerca da programação artística da posse presidencial.&lt;/p&gt;
-&lt;p&gt;O Brasil é reconhecido mundialmente por sua diversidade sonora, do samba à ópera, da música popular à de concerto. A pátria de Carlos Gomes, Villa-Lobos, Chiquinha Gonzaga, Guiomar Novaes, dentre tantos artistas brasileiros da área com reconhecimento no exterior, possui um patrimônio sustentado por milhares de trabalhadores da cultura que movimentam a economia criativa e promovem inclusão social no país.&lt;/p&gt;
-&lt;p&gt;Por isso, recebemos com pesar a ausência da música de concerto e da ópera na programação da posse, momento de celebração democrática para o qual nossa classe também contribuiu ativamente, nas ruas e nos palcos. A própria capital federal dispõe da histórica Orquestra Sinfônica do Teatro Nacional Claudio Santoro — vinculada a um teatro cuja revitalização é anseio histórico do setor – como representante natural dessa expressão artística.&lt;/p&gt;
-&lt;p&gt;Cientes da sensibilidade de Vossa Excelência para com a pluralidade cultural brasileira, colocamo-nos à disposição para sugerir participações artísticas nas festividades oficiais.&lt;/p&gt;
-&lt;p&gt;Essa inclusão enviaria uma importante mensagem de reconhecimento e apoio à nossa área enquanto política pública.&lt;/p&gt;
-&lt;p&gt;Renovando nossos votos de pleno êxito, despedimo-nos com elevada estima e consideração.&lt;/p&gt;
-&lt;p&gt;Atenciosamente,&lt;/p&gt;
-&lt;p&gt;Fórum Brasileiro de Ópera e Música de Concerto (FB-OMC)"&lt;/p&gt;
-&lt;p&gt;&lt;img alt="FORUM" data-entity-type="file" data-entity-uuid="caa83e14-102d-48c8-bcc7-c20f50bd5a9d" src="http://concerto.com.br/sites/default/files/inline-images/forum_0.jpg" /&gt;&lt;/p&gt;
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 28/12/2026 - 12:12&lt;/span&gt;
-
-  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/forum.jpg" width="838" height="572" alt="Fórum Brasileiro de Ópera e Música de Concerto" title="Fórum Brasileiro de Ópera e Música de Concerto" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/politica-cultural" hreflang="pt-br"&gt;Política Cultural&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
-    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
-    &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUyNzYiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjE5IiwiZGlzbGlrZXMiOiIwIn0%3D?token=B1LKEDozpZGeAzeGOCYhOeDdoOzZ0oZOsYr6rSqaTTA?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
-    &lt;/div&gt;
-
-          &lt;span id="like" class="spanLike"&gt;19&lt;/span&gt;
-    &lt;/div&gt;
-
-&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 28 Dec 2026 12:12:03 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285276 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Valdilice de Carvalho (1941-2026)</title>
-  <link>http://concerto.com.br/noticias/musica-classica/valdilice-de-carvalho-1941-2026</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Valdilice de Carvalho (1941-2026)&lt;/span&gt;
-
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Grande intérprete da música brasileira, a pianista Valdilice de Carvalho morreu no dia 13 de dezembro. Sua trajetória foi marcada pela pesquisa e interpretação, com a estreia de dezenas de obras e o resgate de autores do século XIX.  &lt;/p&gt;
-&lt;p&gt;Valdilice começou seus estudos com Margarida Viserta e diplomou-se pelo Conservatório Musical Carlos Gomes, de São Paulo, na classe de Sarah Lima. Aperfeiçoou-se mais tarde com Helena Plaut, uma das principais assistentes de Magda Tagliaferro – há o registro em vídeo de uma aula pública em que Valdilice é orientada pela própria Magda Tagliaferro, disponibilizada pelo Instituto Piano Brasileiro (veja &lt;u&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=igyuxVzkhbE&amp;feature=youtu.be" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;aqui&lt;/span&gt;&lt;/a&gt;&lt;/strong&gt;&lt;/u&gt;).&lt;/p&gt;
-&lt;p&gt;Em seguida, a pianista partiu para a Europa, para estudos em Santiago de Compostela (Espanha), Saint Preux (Suíça), Salzburgo (Áustria) e na Holanda, no Conservatório Real de Haia. Também teve aulas com Bruno Seidlhofer, Werner Genuit, Jacques Klein, Gilberto Tinetti, Homero de Magalhães e Francisco Mignone.&lt;/p&gt;
-&lt;p&gt;Ao longo da carreira, ela gravou diversos discos, com foco na música brasileira. Nos anos 1990, por exemplo, reuniu obras dos irmãos Luiz e Alexandre Levy. E viriam mais tarde registros de compositores como Barrozo Netto, Villa-Lobos, Lorenzo Fernandez, Mignone, Fructuoso Vianna, Radamés Gnattali, Camargo Guarnieri, Osvaldo Lacerda, Almeida Prado, Marlos Nobre, Emília de Benedictis, Clarisse Leite, Dinah Menezes e Najla Jabor.&lt;/p&gt;
-&lt;p&gt;A pesquisa e a interpretação da obra de compositoras foi, por sinal, um dos focos de sua trajetória. Seu terceiro disco, &lt;em&gt;Paisagens brasileiras&lt;/em&gt;, por exemplo, trazia obras de Clarisse Leite, Sandra Abrão, Maria Apparecida Côrtes Macedo, Norzinha Pierri Martins e Najla Jabor. Já no disco &lt;em&gt;Viagem&lt;/em&gt;, reuniu a obra de autores brasileiros com a de compositores, cubanos, espanhóis e portugueses.&lt;/p&gt;
-&lt;p&gt;Gravou também um álbum inteiramente dedicado à obra de Sérgio de Vasconcellos-Corrêa, de quem estreou peças como o &lt;em&gt;Concertinho para piano&lt;/em&gt;, em 2024, com a Orquestra Sinfônica da UFRJ. E participou da gravação da integral da obra para piano de Osvaldo Lacerda. Em duos, formou parcerias musicais com artistas como o tenor Tomasino Castelli, o violonista Marcelo Fernandes e  a violinista Cristiane de León.&lt;/p&gt;
-&lt;figure role="group" class="caption caption-img"&gt;
-&lt;img alt="A pianista Valdilice de Carvalho [Acervo Pessoal]" data-entity-type="file" data-entity-uuid="e8693aa7-daf7-4c26-8773-4d5f8ffd0bdb" src="http://concerto.com.br/sites/default/files/inline-images/w-Valdilice.jpg" /&gt;
-&lt;figcaption&gt;A pianista Valdilice de Carvalho [Acervo Pessoal]&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;seg, 28/12/2026 - 11:09&lt;/span&gt;
-
-  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-Valdilice.jpg" width="900" height="573" alt="A pianista Valdilice de Carvalho [Acervo Pessoal]" title="A pianista Valdilice de Carvalho [Acervo Pessoal]" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
-    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
-    &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUyNzUiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjIxIiwiZGlzbGlrZXMiOiIwIn0%3D?token=SBSbIpl-iNN_pZ0Nhaf61N3QzyZJrMjCKK3nEJIY_Ts?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
-    &lt;/div&gt;
-
-          &lt;span id="like" class="spanLike"&gt;21&lt;/span&gt;
-    &lt;/div&gt;
-
-&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Mon, 28 Dec 2026 11:09:24 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285275 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Teatro de Vermelhos tem programação especial de final de ano</title>
-  <link>http://concerto.com.br/noticias/musica-classica/teatro-de-vermelhos-tem-programacao-especial-de-final-de-ano</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Teatro de Vermelhos tem programação especial de final de ano&lt;/span&gt;
-
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;A Orquestra Sinfônica de Vermelhos apresenta, no dia 30 de dezembro, às 19h30, no Teatro de Vermelhos, em Ilhabela, um concerto especial dedicado às trilhas sonoras que marcaram a história do cinema. A regência será do maestro Roberto Minczuk e o espetáculo tem a participação do cantor Seu Jorge, integra a programação dos Concertos de Ano Novo 2026.&lt;/p&gt;
-&lt;p&gt;O espetáculo Tributo ao Cinema terá um componente audiovisual, com o diálogo entre a iluminação indireta, as projeções e a presença da Mata Atlântica no entorno do palco.&lt;/p&gt;
-&lt;p&gt;O repertório tem dois enfoques. O primeira reúne trilhas originalmente compostas para o cinema e obras do repertório sinfônico que ganharam novos significados nas telas, como a introdução de &lt;em&gt;Assim Falou Zaratustra&lt;/em&gt;, de Richard Strauss, usada em &lt;em&gt;2001 – Uma odisseia no espaço&lt;/em&gt;, ou o &lt;em&gt;Adagietto&lt;/em&gt; da Sinfonia nº 5 de Mahler, associada ao filme Morte em Veneza.&lt;/p&gt;
-&lt;p&gt;O segundo enfoque está em trilhas escritas especialmente para filmes como A lista de Schindler, O poderoso chefão, Três homens em conflito e Guerra nas estrelas.&lt;/p&gt;
-&lt;p&gt;A programação de Ano-Novo em Vermelhos tem ainda duas outras apresentações na Sala do Porão. No domingo, dia 27, a cantora Flor interpreta música brasileira e, no dia 28, o Paulo Bellinati Trio, formado por Paulo Bellinati, Swami Jr. e Daniel Murray, faz show em homenagem a Garoto.&lt;/p&gt;
-&lt;p&gt;Veja &lt;u&gt;&lt;a href="https://concerto.com.br/resultado-da-busca?keys=VERMELHOS" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;mais detalhes &lt;/span&gt;&lt;/a&gt;&lt;/u&gt;no Roteiro do Site CONCERTO&lt;/p&gt;
-&lt;figure role="group" class="caption caption-img"&gt;
-&lt;img alt="Teatro de Vermelhos (Ilhabela) [Divulgação]" data-entity-type="file" data-entity-uuid="19258ab9-e42f-4c09-9935-5eb4352b6053" src="http://concerto.com.br/sites/default/files/inline-images/w-vermelhos_1.jpg" /&gt;
-&lt;figcaption&gt;Teatro de Vermelhos (Ilhabela) [Divulgação]&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sab, 26/12/2026 - 12:26&lt;/span&gt;
-
-  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-vermelhos_1.jpg" width="800" height="534" alt="Teatro de Vermelhos (Ilhabela) [Divulgação]" title="Teatro de Vermelhos (Ilhabela) [Divulgação]" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
-    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
-    &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUyNzMiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjUwIiwiZGlzbGlrZXMiOiIwIn0%3D?token=ZJN0JDHAtWulXAMag8bWrzbQyc8Ap1vtVQUUFhLjZnk?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
-    &lt;/div&gt;
-
-          &lt;span id="like" class="spanLike"&gt;50&lt;/span&gt;
-    &lt;/div&gt;
-
-&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Sat, 26 Dec 2026 12:26:24 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285273 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Boas Festas e um Feliz Ano Novo</title>
-  <link>http://concerto.com.br/noticias/boas-festas-e-um-feliz-ano-novo-1</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Boas Festas e um Feliz Ano Novo&lt;/span&gt;
-
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;A Revista CONCERTO deseja Boas Festas e um Feliz Ano Novo, repleto de paz e música!&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Assista abaixo ao vídeo com o conjunto vocal VOCES8 cantando “Es ist ein Ros entsprungen”, tradicional canção natalina alemã do final do século XVI, cujo arranjo mais conhecido foi composto por Michael Praetorius em 1609.&lt;/p&gt;
-&lt;div class="video-embed-field-provider-youtube video-embed-field-responsive-video"&gt;
-&lt;iframe width="854" height="480" frameborder="0" allowfullscreen="allowfullscreen" src="https://www.youtube.com/embed/7RjAXOcTebI?autoplay=1&amp;start=0&amp;rel=0"&gt;&lt;/iframe&gt;&lt;/div&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt;&lt;img alt="Natal 2026" data-entity-type="file" data-entity-uuid="9d14ad59-4d1a-42d1-9aa1-4831a2a348bc" src="http://concerto.com.br/sites/default/files/inline-images/w-NATAL_2026.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qui, 24/12/2026 - 11:00&lt;/span&gt;
-
-  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-NATAL_2026.jpg" width="900" height="600" alt="Natal 2026" title="Natal 2026" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Tags&lt;/div&gt;
-          &lt;div class="field__items"&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/2201" hreflang="pt-br"&gt;Natal&lt;/a&gt;&lt;/div&gt;
-              &lt;/div&gt;
-      &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-news field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-curtir-news field--type-like-dislike field--label-above"&gt;
-    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
-    &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUyNjkiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6IjgwIiwiZGlzbGlrZXMiOiIwIn0%3D?token=xcVz9SrW3JH1iR2vlsx31sX2QQHv7Nm2Zvuh3khT_88?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
-    &lt;/div&gt;
-
-          &lt;span id="like" class="spanLike"&gt;80&lt;/span&gt;
-    &lt;/div&gt;
-
-&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Thu, 24 Dec 2026 11:00:24 +0000</pubDate>
-    <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285269 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Sesc 80 anos: presente amargo</title>
-  <link>http://concerto.com.br/textos/opiniao/sesc-80-anos-presente-amargo</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Sesc 80 anos: presente amargo&lt;/span&gt;
-
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;strong&gt;Em “comemoração” aos seus oitentas anos, o Sesc acaba de ganhar um presente amargo: uma medida que poderá retirar quase R$ 600 milhões dos recursos destinados a ele e ao Senac em 2027; é lamentável constatar que ainda precisamos defender aquilo que o Brasil tem de melhor&lt;/strong&gt;&lt;/p&gt;
-&lt;!--ScriptorEndFragment--&gt;
-&lt;p&gt;No último dia 15 de dezembro, o Congresso Nacional, durante a negociação do pacote de ajuste fiscal do governo federal, ampliou a retenção dos recursos destinados ao Sistema S (formado por Sesc, Senac, Sesi, Senai, Sebrae e outras entidades não governamentais), para assim reforçar o caixa e contribuir para o equilíbrio das contas públicas. A taxa foi de 3,5% para 7% – simplesmente o dobro! Com a lei, os nobres congressistas evitaram cortar muito das perversas emendas parlamentares, talvez a principal distorção do sistema legislativo brasileiro.&lt;/p&gt;
-&lt;p&gt;A medida é um acinte à sociedade brasileira! Segundo o texto publicado no dia 18 de dezembro no portal do Sesc (&lt;u&gt;&lt;a href="https://www.sesc.com.br/institucional/sesc-e-senac-devem-perder-r-589-milhoes-e-reduzir-servicos-em-664-unidades-no-pais/" target="_blank"&gt;&lt;span style="color:#7f0000;"&gt;clique aqui&lt;/span&gt;&lt;/a&gt;&lt;/u&gt;), a mudança provocará uma redução estimada de R$ 589 milhões nos recursos disponíveis para o Sesc e o Senac em 2027. O levantamento apresenta as seguintes projeções: 664 unidades com redução dos serviços oferecidos; 8 unidades com possibilidade de fechamento; suspensão de inauguração prevista de 20 novas unidades. Sesc e Senac estimam uma redução de R$ 263,8 milhões dos recursos destinados aos programas de gratuidade, voltados principalmente à população de baixa renda.&lt;/p&gt;
-&lt;p&gt;Com os cortes na área cultural, o Sesc aponta que 4,7 mil atividades deixarão de ser realizadas, deixando 2,51 milhões de pessoas sem o acesso à sua programação. Com a previsão de que 7,9 mil contratações artísticas deixarão de ser realizadas, a diminuição dos recursos também terá efeitos sobre a cadeia produtiva da cultura, afetando todo o ecossistema da economia criativa. As perdas são igualmente preocupantes na educação, na saúde, na assistência social e no lazer. &lt;/p&gt;
-&lt;p&gt;Criado em 1946, o Sesc, Serviço Social do Comércio, é uma das mais bem-sucedidas políticas públicas para a promoção social e cultural da história do Brasil. Organização privada sem fins lucrativos, mantida sobretudo por contribuições obrigatórias do empresariado do comércio, o Sesc presta serviços de interesse público e é fiscalizado pelos órgãos de controle do Estado. Ao longo de oito décadas, o Sesc construiu uma impressionante rede de equipamentos culturais, educacionais, esportivos, de saúde e assistência social, oferecendo à população serviços de qualidade, gratuitos ou a preços acessíveis.  Particularmente na cultura, o Sesc desempenha um papel importantíssimo na democratização do acesso à música, ao teatro, à dança e às artes visuais, oferecendo programação de alto nível e oportunidades de trabalho a milhares de artistas. &lt;/p&gt;
-&lt;p&gt;O Sesc é um modelo institucional paradigmático de reconhecido sucesso, que combina atendimento público, gestão privada, financiamento estável e mecanismos de fiscalização pelo poder público. É uma dessas experiências brasileiras que deveriam nos encher de orgulho! Enfim uma parceria público-privada que deu certo!&lt;/p&gt;
-&lt;p&gt;Mas não. &lt;/p&gt;
-&lt;p&gt;Talvez até por seu impacto social, o Sesc e o Sistema S sempre entram na mira da política nacional. Ou ele é ameaçado pela direita, que implica com taxas e impostos – e não entende que esse recurso tem destinação certa, repercussão comprovada e prestação de contas exemplar; ou ele é ameaçado pela esquerda, que acha que os recursos públicos estão sendo “privatizados” – e que não quer ver que o serviço é de inequívoco interesse público e que a gestão privada é uma das razões de sua eficiência.&lt;/p&gt;
-&lt;p&gt;O Sesc, em seus 80 anos de serviços prestados, não merece esse presente. &lt;/p&gt;
-&lt;p&gt;Mas ainda é possível evitar o retrocesso. Logo após a sanção da nefasta lei dos 7%, o deputado Mendonça Filho (PL-PE) apresentou o Projeto de Lei nº 6.375/2026, que propõe restabelecer a retenção de 3,5%. &lt;/p&gt;
-&lt;p&gt;Não é aceitável que, em nome do ajuste fiscal, se comprometa o funcionamento de um modelo exemplar de promoção social brasileiro, o Sistema S, que há oitenta anos oferece educação, cultura, lazer, saúde e assistência social a milhões de brasileiros. Vamos pressionar o Congresso Nacional!&lt;/p&gt;
-&lt;p&gt;Em 2008, portanto há 18 anos, colaborei com um texto para o livro “Ópera à brasileira”, organizado por João Luiz Sampaio. Coube a mim escrever um ensaio sobre financiamento, políticas culturais e instituições públicas e produzi um ensaio com uma defesa apaixonada pelo então relativamente novo modelo de gestão por meio de organizações sociais (OSs). Se hoje algumas passagens lá soam um tanto otimistas – pois é, a realidade sempre se impõe e é um pouco mais complicada do que o desejado – no fundo sigo convicto da premissa básica: há áreas em que o melhor atendimento ao interesse público é aquele realizado por organizações da sociedade civil sem fins lucrativos, financiadas e fiscalizadas pelo Estado. O texto chamava a atenção para dois fundamentos do modelo de OS: financiamento seguro e autonomia de gestão (é só ver o que se passa no Theatro Municipal de São Paulo para reconhecer que a questão segue atualíssima).&lt;/p&gt;
-&lt;p&gt;Na época, como exemplo, citei o Sesc, em texto que reproduzo abaixo:&lt;/p&gt;
-&lt;p&gt;“[...] Não quero deixar de mencionar uma instituição brasileira elogiada no mundo por sua eficácia e qualidade. Trata-se do Sesc, Serviço Social do Comércio, entidade de direito privado criada pelo setor comercial e de serviços, que existe há 60 anos e que, apenas em São Paulo, possui mais de 30 unidades. O Sesc estabeleceu um paradigma no cumprimento de sua missão pública e serve de ótimo exemplo, também, como instituição bem-sucedida que funciona sob as duas condições fundamentais tratadas acima: financiamento garantido e autonomia de gestão. [...] Aqueles otimistas (ou ingênuos), que julgam que a história e atuação do Sesc são um patrimônio inviolável do Brasil que deu certo – atenção! O Sesc é constantemente ameaçado por ideias que se pretendem “renovadoras” e contestado em sua transparência e ação pública. As críticas ignoram os controles aos quais a entidade responde, com prestação de contas a diversos órgãos de fiscalização (controladoria geral, tribunal de contas e outros). Também aqui é preciso ficar vigilante, sob risco de retrocesso a modelos antiquados, centralizadores e estatizantes que ferem o interesse público”. &lt;/p&gt;
-&lt;p&gt;Dezoito anos depois, é lamentável constatar que ainda precisamos defender aquilo que o Brasil tem de melhor. Vida longa ao Sesc!&lt;/p&gt;
-&lt;figure role="group" class="caption caption-img"&gt;
-&lt;img alt="Ilustração gerada por IA" data-entity-type="file" data-entity-uuid="4ce47f3c-7aa7-4370-bb2f-f6e2f26ef203" src="http://concerto.com.br/sites/default/files/inline-images/w-Sesc_IA.jpg" /&gt;
-&lt;figcaption&gt;Imagem gerada por IA&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/user/15347" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Nelson Rubens Kunze&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;qua, 23/12/2026 - 14:56&lt;/span&gt;
-
-  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-Sesc_IA.jpg" width="900" height="600" alt="Imagem gerada por IA" title="Imagem gerada por IA" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/opiniao" hreflang="pt-br"&gt;Opinião&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Tags&lt;/div&gt;
-          &lt;div class="field__items"&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1809" hreflang="pt-br"&gt;SESC&lt;/a&gt;&lt;/div&gt;
-              &lt;/div&gt;
-      &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-&lt;section class="field field--name-comment-node-concerto-texts field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
-
-  
-&lt;/section&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-curtir-texts field--type-like-dislike field--label-above"&gt;
-    &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
-    &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyODUyNjciLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX3RleHRzIiwibGlrZXMiOiI5MyIsImRpc2xpa2VzIjoiMCJ9?token=qP_ckTbbJ_MbshHsrNoPxNn8H4jP1bdc3DMWHJL-S8k?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
-    &lt;/div&gt;
-
-          &lt;span id="like" class="spanLike"&gt;93&lt;/span&gt;
-    &lt;/div&gt;
-
-&lt;div id="like_dislike_status"&gt;&lt;/div&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Wed, 23 Dec 2026 14:56:46 +0000</pubDate>
+  <pubDate>Fri, 01 Jan 2027 23:33:32 +0000</pubDate>
     <dc:creator>Nelson Rubens Kunze</dc:creator>
-    <guid isPermaLink="false">285267 at http://concerto.com.br</guid>
-    <comments>http://concerto.com.br/textos/opiniao/sesc-80-anos-presente-amargo#comments</comments>
+    <guid isPermaLink="false">285310 at http://concerto.com.br</guid>
     </item>
 <item>
-  <title>Ópera do Sertão</title>
-  <link>http://concerto.com.br/roteiros/opera-do-sertao-0</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Ópera do Sertão&lt;/span&gt;
-&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;ter, 22/12/2026 - 20:30&lt;/span&gt;
+  <title>Notícias do mundo musical</title>
+  <link>http://concerto.com.br/node/285309</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Notícias do mundo musical&lt;/span&gt;
 
-  &lt;div class="field field--name-field-description field--type-string-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Descrição&lt;/div&gt;
-              &lt;div class="field__item"&gt;Thiago Arancam - tenor e idealização. Rodrigo Soalheiro - dramaturgia. José Mauro Brant - direção de concepção cênica. Rafael Waisman - direção musical e arranjos. Larissa Lopes - direção geral. Participação: Corpo de baile. Programa: canções Disparada, Menino da porteira, Asa branca, Romaria, Tocando em frente, Evidências e Luar do sertão, entre outras. Jeferson Rocha - produção executiva. Grand’Arte Produções / LOPALCO Soluções / Produzzi - produção.&lt;br /&gt;
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p data-pm-slice="0 0 []"&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Sonia Rubinsky é eleita para a Academia Brasileira de Música&lt;/strong&gt; &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;A pianista Sonia Rubinsky foi eleita para a cadeira nº 23 da Academia Brasileira de Música, anteriormente ocupada por Laís de Souza Brasil. A cadeira tem como patrono Leopoldo Miguez e como fundador Camargo Guarnieri. Entre os principais trabalhos da pianista está a gravação da obra integral para piano solo de Villa-Lobos, reunida em oito CDs. Atualmente, Rubinsky grava os cinco &lt;em&gt;Concertos para piano e orquestra&lt;/em&gt; do compositor com a Osesp, sob regência de Roberto Minczuk, pelo selo Naxos. Também participa da revisão e edição das partituras, em parceria com o Centro de Documentação Musical da Osesp e Manoel Corrêa do Lago. &lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Carlos Moreno conquista Prêmio Ibermúsicas de Composição 2026&lt;/strong&gt; &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;O maestro e compositor brasileiro Carlos Moreno foi um dos vencedores do Prêmio Ibermúsicas de Composição de Obra para Orquestra Sinfônica 2026. Seu poema sinfônico &lt;em&gt;Sal – de los mares, de las lágrimas, de la tierra&lt;/em&gt; representará o Brasil em apresentações de orquestras de Cuba e da Venezuela. Voltado ao fomento da criação sinfônica ibero-americana, o prêmio concede US$ 2.500 a cada vencedor e promove a circulação internacional das obras. Regente, violinista e educador, Moreno tem-se dedicado cada vez mais à composição, com mais de 80 obras publicadas, incluindo a ópera &lt;em&gt;A chave&lt;/em&gt;. Com mais de 80 obras publicadas, lançou no ano passado o álbum &lt;em&gt;A música instrumental de Carlos Moreno&lt;/em&gt;. &lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Orquestra Ouro Preto lança &lt;/strong&gt;&lt;em&gt;&lt;strong&gt;Hilda Furacão, a ópera&lt;/strong&gt;&lt;/em&gt;&lt;strong&gt;, em streaming&lt;/strong&gt; &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;A Orquestra Ouro Preto lançou, em 11 de dezembro, o álbum &lt;em&gt;Hilda Furacão, a ópera&lt;/em&gt;, com distribuição internacional do selo Naxos. Com música e libreto de Tim Rescala, a obra é baseada no romance de Roberto Drummond e tem regência de Rodrigo Toffolo. É a segunda ópera gravada pelo grupo, após &lt;em&gt;Auto da Compadecida, a ópera&lt;/em&gt; (2024), e chega ao streaming depois de temporadas com ingressos esgotados. O elenco reúne Carla Rizzi, Jabez Lima, Fernando Portari, Marília Vargas, Marcelo Coutinho e Johnny França, além de Bianca Manicongo (Bixarte), e um coro de 24 vozes. &lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Diretor-editor da Revista CONCERTO recebe Prêmio Alumni USP 2026&lt;/strong&gt; &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;O diretor-editor da Revista CONCERTO, Nelson Rubens Kunze, recebeu o Prêmio Alumni USP 2026, na categoria “Contribuições em Arte e Cultura”, pelo trabalho desenvolvido no setor cultural ao longo de quatro décadas. Formado em engenharia civil pela Escola Politécnica da USP em 1981, estudou também flauta transversal e composição. Entre 1984 e 1987, realizou estudos de extensão em música e comunicações em Berlim, na Alemanha. Em 1995, foi um dos fundadores da Revista CONCERTO, da qual é diretor-editor desde então. Com 344 edições, a revista é provavelmente a mais longeva publicação cultural da história do Brasil. &lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Brasileiro Felipe Lara ganha o Grawemeyer Award  &lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Lara é o primeiro compositor sul-americano a receber o prêmio, um dos mais importantes do mundo, no valorde USD 100 mil; cerimônia de premiação será em abril&lt;/strong&gt; &lt;/p&gt;
+&lt;p&gt;O compositor brasileiro Felipe Lara foi anunciado como vencedor do Grawemeyer Award de Composição Musical de 2027, um dos mais importantes prêmios internacionais dedicados à criação musical. Ele é o primeiro sul-americano a receber a distinção, concedida por sua obra &lt;em&gt;Concerto duplo&lt;/em&gt;, escrita para a flautista Claire Chase e a cantora e contrabaixista Esperanza Spalding. &lt;/p&gt;
+&lt;p&gt;Entre os vencedores de edições anteriores estão compositores como Pierre Boulez, György Ligeti, Witold Lutosławski, Krzysztof Penderecki, Kaija Saariaho, György Kurtág e Thomas Adès. &lt;/p&gt;
+&lt;p&gt;“É com grande entusiasmo e humildade que anuncio ter recebido o prêmio”, escreveu Lara em suas redes sociais, agradecendo às solistas, à maestrina Susanna Mälkki e às filarmônicas de Helsinque e Los Angeles. &lt;/p&gt;
+&lt;p&gt;O &lt;em&gt;Concerto duplo&lt;/em&gt; já havia sido finalista do Prêmio Pulitzer de Música em 2024. Na ocasião, o crítico Irineu Franco Perpetuo destacou, no Site CONCERTO, “a originalidade da escrita orquestral”, com a divisão da orquestra em dois grupos afinados com um quarto de tom de diferença. &lt;/p&gt;
+&lt;p&gt;Em entrevista à CONCERTO, em 2019, Lara explicou que buscava reinterpretar o gênero do concerto duplo, fundindo os timbres das solistas e explorando relações entre improvisação, música popular, jazz, rock e música de concerto. &lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Felipe Lara (divulgação)" data-entity-type="file" data-entity-uuid="a36a1f24-9e6e-4559-bfb0-9b06a6323d0d" src="http://concerto.com.br/sites/default/files/inline-images/w-FelipeLara_div.jpg" /&gt;
+&lt;figcaption&gt;Felipe Lara (divulgação)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Concurso Maria Callas anuncia 25ª edição para março de 2027&lt;/strong&gt; &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;O Festival Callas – Concurso Brasileiro de Canto Maria Callas realizará sua 25ª edição entre os dias 7 e 15 de março de 2027. A programação terá início em São Paulo, no Teatro Sérgio Cardoso, e seguirá para Jacareí antes de retornar à capital paulista para o concerto de premiação. Todas as atividades serão gratuitas. &lt;/p&gt;
+&lt;p&gt;A edição de 2027 coincide com os cinquenta anos da morte da soprano Maria Callas (1923-1977), homenageada pela competição criada em 1993 pelo tenor Paulo Abrão Esper e pela pianista Cidinha Rasetti. Segundo a organização, o concurso recebeu mais de 177 inscrições provenientes de 14 países e de 13 estados brasileiros. &lt;/p&gt;
+&lt;p&gt;A abertura do festival está marcada para o dia 7 de março, no Teatro Sérgio Cardoso, que também recebe as semifinais nos dias 8 e 9. A final será realizada em 10 de março, na Sala Mário Lago, em Jacareí, onde acontece também o recital de premiação, no dia 12, no Teatro Suassuna. O encerramento será em 15 de março, com um concerto de premiação na Sala São Paulo. &lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Violinista Jhony Santos vence Prêmio Ernani de Almeida Machado&lt;/strong&gt; &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Importante premiação da música brasileira é destinada a bolsistas da Orquestra Jovem do Estado &lt;/strong&gt; &lt;/p&gt;
+&lt;p&gt;A Santa Marcelina Cultura anunciou os vencedores do Prêmio Ernani de Almeida Machado, conferido em parceria com o Instituto Machado Meyer. A cerimônia aconteceu no dia 6 de dezembro, antes do concerto da Orquestra Jovem do Estado (OJE), na Sala São Paulo, com a presença da secretária da Cultura Marília Marton, da diretora-presidente da Santa Marcelina Cultura, Irmã Rosane Ghedin, do diretor artístico-pedagógico Paulo Zuben e do maestro Cláudio Cruz, regente da OJE, entre outros convidados. &lt;/p&gt;
+&lt;p&gt;O Prêmio Ernani de Almeida Machado é uma das principais premiações brasileiras na área da música clássica e é destinado aos bolsistas da Orquestra Jovem do Estado, da Emesp Tom Jobim, gerida pela OS Santa Marcelina Cultura. &lt;/p&gt;
+&lt;p&gt;O vencedor do Prêmio Ernani de Almeida Machado de 2026, no valor de R$ 100 mil, foi o violinista Jhony Santos, que deverá usar o recurso para seguir com seus estudos em uma academia de música no exterior. &lt;/p&gt;
+&lt;p&gt;O Prêmio Maria Vischnia, no valor de R$ 32 mil, exclusivo para mulheres em uma ação afirmativa para promoção da equidade de gênero, foi conquistado pela flautista Ligia Malen. &lt;/p&gt;
+&lt;p&gt;Foram ainda premiados, com R$ 22 mil cada, a flautista Kamille Vervloet e os clarinetistas João Gabriel Braga, Mariana Brito e Rodrigo Almeida. &lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Vencedores do Prêmio Ernani de Almeida Machado (divulgação, Rob Borges)" data-entity-type="file" data-entity-uuid="8cfad7bc-15bb-4092-a1e7-49fa679be9ec" src="http://concerto.com.br/sites/default/files/inline-images/w-Premio_ErnaniMachado_2026_ROBS-BORGES.jpg" /&gt;
+&lt;figcaption&gt;Vencedores do Prêmio Ernani de Almeida Machado (divulgação, Rob Borges)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Flautista Júlia Abdalla conquista o primeiro lugar no Prelúdio&lt;/strong&gt; &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;A flautista Júlia Abdalla, de 18 anos, venceu a edição 2026 do programa Prelúdio, da TV Cultura. Como prêmio, ela vai receber uma bolsa para realizar estudos na Academia Franz Liszt, em Budapeste, oferecida pelo Consulado da Hungria. &lt;/p&gt;
+&lt;p&gt;Na final do programa, transmitida no domingo, dia 20, ela interpretou o primeiro movimento do &lt;em&gt;Concerto para flauta de bambu&lt;/em&gt;, de Ma Shui-long. &lt;/p&gt;
+&lt;p&gt;Aos 10 anos, Júlia já havia sido finalista da edição 2018 do Prelúdio. Ela tem formação na Emesp Tom Jobim e na Unesp, e é bolsista da Cultura Artística. Entre seus professores estão Cesar Villavicencio, Natália Chahin e Alfredo Zaine. Em seu currículo, ela tem prêmios em competições como a Open Recorder Days Amsterdam (Orda). &lt;/p&gt;
+&lt;p&gt;Júlia Abdalla foi também finalista do Prêmio CONCERTO 2026, na categoria Jovem Talento, e do Prêmio de Música Sala Cecília Meireles 2026, na categoria Artista Revelação. &lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="(Reprodução)" data-entity-type="file" data-entity-uuid="2139a838-09cb-4d3e-af90-198b87b32f7f" src="http://concerto.com.br/sites/default/files/inline-images/w-julia_abdalla_reproducao.jpg" /&gt;
+&lt;figcaption&gt;(Reprodução)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Revista CONCERTO e DCH da Filarmônica de Berlim renovam parceria&lt;/strong&gt; &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt; A parceria da Revista CONCERTO com o serviço de streaming da Filarmônica de Berlim foi renovada por mais um ano, até 31 de dezembro de 2027. Assim, leitores da Revista e do Site CONCERTO ganham 20% de desconto nos ingressos do Digital Concert Hall.  &lt;/p&gt;
+&lt;p&gt;Desde 2011, a Revista e o Site CONCERTO são divulgadores oficiais no Brasil do Digital Concert Hall, a sala de concertos da Filarmônica de Berlim na internet. No Digital Concert Hall é possível assistir – ao vivo e diretamente da Sala Philharmonie em Berlim – aos concertos da Filarmônica de Berlim. Além disso, assinantes do serviço têm acesso a um arquivo de centenas de vídeos com os maiores artistas do mundo.  &lt;/p&gt;
+&lt;p&gt;Para aproveitar o desconto, é necessário acessar o DCH a partir dos links do Site CONCERTO e inserir o código de desconto (voucher code) desta promoção, que é CON4DCH27. &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Confira a programação de janeiro e fevereiro&lt;/strong&gt; &lt;/p&gt;
+&lt;p&gt;A programação de janeiro e fevereiro do Digital Concert Hall da Filarmônica de Berlim tem seis programas distintos, com grandes maestros e solistas.  &lt;/p&gt;
+&lt;p&gt;Em janeiro, a pianista Yuja Wang toca Bartók, no dia 9, com regência de Jakub Hrusa; Kirill Petrenko rege, no dia 16, obras de de Dvorák, Bartók e Brahms; e François-Xavier Roth comanda a filarmônica no dia 23, em obras de Strauss, Berlioz e Boulanger, com a soprano Veronique Gens e o tenor Julien Behr como solistas. &lt;/p&gt;
+&lt;p&gt;Fevereiro começa, no dia 13, com Sakari Oramo regendo Dean, Britten e Sibelius, com a violinista Vilde Frang; no dia 20, Markus Poschner e o barítono Christian Gerhaher interpretam Mahler, Diepenbrock e Schubert; e, no dia 27, Lahav Shani e a pianista Martha Argerich fazem programa com Debussy, Prokofiev e Mussorgsky. &lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Filarmônica de Berlim na Sala Philharmonie (divulgação, Berlin Phil Media, Stefan Hoderath)" data-entity-type="file" data-entity-uuid="3985aebe-8cfc-4547-863d-495745f5561a" src="http://concerto.com.br/sites/default/files/inline-images/w-PH_Orchester_hoch_StefanHoderath.jpg" /&gt;
+&lt;figcaption&gt;Filarmônica de Berlim na Sala Philharmonie (divulgação, Berlin Phil Media, Stefan Hoderath)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt; &lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Assinaturas&lt;/strong&gt; &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Digital Concert Hall da Filarmônica de Berlim&lt;/strong&gt; &lt;br /&gt;
+Ingresso por 12 meses: 135,20 Euros com o desconto da parceria. &lt;/p&gt;
+&lt;p&gt;Conheça a programação e saiba mais &lt;a href="https://www.concerto.com.br/dch" target="_blank" title="link site"&gt;&lt;span style="color:#7f0000;"&gt;&lt;u&gt;&lt;strong&gt;aqui&lt;/strong&gt;&lt;/u&gt;&lt;/span&gt;&lt;/a&gt;.  &lt;/p&gt;
 &lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sex, 01/01/2027 - 19:12&lt;/span&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
           &lt;/div&gt;
 
-  &lt;div class="field field--name-field-date field--type-datetime field--label-above"&gt;
-    &lt;div class="field__label"&gt;Data&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;time datetime="2027-01-30T19:30:00Z" class="datetime"&gt;sab, 30/01/2027 - 19:30&lt;/time&gt;
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-FelipeLara_div.jpg" width="900" height="600" alt="" typeof="foaf:Image" /&gt;
+
 &lt;/div&gt;
           &lt;/div&gt;
 
@@ -590,45 +235,452 @@ Programação: &lt;a href="http://www.femusc.com.br"&gt;www.femusc.com.br&lt;/a&
               &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
           &lt;/div&gt;
 
-  &lt;div class="field field--name-field-city field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Cidade&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/taxonomy/term/1382" hreflang="pt-br"&gt;Rio de Janeiro, RJ&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-is-special field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Roteiro especial&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+  &lt;div class="field field--name-field-hat field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Chapéu&lt;/div&gt;
+              &lt;div class="field__item"&gt;Contraponto&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
     &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
               &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
           &lt;/div&gt;
-&lt;section class="field field--name-comment-node-roteiro field--type-comment field--label-hidden comment-wrapper"&gt;
-  
-  
 
-  
-&lt;/section&gt;
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Sim&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 01 Jan 2027 19:12:40 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285309 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>O que vem por aí em 2027</title>
+  <link>http://concerto.com.br/node/285308</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;O que vem por aí em 2027&lt;/span&gt;
 
-  &lt;div class="field field--name-field-place field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Local&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/cidade-das-artes" hreflang="und"&gt;Cidade das Artes Grande Sala (1238 lugares) e Teatro de Câmara (439 lugares)&lt;/a&gt;&lt;/div&gt;
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p data-pm-slice="0 0 []"&gt;&lt;strong&gt;Relembre as temporadas já divulgadas em edições anteriores da Revista CONCERTO: da Osesp, da Orquestra Filarmônica de Minas Gerais, do Teatro Cultura Artística, da Tucca, da Orquestra Sinfônica da USP e da Ocam&lt;/strong&gt; &lt;/p&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;ORQUESTRA SINFÔNICA DO ESTADO DE SÃO PAULO - OSESP&lt;/strong&gt; &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;A Orquestra Sinfônica do Estado de São Paulo dividiu sua temporada 2027 em nove festivais de três semanas cada inspirados em &lt;em&gt;Assim falou Zaratustra&lt;/em&gt;, de Friedrich Nietzsche. Entre os artistas convidados estão os pianistas Jan Lisiecki, Kirill Gerstein, Bertrand Chamayou e Nikolay Lugansky, os maestros Heinz Holliger, Alexander Liebreich, Pierre Bleuse, Vasily Petrenko e Oksana Lyniv, os violoncelistas Jean-Guihen Queyras e Alisa Weilerstein e o harpista Xavier de Maistre. &lt;/p&gt;
+&lt;p&gt;O primeiro festival tem como tema &lt;em&gt;Nascido do caos&lt;/em&gt;, em março, com &lt;em&gt;A criação&lt;/em&gt;, de Haydn, o&lt;em&gt; Concerto para piano nº 3&lt;/em&gt;, de Villa-Lobos, e &lt;em&gt;Sinfonia da Alvorada&lt;/em&gt;, de Tom Jobim. Em abril, o tema é &lt;em&gt;Ressurreições&lt;/em&gt;, com Heinz Holliger e o &lt;em&gt;Concerto para violino&lt;/em&gt;, de Schumann, com solos de Ilya Gringolts, além da estreia de &lt;em&gt;Alma&lt;/em&gt;, de Michelle Agnes. Em maio, é a vez do festival &lt;em&gt;Dançar com o mundo&lt;/em&gt;, com obras como o &lt;em&gt;Maracatu de Chico Rei&lt;/em&gt;, de Mignone. Veronika Eberle sola o &lt;em&gt;Concerto para violino, &lt;/em&gt;de Brahms, e Jan Lisiecki o &lt;em&gt;Concerto nº 9&lt;/em&gt;, de Mozart. &lt;em&gt;Triunfo&lt;/em&gt; é o tema de junho: Oksana Lyniv, Pacho Flores e Nikolai Lugansky estão entre os convidados e a &lt;em&gt;Sinfonia nº 7, Leningrado&lt;/em&gt;, de Shostakovich, é destaque.  &lt;/p&gt;
+&lt;p&gt;Em julho, o tema é &lt;em&gt;Torna-te quem és&lt;/em&gt; e terá a obra de &lt;em&gt;Laroyê&lt;/em&gt;, de Marcos Balter, encomenda da orquestra, &lt;em&gt;Uma vida de herói&lt;/em&gt;, de Strauss, a &lt;em&gt;Sinfonia&lt;/em&gt; de Missy Mazzoli e &lt;em&gt;Carmina burana&lt;/em&gt;, de Carl Orff. O festival seguinte, em agosto, é &lt;em&gt;Paz&lt;/em&gt;, com Alexander Liebreich regendo &lt;em&gt;In Terra pax&lt;/em&gt;, de Frank Martin. O festival de setembro&lt;em&gt;, Sim à vida, tem o &lt;/em&gt;balé completo &lt;em&gt;Daphnis et Chloé&lt;/em&gt;, de Ravel, o violoncelista Jean-Guihen Queyras no &lt;em&gt;Concerto &lt;/em&gt;de Elgar e Leonardo García-Alarcón regendo a &lt;em&gt;Paixão segundo São Mateus&lt;/em&gt;, de Bach.  &lt;/p&gt;
+&lt;p&gt;Em outubro, o tema é &lt;em&gt;Memória&lt;/em&gt;, com &lt;em&gt;Trenodia para as vítimas de Hiroshima&lt;/em&gt;, de Penderecki, e &lt;em&gt;A sereia&lt;/em&gt;, de Zemlinsky, a pianista romena Alexandra Dariescu em &lt;em&gt;Fantaisie variée&lt;/em&gt;, de Nadia Boulanger, e Pierre Bleuse com a &lt;em&gt;Sinfonia alpina&lt;/em&gt;, de Strauss. O encerramento do ano, em dezembro, se dá com o festival &lt;em&gt;O eterno retorno&lt;/em&gt;, que terá &lt;em&gt;Assim falou Zaratustra&lt;/em&gt;, de Richard Strauss, a &lt;em&gt;Sinfonia nº 8&lt;/em&gt;, de Mahler, e &lt;em&gt;O messias&lt;/em&gt;, de Händel. &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Informações e ingressos: &lt;a href="http://www.osesp.art.br"&gt;www.osesp.art.br&lt;/a&gt;&lt;/strong&gt; &lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Jan Lisiecki (divulgação)" data-entity-type="file" data-entity-uuid="76185316-89b9-4c5a-a8c1-b4adc5157c5a" src="http://concerto.com.br/sites/default/files/inline-images/w-JanLisiecki1.jpg" /&gt;
+&lt;figcaption&gt;Jan Lisiecki (divulgação)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;FILARMÔNICA DE MINAS GERAIS&lt;/strong&gt; &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;A obra de Beethoven está no centro da nova temporada da Orquestra Filarmônica de Minas Gerais. Ao longo de 2027, o grupo vai interpretar as nove sinfonias, os cinco concertos para piano, o &lt;em&gt;Concerto para violino&lt;/em&gt; e a ópera &lt;em&gt;Fidelio&lt;/em&gt;, em homenagem aos 200 anos de morte do compositor. Diversos maestros e solistas vão se revezar nas apresentações das obras. O maestro Fabio Mechetti vai comandar os músicos nas &lt;em&gt;Sinfonias nº 3, nº 6, nº 7&lt;/em&gt; e &lt;em&gt;nº 9&lt;/em&gt;. Já José Soares fica responsável pelas &lt;em&gt;Sinfonias nº 1, nº 4&lt;/em&gt; e &lt;em&gt;nº 5&lt;/em&gt;. E Michal Nesterowicz rege a &lt;em&gt;Sinfonia nº 2&lt;/em&gt;.  &lt;/p&gt;
+&lt;p&gt;Os concertos para piano terão como solistas os pianistas Benedetto Lupo (&lt;em&gt;nº 1&lt;/em&gt;), Cristian Budu (&lt;em&gt;nº 2&lt;/em&gt;), Arnaldo Cohen (&lt;em&gt;nº 3&lt;/em&gt;), Sergio Tiempo (&lt;em&gt;nº 4&lt;/em&gt;) e Kristina Miller (&lt;em&gt;nº 5&lt;/em&gt;). Pilar Policano será a solista no &lt;em&gt;Concerto para violino e orquestra&lt;/em&gt;.  Em &lt;em&gt;Fidelio&lt;/em&gt;, que encerra a temporada, o time de solistas é formado por Daniela Tabernig, Ewandro Stenzowski, Licio Bruno, Savio Sperandio, Raquel Paulin, Daniel Umbelino e Andrey Mira – em formato de concerto cênico, as apresentações terão direção de Ronaldo Zero com regência de Fabio Mechetti.   &lt;/p&gt;
+&lt;p&gt;A orquestra também vai apresentar obras como a &lt;em&gt;Sinfonia nº 1&lt;/em&gt;, de Mahler, a &lt;em&gt;Sexta&lt;/em&gt;, de Dvorák, a &lt;em&gt;Segunda sinfonia&lt;/em&gt; de Rachmaninov, o &lt;em&gt;Concerto tríplice&lt;/em&gt; do compositor brasileiro André Mehmari, os &lt;em&gt;Choros nº 9&lt;/em&gt;, de Villa-Lobos, a &lt;em&gt;Sinfonia em três movimentos&lt;/em&gt; de Stravinsky, o &lt;em&gt;Concerto para orquestra&lt;/em&gt; de Lutoslawski, a &lt;em&gt;Sinfonia nº 1&lt;/em&gt; de Shostakovich, o  &lt;em&gt;Choro para violoncelo e orquestra&lt;/em&gt; de Camargo Guarnieri e a &lt;em&gt;Sinfonia nº 8&lt;/em&gt;, de Niels Wilhelm Gade. A série Fora de Série terá como tema central a Filarmônica e suas histórias, em que cada um dos oito concertos focará em descrições musicais de valores humanos como o amor, a fé, a etnia e a história.  &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Informações e ingressos: &lt;a href="http://www.filarmonica.art.br"&gt;www.filarmonica.art.br&lt;/a&gt;&lt;/strong&gt; &lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;CULTURA ARTÍSTICA&lt;/strong&gt; &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;O Teatro Cultura Artística terá catorze atrações na sua série de concertos em 2027 – e abre o ano com a integral dos quartetos de cordas de Beethoven em concertos entre os dias 30 de março e 4 de abril, com o Quarteto Belcea. Outros grupos e artistas também vão interpretar obras do compositor ao longo da temporada. Igor Levit fará recitais dedicados às sonatas &lt;em&gt;A tempestade&lt;/em&gt;, &lt;em&gt;Appassionata&lt;/em&gt; e &lt;em&gt;Waldstein&lt;/em&gt;. Hélène Grimaud, por sua vez, vai unir em suas apresentações de novembro a &lt;em&gt;Sonata op. 111&lt;/em&gt; com a &lt;em&gt;Sonata D 960&lt;/em&gt;, de Schubert. Lang Lang, que se apresenta nos dias 20 e 22 de setembro, em concertos extra-assinatura, também incluiu o autor em seus recitais. E a Filarmônica de Dresden interpreta obras de Beethoven, Wagner e Mozart, com o violinista Guido Sant’Anna como solista.  &lt;/p&gt;
+&lt;p&gt;O Cultura Artística traz ao Brasil também o Hespèrion XXI, que virá a São Paulo acompanhado dos Solistas da Capela Real da Catalunha e do Ensemble Tembembe, sob regência de Jordi Savall; a Orquestra Revolucionária e Romântica, em concerto sob regência de Pablo Heras-Casado; a Academia Internacional Bach de Stuttgart, sob a direção de Hans-Christoph Rademann; a Academia de Câmara de Potsdam; a Amsterdam Sinfonietta; e a Orquestra Sinfônica de Lucerna retorna ao Brasil sob a batuta do maestro Michael Sanderling e com a violoncelista russa Anastasia Kobekina, que será a solista no &lt;em&gt;Concerto para violoncelo em dó maior&lt;/em&gt;, de Haydn. O canto também terá protagonismo, com recitais do baritenor Michael Spyres; da mezzo soprano russa Aigul Akhmetshina; e da soprano Lisette Oropesa com o pianista Ángel Rodríguez (29 de julho). A temporada inclui ainda recital da pianista francesa Lise de la Salle.  &lt;/p&gt;
+&lt;p&gt;A série de violão terá cinco atrações: Rémy Patel; Aniello Desiderio; Laura Lootens; Jason Vieaux; e o Duo Siqueira Lima. Na série de jazz se apresentam John Pizzarelli; Bill Charlap, o Branford Marsalis Quartet com Dianne Reeves e o Artemis Jazz, quinteto idealizado pela pianista Renee Rosnes. E a programação dos Concertos Matinais vai reunir artistas como Os Músicos de Capella, os pianistas Danieli Longo e Fabio Martino, a soprano Manuela Korossy, a pianista Erika Ribeiro e a violonista Gabriele Leite. &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Novas assinaturas até 8 de janeiro&lt;/strong&gt; &lt;br /&gt;
+&lt;strong&gt;Informações:  &lt;a href="http://www.culturaartistica.org.br"&gt;www.culturaartistica.org.br&lt;/a&gt;&lt;/strong&gt; &lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Quarteto Belcea (divulgação, Marco Borggreve)" data-entity-type="file" data-entity-uuid="2051a1b8-4261-4a51-8a64-ba846374b77a" src="http://concerto.com.br/sites/default/files/inline-images/w-belceaq_003-c-marcoborggreve-2000x2000.jpg" /&gt;
+&lt;figcaption&gt;Quarteto Belcea (divulgação, Marco Borggreve)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;TUCCA&lt;/strong&gt; &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;A Tucca Concertos Internacionais promove nove atrações ao longo do ano, com uma programação que combina nomes consagrados da música clássica, do jazz e da cena contemporânea. Toda a renda é revertida ao tratamento de crianças e adolescentes com câncer atendidos pela instituição em parceria com a Santa Marcelina Saúde. &lt;/p&gt;
+&lt;p&gt;A série terá o compositor, pianista, violonista e arranjador Egberto Gismonti, um dos maiores nomes da música instrumental brasileira; o tecladista alemão Andreas Staier, que tocará a integral das &lt;em&gt;Variações Goldberg&lt;/em&gt;; o pianista recifense Amaro Freitas, que em seu trabalho mistura jazz, ritmos afro-brasileiros e música do Nordeste; o duo formado pelo pianista japonês Makoto Ozone e o contrabaixista israelense Avishai Cohen; o pianista israelense Uriel Herman, conhecido por aproximar jazz, música clássica e tradições do Oriente Médio; o filme &lt;em&gt;Amadeus&lt;/em&gt;, de Milos Forman, com sua trilha tocada ao vivo pela Sinfônica Heliópolis; a acordeonista letã Ksenija Sidorova, uma das grandes intérpretes internacionais do instrumento; a celebrada violinista alemã Anne-Sophie Mutter, com os Mutter’s Virtuosi; e o sopranista brasileiro Bruno de Sá.  &lt;/p&gt;
+&lt;p&gt;Uma das mais bem-sucedidas iniciativas musicais voltadas ao público infantil no país, a série &lt;strong&gt;Aprendiz de Maestro&lt;/strong&gt;, da Tucca Música pela Cura, terá oito espetáculos: &lt;em&gt;O palhaço Benjamin&lt;/em&gt;; &lt;em&gt;A flauta mágica&lt;/em&gt;; &lt;em&gt;A orquestra do Sargento Pimenta&lt;/em&gt;; &lt;em&gt;História Armorial&lt;/em&gt;; &lt;em&gt;O lago dos cisnes&lt;/em&gt;; &lt;em&gt;O expresso oriente&lt;/em&gt;; &lt;em&gt;Rita Lee e os animais musicais&lt;/em&gt;; e &lt;em&gt;O Natal de Ludovico&lt;/em&gt;. &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Informações: &lt;a href="http://www.tucca.org.br"&gt;www.tucca.org.br&lt;/a&gt;&lt;/strong&gt; &lt;br /&gt;
+&lt;strong&gt;Ingressos avulsos: &lt;a href="https://tucca.byinti.com/"&gt;https://tucca.byinti.com/&lt;/a&gt;&lt;/strong&gt; &lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;UNIVERSIDADE DE SÃO PAULO&lt;/strong&gt; &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;A agenda 2027 da Orquestra Sinfônica da USP (Osusp), elaborada pelo diretor artístico e maestro Ricardo Bologna, terá como tema Cartografia dos Sons. O ano será marcado pelas comemorações dos 200 anos da morte de Ludwig van Beethoven, reunindo obras como, entre outras, as &lt;em&gt;Sinfonias nº 4&lt;/em&gt;, &lt;em&gt;nº 6&lt;/em&gt; (&lt;em&gt;Pastoral&lt;/em&gt;), &lt;em&gt;nº 8&lt;/em&gt; e &lt;em&gt;nº 9&lt;/em&gt;. A temporada também dará destaque à música brasileira. Estão previstas a Semana Camargo Guarnieri, em setembro, e a Semana Dinorá de Carvalho, em outubro, além de obras de compositores como Radamés Gnattali, Carlos Gomes, Lina Pires de Campos, Denise Garcia e Gilberto Mendes. A Osusp realizará ainda uma gravação dedicada ao repertório de Camargo Guarnieri. &lt;/p&gt;
+&lt;p&gt;Outros pontos altos da programação serão as estreias de duas encomendas, uma de André Mehmari, em celebração aos seus 50 anos, e uma de Rodrigo Lima para sopros e percussão. Além dessas, a Osusp ainda fará estreias de obras de Alexandre Miranda e Clarice Assad.  &lt;/p&gt;
+&lt;p&gt;A agenda reúne importantes regentes e solistas do Brasil e do exterior. Entre os convidados estão, por exemplo, os maestros Natalia Salinas, Simone Menezes, Carlos Prazeres, Cintia Aliretti e Neil Thomson. Como solistas, participarão artistas como os pianistas Olga Pashchenko, Fábio Martino e Paulo Álvares, o trompista Hervé Joulain, o violoncelista Kim Bak Dinitzen e os violinistas Aysha Syed, Elisa Fukuda e Guido Sant’Anna.  A Osusp também vai ser unir à Ocam para apresentar &lt;em&gt;A sagração da primavera&lt;/em&gt;, de Igor Stravinsky, precedida por &lt;em&gt;Renewal&lt;/em&gt;, do compositor vietnamita-americano Viet Cuong.  &lt;/p&gt;
+&lt;p&gt;Já a Ocam batizou sua temporada de Onde as vozes se encontram, com obras do repertório histórico e contemporâneo, estreias mundiais, produções operísticas e participações de solistas e regentes convidados.  A temporada inclui estreias mundiais de Luigi A. Cancelier, Douglas Braga, Eli-Eri Moura, Paloma Pitaya e de três peças do Ateliê de Composição CMU-Ocam. A orquestra interpretará ainda criações dos brasileiros Paulo Costa Lima e Alexandre Lunsqui, além de obras de Kaija Saariaho, Joachim Horsley, Samuel Barber, Edward Green e Jessie Montgomery. Em junho, a orquestra participa de uma montagem de &lt;em&gt;Candide&lt;/em&gt;, de Leonard Bernstein, com a Escola de Ópera da ECA.  &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Informações: &lt;a href="http://www.osusp.prceu.usp.br"&gt;www.osusp.prceu.usp.br&lt;/a&gt; / &lt;a href="http://www.ocam.usp.br/"&gt;www.ocam.usp.br/&lt;/a&gt;&lt;/strong&gt;   &lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Anne-Sophie Mutter (divulgação)" data-entity-type="file" data-entity-uuid="9b7c3fc3-f4cf-4372-b508-86ffae9c7542" src="http://concerto.com.br/sites/default/files/inline-images/w-anne_sophie.jpg" /&gt;
+&lt;figcaption&gt;Anne-Sophie Mutter (divulgação)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sex, 01/01/2027 - 19:05&lt;/span&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
           &lt;/div&gt;
 
-  &lt;div class="clearfix text-formatted field field--name-field-ingressos field--type-text-long field--label-above"&gt;
-    &lt;div class="field__label"&gt;Ingressos&lt;/div&gt;
-              &lt;div class="field__item"&gt;R$ 25 a R$ 220. Vendas: https://bileto.sympla.com.br/event/131325/d/434886.&lt;/div&gt;
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-JanLisiecki1.jpg" width="900" height="600" alt="" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-hat field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Chapéu&lt;/div&gt;
+              &lt;div class="field__item"&gt;Temporadas 2027&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
     &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Não&lt;/div&gt;
+              &lt;div class="field__item"&gt;Sim&lt;/div&gt;
           &lt;/div&gt;
 </description>
-  <pubDate>Tue, 22 Dec 2026 20:30:36 +0000</pubDate>
+  <pubDate>Fri, 01 Jan 2027 19:05:25 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
-    <guid isPermaLink="false">285262 at http://concerto.com.br</guid>
+    <guid isPermaLink="false">285308 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Dellarte lança temporada internacional </title>
+  <link>http://concerto.com.br/node/285307</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Dellarte lança temporada internacional &lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p data-pm-slice="1 1 []"&gt;&lt;strong&gt;Tradicional série O Globo/Dellarte Concertos Internacionais, em sua 32ª edição, será realizada no Theatro Municipal do Rio de Janeiro&lt;/strong&gt; &lt;/p&gt;
+&lt;p&gt;A Dellarte, entidade promotora de concertos internacionais do Rio de Janeiro, lançou a sua temporada 2027, novamente em parceira com O Globo. A programação terá oito atrações, de abril a novembro, com importantes solistas e conjuntos do circuito clássico internacional. &lt;/p&gt;
+&lt;p&gt;A abertura da temporada ficará a cargo do pianista alemão Andreas Staier, que construiu sua carreira atuando tanto ao cravo quanto ao fortepiano e é reconhecido como um dos maiores músicos ligados à interpretação historicamente informada do repertório dos séculos XVIII e XIX. Em maio, a série receberá os Interpreti Veneziani, conjunto de câmara fundado em Veneza em 1987, cuja atividade é dedicada principalmente ao repertório barroco italiano, com especial atenção à obra de Antonio Vivaldi. &lt;/p&gt;
+&lt;p&gt;Em junho, a série contará com a Orquestra de Câmara da Filarmônica Tcheca liderada pelo spalla Vlastimil Kobrle, formação ligada à Filarmônica Tcheca, cuja história remonta a 1896. Ainda em junho, a Kammerakademie Potsdam retorna ao país acompanhada pelo oboísta e regente François Leleux e pelo flautista Emmanuel Pahud, músicos com destacada presença nas principais salas de concerto e festivais internacionais. &lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Andreas Staier, tecladista (divulgação)" data-entity-type="file" data-entity-uuid="45876b99-4764-4c98-9209-a890442d8a11" src="http://concerto.com.br/sites/default/files/inline-images/w-andrea_steier.jpg" /&gt;
+&lt;figcaption&gt;Andreas Staier, tecladista (divulgação)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;A programação prossegue no segundo semestre, em agosto, com a acordeonista letã Ksenija Sidorova e o Quarteto Estación Buenos Aires, grupo dedicado à música de Astor Piazzolla e ao repertório vinculado ao tango contemporâneo. A atração de setembro é o alemão Minguet Quartett, um dos mais requisitados quartetos de cordas da atualidade. O concerto no Rio de Janeiro contará com a presença do violoncelista Claudio Bohórquez, que se formou com Boris Pergamenschikow e Heinrich Schiff. &lt;/p&gt;
+&lt;p&gt;Em outubro, a série recebe os Trondheim Soloists, premiado conjunto norueguês de cordas formado em 1988. Sob direção artística de Guro Kleven Hagen, o conjunto terá a participação do violinista Gjermund Larsen, especializado no violino hardanger, instrumento tradicional de cordas friccionadas originário da Noruega. &lt;/p&gt;
+&lt;p&gt;O encerramento da temporada, em novembro, ficará a cargo da violinista Anne-Sophie Mutter, que se apresenta ao lado do Mutter Virtuosi, grupo formado por jovens músicos apoiados por sua fundação, em um projeto que alia atividade artística e formação de novos talentos.  &lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Emmanuel Pahud, flautista (reprodução, Site)" data-entity-type="file" data-entity-uuid="097119c5-3b3f-4eb3-947d-bb5186594070" src="http://concerto.com.br/sites/default/files/inline-images/w-emmanuel-pahud-hero.jpg" /&gt;
+&lt;figcaption&gt;Emmanuel Pahud, flautista (reprodução, Site)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;ASSINATURAS o globo / dellarte 2027&lt;/strong&gt; &lt;/span&gt;&lt;br /&gt;
+&lt;strong&gt;Novas assinaturas e informações&lt;/strong&gt;: &lt;a href="mailto:callcenter@dellarte.com.br"&gt;callcenter@dellarte.com.br&lt;/a&gt;. &lt;br /&gt;
+&lt;strong&gt;Telefone e WhatsApp&lt;/strong&gt;: (21) 98698-1103  &lt;br /&gt;
+(segunda a sexta-feira, das 9h às 16h) &lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Osuel toca todas as sinfonias de Beethoven &lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Assinaturas para pacote de 10 concertos da orquestra de Londrina já estão disponíveis&lt;/strong&gt; &lt;/p&gt;
+&lt;p&gt;A Orquestra Sinfônica da Universidade Estadual de Londrina (Osuel) anunciou a Temporada Ouro Verde 2027, idealizada pelo diretor artístico e regente titular Rossini Parucci. A programação terá como eixo as nove sinfonias de Beethoven, homenageado pelos 200 anos de sua morte, com concertos entre março e outubro no Teatro Ouro Verde. &lt;/p&gt;
+&lt;p&gt;A abertura, nos dias 5 e 6 de março, traz a &lt;em&gt;Sinfonia nº 5&lt;/em&gt;, além de obras de Villa-Lobos e Mozart. Em abril, será apresentada a &lt;em&gt;Sinfonia nº 8&lt;/em&gt;; em maio, as &lt;em&gt;Sinfonias nº 1&lt;/em&gt; e &lt;em&gt;nº 2&lt;/em&gt; e o &lt;em&gt;Concerto para contrabaixo&lt;/em&gt;, de Koussewitzky; e, em junho, a &lt;em&gt;Sinfonia nº 6&lt;/em&gt;, acompanhada por obras de Rossini e Rachmaninov. &lt;/p&gt;
+&lt;p&gt;Um dos principais destaques da temporada será a execução da &lt;em&gt;Sinfonia nº 9, &lt;/em&gt;Coral, nos dias 2 e 3 de julho, com participação do Coro Sinfônico da UEL e dos solistas Melina Peixoto, Bárbara Brasil, Lucas Damasceno e Felipe Santos. Em agosto, a orquestra interpreta a &lt;em&gt;Sinfonia nº 4&lt;/em&gt;; em setembro, a &lt;em&gt;Sinfonia nº 7&lt;/em&gt; e o &lt;em&gt;Concerto para violoncelo&lt;/em&gt;, de Elgar; e, em outubro, encerra o ciclo com a &lt;em&gt;Sinfonia nº 3, &lt;/em&gt;Eroica. &lt;/p&gt;
+&lt;p&gt;Ao longo do ano, a Osuel receberá convidados como Cristian Budu, Rafael Cesário, Cássia Lima, Wagner Polistchuk, Knut Andreas e Manfredo Schmiedt. &lt;/p&gt;
+&lt;p&gt;A programação inclui ainda uma adaptação de &lt;em&gt;A Flauta Mágica&lt;/em&gt;, de Mozart, na série Contos, um concerto dedicado a cantatas de Bach e o espetáculo &lt;em&gt;Do medo à esperança&lt;/em&gt;, com obras de Prokofiev e Shostakovich. &lt;/p&gt;
+&lt;p&gt;A temporada prevê 62 apresentações, incluindo atividades educativas, turnês pelo Paraná, uma apresentação na Sala São Paulo e os concertos da Série Sumatra. As assinaturas para o pacote de dez concertos já estão à venda em: &lt;a href="http://www.osuel.com.br"&gt;www.osuel.com.br&lt;/a&gt;.  &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sex, 01/01/2027 - 18:01&lt;/span&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-andrea_steier.jpg" width="900" height="600" alt="" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-hat field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Chapéu&lt;/div&gt;
+              &lt;div class="field__item"&gt;Temporadas 2027&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Sim&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 01 Jan 2027 18:01:41 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285307 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Theatro São Pedro faz óperas, recitais e balés </title>
+  <link>http://concerto.com.br/node/285306</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Theatro São Pedro faz óperas, recitais e balés &lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p data-pm-slice="1 1 []"&gt;&lt;strong&gt;Programação inclui títulos como &lt;/strong&gt;&lt;em&gt;&lt;strong&gt;A filha do regimento&lt;/strong&gt;&lt;/em&gt;&lt;strong&gt;, de Donizetti, e &lt;/strong&gt;&lt;em&gt;&lt;strong&gt;As bodas de Fígaro&lt;/strong&gt;&lt;/em&gt;&lt;strong&gt;, de Mozart&lt;/strong&gt; &lt;/p&gt;
+&lt;p&gt;O Theatro São Pedro de São Paulo completa 110 anos em 2027 e montou uma programação com seis óperas, além de concertos, balés e recitais. &lt;/p&gt;
+&lt;p&gt;A programação lírica começa em abril, com &lt;em&gt;A filha do regimento&lt;/em&gt;, de Donizetti, com direção musical de José Soares e direção cênica de Ronaldo Zero. No elenco, estão Maria Carla Pino, Daniel Umbelino, Ana Lucia Benedetti e Douglas Hahn, entre outros. &lt;/p&gt;
+&lt;p&gt;Em seguida, ganha nova temporada a produção de &lt;em&gt;Fidelio&lt;/em&gt;, de Beethoven, assinada por William Pereira. Cláudio Cruz também retorna na direção musical e o elenco mantém nomes da estreia da montagem, em 2025, como Eiko Senda, Eric Herrero, Gustavo Lassen, Lina Mendes e Mar Oliveira. As récitas acontecem em maio. &lt;/p&gt;
+&lt;p&gt;Em outubro, serão apresentadas as óperas do Atelier de Composição Lírica, com direção musical de Priscila Bomfim, direção cênica de Felipe Venâncio e interpretação da soprano Manuela Freua, da mezzo soprano Laiana Oliveira e do barítono Vinicius Atique. &lt;/p&gt;
+&lt;p&gt;&lt;em&gt;As bodas de Fígaro&lt;/em&gt;, de Mozart, é o quarto espetáculo da temporada de óperas, com Ira Levin na direção musical e Caetano Vilela na direção cênica. Fellipe Oliveira, Maria Carla Pino, Michel de Souza, Gabriella Pace, Juliana Taino, Luisa Francesconi, Debora Neves, Jean William, Gustavo Lassen, William Manoel e Julián Lisnichuk compõem o elenco. &lt;/p&gt;
+&lt;p&gt;Na programação da Academia de Ópera e da Orquestra Jovem do Theatro São Pedro, serão dois espetáculos. O primeiro, em junho, é &lt;em&gt;A filha da Madame Angot&lt;/em&gt;, de Charles Lecocq, com direção musical de Carlos Moreno e direção cênica de Julianna Santos. E, em outubro, Maíra Ferreira e Fernanda Vianna comandam produção de &lt;em&gt;João e Maria&lt;/em&gt;, de Humperdinck. &lt;/p&gt;
+&lt;p&gt;A temporada de música de câmara terá recitais dedicados a diferentes repertórios, com artistas como a soprano Edna D’Oliveira, a mezzo soprano Edineia de Oliveira e o pianista Marcos Aragoni (março). A mezzo Luisa Francesconi com Vitor Philomeno (abril); a soprano Marília Vargas (maio); a soprano Maria Carla Pino com o pianista Pablo Rossi (agosto); o barítono Michel de Souza com a pianista Clélia Iruzun (outubro); e os músicos da orquestra farão série de recitais ao longo do ano com obras de Beethoven.  &lt;/p&gt;
+&lt;p&gt;Um concerto celebra, em março, os 25 anos do Concurso Maria Callas. Em agosto, Cláudio Cruz rege e Marília Vargas canta em programa de música brasileira e chinesa. Com a São Paulo Companhia de Dança, serão apresentados os balés &lt;em&gt;Di &lt;/em&gt;e &lt;em&gt;Madrugada&lt;/em&gt;, em setembro. O &lt;em&gt;Magnificat&lt;/em&gt; de C.P.E. Bach será interpretado pela orquestra e o Coral Jovem do Estado, sob regência de Thiago Pinheiro (dezembro).  &lt;/p&gt;
+&lt;p&gt;O Cine São Pedro – 3ª Mostra de Música e Cinema, em parceria com o Instituto Goethe e a Cinemateca Brasileira, terá os espetáculos &lt;em&gt;Berlim, Sinfonia da Metrópole&lt;/em&gt;, &lt;em&gt;Sinfonia Amazônica&lt;/em&gt;, &lt;em&gt;Metrópolis &lt;/em&gt;e Jobim &lt;em&gt;Cinematográfico&lt;/em&gt;.  &lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Cena da ópera Fidelio, de Beethoven (divulgação, Iris Zanetti)" data-entity-type="file" data-entity-uuid="44f3df2e-b272-437b-b925-450f769dc7ed" src="http://concerto.com.br/sites/default/files/inline-images/w-fidelio-Iris-Zanetti.jpg" /&gt;
+&lt;figcaption&gt;Cena da ópera &lt;em&gt;Fidelio&lt;/em&gt;, de Beethoven (divulgação, Iris Zanetti)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Escola de Ópera da ECA-USP terá duas produções &lt;/strong&gt; &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;A Escola de Ópera da Escola de Comunicações e Artes da USP e a Orquestra de Câmara da ECA-USP (Ocam) anunciaram as duas produções para 2027: &lt;em&gt;Orfeu&lt;/em&gt;, de Claudio Monteverdi, e &lt;em&gt;Candide&lt;/em&gt;, de Leonard Bernstein. As apresentações serão no Theatro São Pedro. &lt;/p&gt;
+&lt;p&gt;Criada em 2026, a Escola de Ópera chega ao segundo ano de atividades sob a direção dos professores Flavia Albano e Renato Bolelli. O projeto busca integrar a formação universitária à prática artística, envolvendo os estudantes nas diferentes etapas de uma produção operística. &lt;/p&gt;
+&lt;p&gt;A montagem de &lt;em&gt;Orfeu&lt;/em&gt;, considerada marco fundador da história da ópera, terá direção cênica de Antonio Araújo e direção musical de William Coelho. Para a produção, que tem patrocínio do Bradesco, a Escola de Ópera oferecerá 55 bolsas a estudantes da ECA-USP. O edital será publicado em janeiro, com processo seletivo previsto para fevereiro e março. &lt;/p&gt;
+&lt;p&gt;A segunda produção anunciada é &lt;em&gt;Candide&lt;/em&gt;, de Leonard Bern-stein, coprodução da Ocam com o Theatro São Pedro. A montagem terá direção musical de Ricardo Bologna e contará com a participação do coro da Escola de Ópera da ECA-USP. &lt;/p&gt;
+&lt;p&gt;Baseada no conto filosófico de Voltaire e estreada em 1956, &lt;em&gt;Candide&lt;/em&gt; combina elementos da tradição lírica europeia com o teatro musical norte-americano. A participação do coro permitirá aos estudantes integrar uma produção da temporada lírica do Theatro São Pedro.  &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sex, 01/01/2027 - 17:59&lt;/span&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-fidelio-Iris-Zanetti.jpg" width="900" height="600" alt="" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-hat field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Chapéu&lt;/div&gt;
+              &lt;div class="field__item"&gt;Temporadas 2027&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Sim&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 01 Jan 2027 17:59:24 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285306 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Orquestra Jovem do Estado fará 10 concertos </title>
+  <link>http://concerto.com.br/node/285305</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Orquestra Jovem do Estado fará 10 concertos &lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p data-pm-slice="1 1 []"&gt;&lt;strong&gt;Série terá apresentações entre março e dezembro na Sala São Paulo, com regência de Cláudio Cruz e participação de convidados como Ligia Amadio, Carlos Moreno, Nahim Marun e Camila Barrientos&lt;/strong&gt; &lt;/p&gt;
+&lt;p&gt;A Orquestra Jovem do Estado anunciou sua temporada 2027, que terá dez programas ao longo do ano. A abertura acontece em 14 de março, na Sala São Paulo, sob regência do diretor artístico Cláudio Cruz, com a estreia do &lt;em&gt;Concerto para violoncelo e orquestra&lt;/em&gt;, de André Mehmari, interpretado por Lucas Garcia Muramoto, além de &lt;em&gt;Uma vida de heroi&lt;/em&gt;, de Richard Strauss. &lt;/p&gt;
+&lt;p&gt;A programação reúne obras de diferentes períodos e estilos, com destaque para compositores brasileiros e estrangeiros. Em abril, a orquestra apresenta um programa dedicado a Mel Bonis, Claude Debussy e Witold Lutoslawski, com participação da clarinetista Camila Barrientos. Em maio, a regente convidada Ligia Amadio conduz concerto com obras de Osvaldo Lacerda, Marisa Rezende, Camargo Guarnieri e a &lt;em&gt;Sinfonia nº 5&lt;/em&gt;, de Shostakovich. &lt;/p&gt;
+&lt;p&gt;Entre os destaques do ano está o programa dedicado a Beethoven, em junho, com o &lt;em&gt;Concerto Tríplice&lt;/em&gt; e a &lt;em&gt;Sinfonia nº 2&lt;/em&gt;. Cláudio Cruz atua como regente e violinista, ao lado da violoncelista Heloisa Meirelles e do pianista Nahim Marun. &lt;/p&gt;
+&lt;p&gt;Após participação no Festival de Campos do Jordão, a orquestra retorna à Sala São Paulo, em agosto, para apresentar a &lt;em&gt;Sinfonia nº 4&lt;/em&gt;, de Mahler, precedida pelas &lt;em&gt;Cinco Canções&lt;/em&gt;, de Alma Mahler, com as cantoras Lorena Pires e Juliana Taino. &lt;/p&gt;
+&lt;p&gt;Em setembro, sob regência de Carlos Moreno, o grupo interpreta obras de Almeida Prado, Judith Weir e a &lt;em&gt;Sinfonia nº 2&lt;/em&gt;, de Mário Ficarelli, com o oboísta Dereckson Gomes como solista. Em outubro ocorre o concerto Jovens Solistas, tendo como ponto de partida a &lt;em&gt;Concerto Overture nº 1&lt;/em&gt;, de Florence Price. &lt;/p&gt;
+&lt;p&gt;A programação segue em novembro com um concerto em homenagem ao centenário de Tom Jobim e participações de Lis de Carvalho, Gabi Gonzales, Sidiel Vieira e Edu Ribeiro. &lt;/p&gt;
+&lt;p&gt;O encerramento acontece em 5 de dezembro, na Sala São Paulo, quando também será entregue o Prêmio Ernani de Almeida Machado. Sob direção de Cláudio Cruz, a orquestra interpreta &lt;em&gt;Gli uccelli&lt;/em&gt; e &lt;em&gt;Pini di Roma&lt;/em&gt;, de Ottorino Respighi.  &lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Cláudio Cruz (divulgação)" data-entity-type="file" data-entity-uuid="d4afd5ef-1a7c-4b6b-aad9-bd704c93ddb2" src="http://concerto.com.br/sites/default/files/inline-images/w-claudio-cruz.jpg" /&gt;
+&lt;figcaption&gt;Cláudio Cruz (divulgação)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Música brasileira é foco da Filarmônica Senai&lt;/strong&gt; &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;A música brasileira tem especial destaque na programação de 2027 da Filarmônica Senai, que tem direção artística e regência de Emiliano Patarra. “A temporada tem uma temática que unifica cada programa. No caso de 2027, escolhemos fazer a referência intensa à produção musical brasileira, desde obras do passado até as várias encomendas de obras inéditas para os compositores atuais”, diz o maestro. “E, como não podia deixar de ser, temos também a referência ao mestre Beethoven.” &lt;/p&gt;
+&lt;p&gt;A programação começa em fevereiro, com o programa Viena &amp; Recife e obras de Mozart e Maestro Duda. Em março, Paisagens do Brasil terá a &lt;em&gt;Sinfonia nº 6&lt;/em&gt; de Beethoven e &lt;em&gt;Paisagem amazônica&lt;/em&gt;, de Marco Pereira, com solo do Duo Siqueira Lima. Em abril, o repertório foi batizado de Entre o impulso e o heroísmo e tem a &lt;em&gt;Toccata sinfônica&lt;/em&gt; de Ricardo Tacuchian e a &lt;em&gt;Sinfonia nº 3&lt;/em&gt; de Beethoven, com regência, além de Patarra, de Júlia Oliveira. &lt;/p&gt;
+&lt;p&gt;Maio tem como destaque a presença do pianista e compositor Hércules Gomes, que toca seu &lt;em&gt;Concertino para piano e cordas&lt;/em&gt; e a &lt;em&gt;Rhapsody in blue&lt;/em&gt;, de Gerswhin, sob regência de Priscila Bomfim (o programa se chama Gershwin à Brasileira). Em junho, Cantos do destino e da Terra terá canções de Brahms com o Coral A Tempo e a &lt;em&gt;Sinfonia&lt;/em&gt; de Alberto Nepomuceno. &lt;/p&gt;
+&lt;p&gt;Os concertos acontecem no Teatro Laura Abrahão. A exceção é a apresentação de agosto, que será realizada na Sala São Paulo, em parceria com a Faculdade Santa Marcelina e a Cia. Ópera São Paulo. Nela, serão interpretadas a &lt;em&gt;Serenata para pequena orquestra&lt;/em&gt;, de Mignone, &lt;em&gt;Tre liriche&lt;/em&gt;, de Respighi, na primeira audição no Brasil, e três canções baseadas em poemas de Ana Martins Marques escritas por Leonardo Martinelli, Sergio Molina e Mateus Bitondi. A solista será a mezzo soprano italiana Verônica Simeoni. Este repertório será gravado, marcando o lançamento do primeiro disco da história da orquestra. &lt;/p&gt;
+&lt;p&gt;Em setembro, no programa Confluências, Pablo Rossi será o solista no &lt;em&gt;Concerto para piano e orquestra nº 1&lt;/em&gt; de Tchaikovsky, sob regência de Luis Gorelick, que também comanda o grupo na &lt;em&gt;Abertura concertante&lt;/em&gt; de Camargo Guarnieri. O pianista Silvio Baroni é o convidado de outubro, quando toca &lt;em&gt;Burlesque&lt;/em&gt; de Richard Strauss e a &lt;em&gt;Fantasia coral&lt;/em&gt; de Beethoven, com a participação do Collegium Musicum e do Coral Vozes Paulistanas. &lt;/p&gt;
+&lt;p&gt;Dois concertos para clarinete serão interpretados em novembro: o &lt;em&gt;nº 2&lt;/em&gt; de Krommer e o &lt;em&gt;Concerto para dois clarinetes&lt;/em&gt; de Petrovic, em primeira audição no Brasil. Os solistas serão Raffaele e Nicola Bertolini e a regência será de Júlia Oliveira. O encerramento do ano, em dezembro, será com a ópera &lt;em&gt;La bohème&lt;/em&gt;, de Puccini.  &lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Emiliano Patarra (divulgação)" data-entity-type="file" data-entity-uuid="0d46aae4-9895-42cb-898c-f4badf1ae934" src="http://concerto.com.br/sites/default/files/inline-images/w-EmilianoPatarra_1.jpg" /&gt;
+&lt;figcaption&gt;Emiliano Patarra (divulgação)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sex, 01/01/2027 - 16:57&lt;/span&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-claudio-cruz.jpg" width="900" height="600" alt="" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-hat field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Chapéu&lt;/div&gt;
+              &lt;div class="field__item"&gt;Temporadas 2027&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Sim&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 01 Jan 2027 16:57:11 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285305 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Oses celebra 50 anos com rica programação </title>
+  <link>http://concerto.com.br/node/285304</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Oses celebra 50 anos com rica programação &lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p data-pm-slice="1 1 []"&gt;&lt;strong&gt;Temporada recém-anunciada tem importantes músicos convidados e obras-chave do repertório, como a &lt;/strong&gt;&lt;em&gt;&lt;strong&gt;Nona sinfonia&lt;/strong&gt;&lt;/em&gt;&lt;strong&gt; de Mahler&lt;/strong&gt; &lt;/p&gt;
+&lt;p&gt;Em 2027, a Orquestra Sinfônica do Estado do Espírito Santo (Oses) celebra seus 50 anos com uma temporada que homenageia a tradição e dialoga com a vanguarda. Segundo a instituição, o repertório marca o bicentenário da morte de Beethoven, revisitando algumas de suas sinfonias, e inclui obras monumentais como a &lt;em&gt;Nona sinfonia&lt;/em&gt; de Mahler e a &lt;em&gt;Décima Sinfonia&lt;/em&gt; de Shostakovich. As apresentações acontecerão em espaços como o Teatro Carlos Gomes, a Casa da Música Sonia Cabral, o Teatro Sesc Glória e o Parque Botânico da Vale. &lt;/p&gt;
+&lt;p&gt;Nas séries Pré-estreia e Concertos Sinfônicos, fevereiro abre a programação com Helder Trefzger na regência e Priscila Rato como solista no &lt;em&gt;Concerto para violino&lt;/em&gt;, de Max Bruch. Em março, Carlos Prazeres rege obras de Marisa Rezende e Beethoven, além do &lt;em&gt;Concerto para violoncelo&lt;/em&gt; de Schumann, com Lucas Barros. Em maio, Nathalie Marin conduz programa com peças de Nielsen, Ravel e Stravinsky. &lt;/p&gt;
+&lt;p&gt;Trefzger retorna em junho para interpretar &lt;em&gt;Morte e transfiguração&lt;/em&gt;, de Strauss, e o &lt;em&gt;Concerto nº 1&lt;/em&gt; de Shostakovich, com o violoncelista Ilia Laporev. Em julho, rege a &lt;em&gt;Sinfonia nº 10&lt;/em&gt; do compositor russo; em agosto, Emmanuele Baldini sola obras de Amanda Röntgen-Maier e Ravel; e, em setembro, a Oses apresenta um dos pontos altos da temporada, a &lt;em&gt;Nona sinfonia&lt;/em&gt; de Mahler. &lt;/p&gt;
+&lt;p&gt;Nas séries de música de câmara e repertório clássico, André Cardoso rege, em março, obras de Louise Farrenc, Beethoven e Mozart, com participação da mezzo soprano Luciana Bueno e do pianista Fabio Bezuti. Em maio, William Lizardo interpreta o &lt;em&gt;Concertino para piano e cordas&lt;/em&gt;, de Ronaldo Miranda, sob regência de Marcelo de Jesus. Já Aleyson Scopel será solista no &lt;em&gt;Concerto para piano nº 25&lt;/em&gt;, de Mozart, com regência de Trefzger. &lt;/p&gt;
+&lt;p&gt;A programação inclui ainda a participação da orquestra no Vitória Ópera Estúdio (VOE), em junho; o Concurso Natércia Lopes, em setembro; e a abertura e o encerramento do Festival de Música Erudita do Espírito Santo, em novembro. &lt;/p&gt;
+&lt;p&gt;Entre os Concertos Especiais, destacam-se um programa de marchinhas de Carnaval e a apresentação da Orquestra Feminina Brasileira, regida por Ludhymila Bruzzi. A série Sinfônica no Parque receberá o violinista Gabriel Alomba, enquanto a Série Espírito Santo levará a Oses a diferentes cidades. Também estão previstos concertos didáticos voltados ao público infantil, em escolas e espaços culturais do Estado.  &lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="Helder Trefzger (divulgação, Kristina Gonçalves)" data-entity-type="file" data-entity-uuid="541312d1-2bbf-47c3-bfb6-91b09763bd93" src="http://concerto.com.br/sites/default/files/inline-images/w-Helder-Trefzger-3-2015-Foto-Kristina-Goncalves.jpg" /&gt;
+&lt;figcaption&gt;Helder Trefzger (divulgação, Kristina Gonçalves)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;span style="color:#7f0000;"&gt;&lt;strong&gt;Sinfônica Heliópolis anuncia 12 programas &lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sob direção de Ira Levin, grupo vai interpretar repertório que vai do período clássico ao século XX&lt;/strong&gt; &lt;/p&gt;
+&lt;p&gt;A Orquestra Sinfônica Heliópolis, agora dirigida pelo maestro Ira Levin, vai apresentar doze programas ao longo da sua temporada 2027, com um amplo repertório, que vai de Haydn à música do século XX. &lt;/p&gt;
+&lt;p&gt;A temporada começa no dia 21 de fevereiro, com as &lt;em&gt;Sinfonias nº 4&lt;/em&gt; e &lt;em&gt;nº 8&lt;/em&gt; de Beethoven. Em março, no dia 14, a orquestra toca a &lt;em&gt;Sinfonia nº 32&lt;/em&gt;, de Mozart, e a &lt;em&gt;Sinfonia nº 3&lt;/em&gt;, de Tchaikovsky. No dia 11 de abril, o programa traz a &lt;em&gt;Sinfonia nº 3&lt;/em&gt;, de Brahms, e o &lt;em&gt;Capricho espanhol&lt;/em&gt;, de Rimsky-Korsakov. O programa de maio, por sua vez, no dia 23, une a abertura de &lt;em&gt;Os mestres cantores de Nuremberg&lt;/em&gt;, de Wagner, com a &lt;em&gt;Sinfonia nº 1&lt;/em&gt;, de Mahler. Todos os concertos serão regidos por Ira Levin. &lt;/p&gt;
+&lt;p&gt;Em junho, assume a batuta o maestro Neil Thomson, para dois programas. Nos dias 19 (Teatro Baccarelli) e 20 (Theatro Municipal de São Paulo), a Sinfônica Heliópolis participa da série Aprendiz de Maestro com o espetáculo &lt;em&gt;Pedro e o lobo&lt;/em&gt;, com música de Prokofiev. E, nos dias 25 (Teatro Baccarelli), 26 e 27 (Sala São Paulo), o grupo faz parte da série internacional da Tucca no cine-concerto &lt;em&gt;Amadeus&lt;/em&gt;, que terá  a trilha do filme de Milos Forman, sobre Mozart, executada ao vivo. &lt;/p&gt;
+&lt;p&gt;No dia 18 de julho, Levin retorna ao pódio para um programa com as &lt;em&gt;Danças de Galánta&lt;/em&gt;, de Kodály, e a &lt;em&gt;Sinfonia nº 7&lt;/em&gt;, de Dvorák. Em agosto, no dia 15, a atração é a música de &lt;em&gt;Sonho de uma noite de verão&lt;/em&gt;, de Mendelssohn. No dia 19 de setembro, o programa une a &lt;em&gt;Sinfonia nº 99&lt;/em&gt;, de Haydn, e as &lt;em&gt;Variações enigma&lt;/em&gt;, de Elgar. &lt;/p&gt;
+&lt;p&gt;A &lt;em&gt;Sinfonia nº 6&lt;/em&gt;, de Bruckner, é a atração de outubro, no dia 17. Em novembro, no dia 7, o violinista Pablo de León e o violoncelista Rafael Cesário se unem à sinfônica para o &lt;em&gt;Concerto duplo&lt;/em&gt; de Brahms, e o programa tem ainda a &lt;em&gt;Sinfonia Matias, o pintor&lt;/em&gt;, de Hindemith. O encerramento da temporada, no dia 5 de dezembro, será com o &lt;em&gt;Choros nº 6&lt;/em&gt;,&lt;em&gt; &lt;/em&gt;de Villa-Lobos, &lt;em&gt;A tragédia de Salomé&lt;/em&gt;, de Florent Schmitt, e &lt;em&gt;La valse&lt;/em&gt;, de Ravel. &lt;/p&gt;
+&lt;p&gt;A Orquestra Juvenil Heliópolis, que tem Paulo Galvão como regente titular, também anunciou sua agenda para 2027, com seis programas ao longo do ano. Entre os destaques, estão obras de Joseph Bologne, Emilie Mayer, Camargo Guarnieri, Beethoven e André Mehmari&lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sex, 01/01/2027 - 15:54&lt;/span&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-Helder-Trefzger-3-2015-Foto-Kristina-Goncalves.jpg" width="900" height="600" alt="" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-hat field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Chapéu&lt;/div&gt;
+              &lt;div class="field__item"&gt;Temporadas 2027&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Sim&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 01 Jan 2027 15:54:17 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285304 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Tom Jobim: cem anos </title>
+  <link>http://concerto.com.br/node/285302</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Tom Jobim: cem anos &lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p data-pm-slice="0 0 []"&gt;&lt;strong&gt;No dia 25 de janeiro de 2027, será lembrado o centenário de nascimento do compositor&lt;/strong&gt; &lt;/p&gt;
+&lt;p&gt;No fim de 1958, eu tirava férias de meus estudos com Koell-reutter na Universidade da Bahia e passava uns dias na cidade de Franca, no interior de São Paulo, onde meus pais tinham grandes amigos. Passeando na praça central da cidade, comecei a ouvir os sons de um toca-discos numa loja. Era a voz estranha de um estranho cantor. Ouvi a música até o fim e fiquei eletrizado. Entrei na loja, comprei a “bolacha” de 78 rotações e não via a hora de chegar em casa para analisar com mais atenção aquele conjunto de novas informações que o disco de canção popular trazia. &lt;/p&gt;
+&lt;p&gt;O cantor chamava-se João Gilberto, a composição e o arranjo eram de um tal de Antônio Carlos Jobim. Era uma voz-não voz, quase um murmúrio; o jargão coloquial, jovem, descontraído e não trágico, dizendo “chega de saudade” e “vai minha tristeza”, escrito por um intelectual e grande poeta brasileiro, Vinicius de Moraes, não por um “letrista” de morro carioca. As harmonias não eram mais aquelas básicas, “primeira”, “segunda” e “terceira”, como as chamavam os violeiros populares que harmonizavam assim quase todas as canções antigas. Eram acordes “clusters”, ou “em cacho”, com harmonias carregadas vindas das influências do jazz, mas mescladas com nossas pronúncias musicais. Os sambas não eram mais “binários” (compasso 2/4), mas “quaternários” (4/4), e a estrutura rítmica do acompanhamento era inteiramente nova e sutil. O som orquestral era camerístico. Poucas frases instrumentais surgiam e desapareciam; tudo tranquilo, sóbrio, discreto e sofisticado.  &lt;/p&gt;
+&lt;p&gt;Compreenda-se, assim, meu susto, pois, na década de 1950, nosso cancioneirismo estava mergulhado num mar de lágrimas, num “ninguém me ama, ninguém me quer” atroz. Cantores vociferavam seus dramas acompanhados por violinadas furiosas de robustas orquestrações. Nosso samba, que havia se transformado em &lt;em&gt;samba-canção&lt;/em&gt;, estava mais para trágicos boleros centro-americanos que para o espírito do país à época, era do otimismo comandada por Juscelino.  &lt;/p&gt;
+&lt;p&gt;Essa verdadeira “implosão” da música popular que aqueles elementos apresentavam vinha se coadunar com a arte em geral da época. No jazz, Miles Davis implantava seu “cool jazz; na pintura, o movimento concretista, nascido no Brasil, eliminava o figurativo e se esbaldava em figuras abstratas; na escultura, abandonava-se o culto de imagens humanas e criavam-se figuras igualmente abstratas e às vezes geométricas; a poesia concreta eliminava o discurso linear, as frases, a rima, e colocava palavras, sílabas ou letras esparsas na página em branco; na música erudita, o dodecafonismo de Schönberg, renascido naquele pós-guerra, não se relacionava com nada que havia se codificado e se estruturado musicalmente da Renascença até nossos dias. A &lt;em&gt;nouvelle vague&lt;/em&gt; francesa fazia um cinema preto e branco, com poucos atores, poucas falas, pouca movimentação, conteúdos enxutos. Tudo rarefeito.  &lt;/p&gt;
+&lt;p&gt;Depois do sucesso de &lt;em&gt;Chega de saudade&lt;/em&gt;,&lt;em&gt; &lt;/em&gt;surgiram mais duas “bombas”: &lt;em&gt;Desafinado &lt;/em&gt;e &lt;em&gt;Samba de uma nota só, &lt;/em&gt;de Jobim e Newton Mendonça. Com melodia saltitante, incomum e bem-humorada, comentava que aquilo era uma “bossa-nova” muito natural; o &lt;em&gt;Samba de uma nota só&lt;/em&gt; introduzia a inteligência do samba, no momento em que o texto comentava a música, e esta, o texto.  &lt;/p&gt;
+&lt;p&gt;Seu contraste com a grande música popular da época era tal que as críticas e as ironias na imprensa se multiplicavam. Parece que esse deslocamento do bom samba dos morros e da Zona Norte para a Zona Sul do Rio desagradava a muita gente. Agora eram jovens bem-educados, universitários, moradores em lindos apartamentos à beira-mar, que não teriam direito de expor seus costumes via música inteiramente nova e sutil. Mas até figuras altamente intelectualizadas como Vinicius deixavam seu “Ah, mulher, estrela a refulgir”, de uma canção antiga, para escrever num samba “bossa-nova” assim: “Ela é carioca, olha o jeitinho dela…”. &lt;/p&gt;
+&lt;p&gt;Em 1962, porém, aquele sambinha de meninos da Zona Sul, aquela bossa nova, liderada por um Jobim que estudara com o dodecafonista Koellreutter, promove uma revolução universal. Semelhante ao que ocorrera com Carmen Miranda, quando um empresário de Nova York passando pelo Rio a viu cantar e a levou para a Broadway, outro empresário da mesma cidade ao passar por aqui e ouvir a música de Jobim organizou um show no Carnegie Hall com representantes do novo estilo. João e Jobim arrasaram e permaneceram nos Estados Unidos. Em pouco tempo, aquele estilo contagiou os maiores músicos daquele país e do mundo. Todos os grandes cantores e cantoras de jazz gravaram álbuns com músicas de Jobim, e o astro pop mor, a maior voz daquele país no século, Frank Sinatra, gravou um disco inteiro com música de Tom e, em seguida, desceu de seu pedestal para fazer dueto com o não cantor Jobim e suas músicas num show de TV, hoje ainda disponível pelo YouTube. &lt;/p&gt;
+&lt;p&gt;Os cantores do país com os maiores cancioneiristas da primeira metade do século, como Gershwin, Cole Porter, Irving Berlin, Jerome Kern, Richard Rogers e outros, não titubearam em afirmar que uma das grandes surpresa da segunda metade do século foi um melodista da América do Sul. &lt;/p&gt;
+&lt;p&gt;Tive a felicidade de conviver em alguns momentos com Jobim desde quando ele explodiu com sua música. Regi algumas vezes sua &lt;em&gt;Brasília: Sinfonia da Alvorada&lt;/em&gt; e curti bons papos com essa figura que, além de músico excepcional, era um ser humano de doçura e inteligência fora do comum. Certa vez, ele chegou a me pedir umas dicas sobre regência. “Meu maestro”, dizia ele, em pronuncia bem carioca, “você poderia me dar umas dicas de regência? Às vezes tenho a impressão de que os músicos não entendem meus gestos”. “Tudo bem, Tom!”, respondi. “Quando e onde podemos nos encontrar?” Ao que ele me disse: “No Veloso” (bar da rua Prudente de Moraes que ele frequentava e onde nasceu a música &lt;em&gt;Garota de Ipanema&lt;/em&gt;).&lt;em&gt; &lt;/em&gt;Eu lhe disse: “Tom, você não precisa elevar os braços para fazer música. Com o indicador, toque as teclas de um piano e vai compor as mais belas melodias do mundo”.&lt;em&gt; &lt;/em&gt; &lt;/p&gt;
+&lt;p&gt;Aliás, quando esteve no Brasil, um importante cidadão americano, saxofonista amador, fez duas observações que encheram o coração dos brasileiros de orgulho: o verdadeiro “pai” da aviação, disse ele, foi Santos Dumont; e o autor das mais belas melodias da segunda metade do século XX foi Antônio Carlos Jobim... Esse americano era Bill Clinton. &lt;/p&gt;
+&lt;p&gt;P. S.: No dia 17 de dezembro de 1966, publiquei um artigo de seis páginas no antigo suplemento literário do &lt;em&gt;Estadão&lt;/em&gt; com o título “Balanço da bossa nova”. Ele pode ser lido &lt;a href="https://acervo.estadao.com.br/pagina/#!/19661217-28120-nac-0037-lit-1-not" target="_blank" title="link site"&gt;&lt;span style="color:#7f0000;"&gt;&lt;u&gt;&lt;strong&gt;neste link&lt;/strong&gt;&lt;/u&gt;&lt;/span&gt;&lt;/a&gt;.  &lt;/p&gt;
+&lt;figure role="group" class="caption caption-img"&gt;
+&lt;img alt="(Reprodução)" data-entity-type="file" data-entity-uuid="3e2975e0-91e2-4800-845b-eaeb7fcdc8e9" src="http://concerto.com.br/sites/default/files/inline-images/w-lopacabana.jpg" /&gt;
+&lt;figcaption&gt;(Reprodução)&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/user/14856" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Júlio Medaglia&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sex, 01/01/2027 - 14:49&lt;/span&gt;
+
+  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-lopacabana.jpg" width="900" height="600" alt="" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-hat field--type-string field--label-above"&gt;
+    &lt;div class="field__label"&gt;Chapéu&lt;/div&gt;
+              &lt;div class="field__item"&gt;Atrás da Pauta&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
+              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Sim&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 01 Jan 2027 14:49:18 +0000</pubDate>
+    <dc:creator>Júlio Medaglia</dc:creator>
+    <guid isPermaLink="false">285302 at http://concerto.com.br</guid>
     </item>
 
   </channel>

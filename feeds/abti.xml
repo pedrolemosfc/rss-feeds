@@ -12,7 +12,7 @@
 	<atom:link href="https://www.abti.org.br/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.abti.org.br/</link>
 	<description>Espelho do RSS nativo da ABTI (Associação Brasileira de Transporte Internacional). WordPress /feed/ — notícias, comunicados e eventos do setor.</description>
-	<lastBuildDate>Mon, 28 Dec 2026 19:12:47 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 29 Dec 2026 03:03:14 +0000</lastBuildDate>
 	<language>pt-BR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,33 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>CCT Importação: dica para consulta dos códigos de localidade exigidos nas manifestações</title>
+		<link>https://www.abti.org.br/cct-importacao-dica-para-consulta-dos-codigos-de-localidade-exigidos-nas-manifestacoes/</link>
+					<comments>https://www.abti.org.br/cct-importacao-dica-para-consulta-dos-codigos-de-localidade-exigidos-nas-manifestacoes/#respond</comments>
+		
+		<dc:creator><![CDATA[Manuel Marques]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 20:23:20 +0000</pubDate>
+				<category><![CDATA[Comunicado]]></category>
+		<guid isPermaLink="false">https://www.abti.org.br/?p=1871</guid>
+
+					<description><![CDATA[<p>A ABTI solicitou recentemente uma orientação da RFB quanto à base oficial ou tabela pública onde podem ser consultadas as siglas (códigos de localidade) das cidades brasileiras exigidas no preenchimento das manifestações via Controle de Carga e Trânsito (CCT). Foi identificada uma dificuldade no preenchimento desse item, pois para uma única cidade o sistema aponta diferentes [&#8230;]</p>
+<p>O post <a href="https://www.abti.org.br/cct-importacao-dica-para-consulta-dos-codigos-de-localidade-exigidos-nas-manifestacoes/">CCT Importação: dica para consulta dos códigos de localidade exigidos nas manifestações</a> apareceu primeiro em <a href="https://www.abti.org.br">ABTI</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p data-olk-copy-source="MessageBody">A ABTI solicitou recentemente uma orientação da RFB quanto à base oficial ou tabela pública onde podem ser consultadas as siglas (códigos de localidade) das cidades brasileiras exigidas no preenchimento das manifestações via<b> </b>Controle de Carga e Trânsito<b> (CCT)</b>.</p>
+<p>Foi identificada uma dificuldade no preenchimento desse item, pois para uma única cidade o sistema aponta diferentes opções de siglas.</p>
+<p>Em resposta à consulta, a Receita Federal orientou que os operadores pesquisem online o código correspondente à localidade desejada utilizando ferramentas de busca, com os termos <b>“Locode” + “nome da cidade”</b>.</p>
+<p>Os códigos também podem ser consultados diretamente no diretório oficial <b>UN/LOCODE</b>, mantido pela UNECE, que reúne as identificações padronizadas de localidades.</p>
+<p><a data-auth="NotApplicable" data-linkindex="0" href="https://informa.abti.org.br/track/click/akJ3eVVHeVhVZUxSTW1iRHF1ZkVUcW9rcU4wSExjWlBxKzRiZ0IwaENCWnl5bzJ3VENMZUlEVU03R0lwOTZFOHIrOU1LeGw5MGMvYlgydlN6cjNlSHJCK0YzOEIza2hMdldmRkUzSXMxWTNEMWtlWDJoUW5OR3FYZU9Yb2M3bW5KMEpZRFpwbldPanJJQ09FazEySWpBPT0=" rel="noopener noreferrer" target="_blank" title="https://informa.abti.org.br/track/click/akJ3eVVHeVhVZUxSTW1iRHF1ZkVUcW9rcU4wSExjWlBxKzRiZ0IwaENCWnl5bzJ3VENMZUlEVU03R0lwOTZFOHIrOU1LeGw5MGMvYlgydlN6cjNlSHJCK0YzOEIza2hMdldmRkUzSXMxWTNEMWtlWDJoUW5OR3FYZU9Yb2M3bW5KMEpZRFpwbldPanJJQ09FazEySWpBPT0="><b>Acesse o diretório oficial UN/LOCODE – Brasil.</b></a></p>
+<p><b>Como consultar:</b> no diretório, selecione o país desejado, pesquise pelo nome da cidade e confira o código apresentado, observando também o estado e as demais informações de identificação da localidade.</p>
+<p>O post <a href="https://www.abti.org.br/cct-importacao-dica-para-consulta-dos-codigos-de-localidade-exigidos-nas-manifestacoes/">CCT Importação: dica para consulta dos códigos de localidade exigidos nas manifestações</a> apareceu primeiro em <a href="https://www.abti.org.br">ABTI</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.abti.org.br/cct-importacao-dica-para-consulta-dos-codigos-de-localidade-exigidos-nas-manifestacoes/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>Brasil internaliza acordo de transporte de cargas menores com o Paraguai e estabelece regime definitivo de habilitação</title>
 		<link>https://www.abti.org.br/brasil-internaliza-acordo-de-transporte-de-cargas-menores-com-o-paraguai-e-estabelece-regime-definitivo-de-habilitacao/</link>
 					<comments>https://www.abti.org.br/brasil-internaliza-acordo-de-transporte-de-cargas-menores-com-o-paraguai-e-estabelece-regime-definitivo-de-habilitacao/#respond</comments>
@@ -795,35 +822,6 @@ RETORNO</td>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://www.abti.org.br/%e2%9a%a0%ef%b8%8f-foz-do-iguacu-medida-de-contingencia-no-porto-seco/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>Receita de Dionísio Cerqueira facilita retirada de mercadorias em armazém</title>
-		<link>https://www.abti.org.br/receita-de-dionisio-cerqueira-facilita-retirada-de-mercadorias-em-armazem/</link>
-					<comments>https://www.abti.org.br/receita-de-dionisio-cerqueira-facilita-retirada-de-mercadorias-em-armazem/#respond</comments>
-		
-		<dc:creator><![CDATA[Manuel Marques]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 17:22:33 +0000</pubDate>
-				<category><![CDATA[Informativo]]></category>
-		<category><![CDATA[Multilog]]></category>
-		<category><![CDATA[Porto Seco]]></category>
-		<category><![CDATA[Receita Federal]]></category>
-		<guid isPermaLink="false">https://www.abti.org.br/?p=1784</guid>
-
-					<description><![CDATA[<p>Veículos utilizados na retirada de mercadorias já nacionalizadas em armazém no Porto Seco de Dionísio Cerqueira (SC) não precisarão mais apresentar habilitação para o transporte internacional de cargas (permiso) para realizar o cadastro ou habilitação de tara, obrigatório para ingresso no recinto. A mudança foi estabelecida pela Alfândega da Receita Federal do Brasil por meio [&#8230;]</p>
-<p>O post <a href="https://www.abti.org.br/receita-de-dionisio-cerqueira-facilita-retirada-de-mercadorias-em-armazem/">Receita de Dionísio Cerqueira facilita retirada de mercadorias em armazém</a> apareceu primeiro em <a href="https://www.abti.org.br">ABTI</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<p data-olk-copy-source="MessageBody">Veículos utilizados na retirada de mercadorias já nacionalizadas em armazém no Porto Seco de Dionísio Cerqueira (SC) não precisarão mais apresentar habilitação para o transporte internacional de cargas (permiso) para realizar o cadastro ou habilitação de tara, obrigatório para ingresso no recinto.</p>
-<p>A mudança foi estabelecida pela Alfândega da Receita Federal do Brasil por meio da <a data-auth="NotApplicable" data-linkindex="0" href="https://informa.abti.org.br/track/click/Rm1sOGgvQXJmNVFhcTYvajZ1QjJWbkR0TGZkcVdZcXJYYnVjTUw5SGhrajdzcVZxNzFGUmV1SEEydG1KV1RQbEZ0U2h2MDBOSVQ1UTkxUXBXK2hGVzBFaDM0a01ERGUyYWxkd2YwcXQ3SDg9" rel="noopener noreferrer" target="_blank" title="https://informa.abti.org.br/track/click/Rm1sOGgvQXJmNVFhcTYvajZ1QjJWbkR0TGZkcVdZcXJYYnVjTUw5SGhrajdzcVZxNzFGUmV1SEEydG1KV1RQbEZ0U2h2MDBOSVQ1UTkxUXBXK2hGVzBFaDM0a01ERGUyYWxkd2YwcXQ3SDg9">Portaria ALF/DCA nº 57/2026</a>, publicada nesta quinta-feira (17/12), que altera a <a data-auth="NotApplicable" data-linkindex="1" href="https://informa.abti.org.br/track/click/RG9BYS8zZTBNenFHTVNSRWpjZXR2T1FXVzVpLytCVVlOeFRqSlRvOWpYRjIybnovOFhVY0s4VDQ2bGp2M01LOWVxL2VkWHY2Q09pajRsc3dENFBML250NkYrdE1iNzdIZHRZdDBSeTNOd289" rel="noopener noreferrer" target="_blank" title="https://informa.abti.org.br/track/click/RG9BYS8zZTBNenFHTVNSRWpjZXR2T1FXVzVpLytCVVlOeFRqSlRvOWpYRjIybnovOFhVY0s4VDQ2bGp2M01LOWVxL2VkWHY2Q09pajRsc3dENFBML250NkYrdE1iNzdIZHRZdDBSeTNOd289">Portaria nº 14/2024</a>.</p>
-<p>A flexibilização atende a uma demanda dos operadores, que enfrentavam dificuldades para cadastrar veículos não permissionados para o carregamento e a retirada dessas mercadorias devido à exigência prevista na regulamentação anterior.</p>
-<p>É importante destacar que <b>a dispensa se aplica exclusivamente à habilitação para o transporte internacional</b>. Os transportadores responsáveis pela retirada das cargas e os veículos utilizados continuam obrigados a estar com registro regular no <b>Registro Nacional de Transportadores Rodoviários de Cargas (RNTRC)</b>.</p>
-<p><a data-auth="NotApplicable" data-linkindex="2" href="https://informa.abti.org.br/track/click/Rm1sOGgvQXJmNVFhcTYvajZ1QjJWbkR0TGZkcVdZcXJYYnVjTUw5SGhrajdzcVZxNzFGUmV1SEEydG1KV1RQbEZ0U2h2MDBOSVQ1UTkxUXBXK2hGVzBFaDM0a01ERGUyYWxkd2YwcXQ3SDg9" rel="noopener noreferrer" target="_blank" title="https://informa.abti.org.br/track/click/Rm1sOGgvQXJmNVFhcTYvajZ1QjJWbkR0TGZkcVdZcXJYYnVjTUw5SGhrajdzcVZxNzFGUmV1SEEydG1KV1RQbEZ0U2h2MDBOSVQ1UTkxUXBXK2hGVzBFaDM0a01ERGUyYWxkd2YwcXQ3SDg9"><b>Confira a Portaria ALF/DCA nº 57/2026.</b></a></p>
-<p>O post <a href="https://www.abti.org.br/receita-de-dionisio-cerqueira-facilita-retirada-de-mercadorias-em-armazem/">Receita de Dionísio Cerqueira facilita retirada de mercadorias em armazém</a> apareceu primeiro em <a href="https://www.abti.org.br">ABTI</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.abti.org.br/receita-de-dionisio-cerqueira-facilita-retirada-de-mercadorias-em-armazem/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		

@@ -1,6 +1,6 @@
 # RSS feeds index
 
-Generated: 2026-12-28 19:14 UTC
+Generated: 2026-12-29 03:05 UTC
 
 ## Native feeds (not scraped)
 
@@ -156,8 +156,8 @@ Generated: 2026-12-28 19:14 UTC
   notes: scraped 80 events
 - **arena-sertaneja-fever** [OK] items=5 → `feeds/arena-sertaneja-fever.xml`  source: https://feverup.com/pt/sao-paulo/venue/arena-sertaneja  
   notes: scraped 5 events
-- **heptabase-changelog** [OK] items=80 → `feeds/heptabase-changelog.xml`  source: https://wiki.heptabase.com/changelog  
-  notes: scraped 80 events
+- **heptabase-changelog** [FAIL] items=0 → `feeds/heptabase-changelog.xml`  source: https://wiki.heptabase.com/changelog  
+  notes: no event items found
 - **fabric-changelog** [OK] items=3 → `feeds/fabric-changelog.xml`  source: https://fabric.so/info/changelog  
   notes: scraped 3 events
 - **tradexa-blog** [OK] items=20 → `feeds/tradexa-blog.xml`  source: https://www.tradexa.com.br/blog  
@@ -174,8 +174,8 @@ Generated: 2026-12-28 19:14 UTC
   notes: no event items found
 - **sest-senat** [OK] items=40 → `feeds/sest-senat.xml`  source: https://www.sestsenat.org.br/noticias  
   notes: scraped 40 events
-- **cly-blog** [OK] items=5 → `feeds/cly-blog.xml`  source: https://cly-blog.blogspot.com/  
-  notes: scraped 5 events
+- **cly-blog** [FAIL] items=0 → `feeds/cly-blog.xml`  source: https://cly-blog.blogspot.com/  
+  notes: no event items found
 - **itl-noticias** [OK] items=50 → `feeds/itl-noticias.xml`  source: https://itl.org.br/noticias/  
   notes: scraped 50 events
 - **cnt-noticias** [FAIL] items=0 → `feeds/cnt-noticias.xml`  source: https://www.cnt.org.br/  
