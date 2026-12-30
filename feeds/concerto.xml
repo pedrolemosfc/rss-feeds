@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="http://concerto.com.br/">
   <channel>
-<lastBuildDate>Wed, 30 Dec 2026 02:46:53 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:59:21 +0000</lastBuildDate>
     <title>Concerto (revista) — RSS</title>
     <link>https://concerto.com.br/</link>
     <description/>
@@ -67,10 +67,10 @@
     &lt;div class="field__label"&gt;Curtir&lt;/div&gt;
               &lt;div class="field__item"&gt;&lt;div class="like_dislike"&gt;
     &lt;div class="like btnLike"&gt;
-        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg5MCIsImRpc2xpa2VzIjoiMCJ9?token=qAX2xsOag-MJpiv0BarrRy2pCHgoNvNUDF68AwUeVkY?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
+        &lt;a class="use-ajax" href="http://concerto.com.br/like-dislike/like/eyJlbnRpdHlfdHlwZSI6Im5vZGUiLCJlbnRpdHlfaWQiOiIyNzI5ODEiLCJmaWVsZF9uYW1lIjoiZmllbGRfY3VydGlyX25ld3MiLCJsaWtlcyI6Ijg5MSIsImRpc2xpa2VzIjoiMCJ9?token=ygKYL1fIy99BAn0MPh16lkdHQjRCCWPET8h8ewCKUGs?like-dislike-redirect=http://concerto.com.br/rss.xml"&gt;Curtir&lt;/a&gt;
     &lt;/div&gt;
 
-          &lt;span id="like" class="spanLike"&gt;890&lt;/span&gt;
+          &lt;span id="like" class="spanLike"&gt;891&lt;/span&gt;
     &lt;/div&gt;
 
 &lt;div id="like_dislike_status"&gt;&lt;/div&gt;
@@ -131,6 +131,11 @@
   &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
     &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
               &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-revista field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Revista&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/janeiro-fevereiro-2027" hreflang="pt-br"&gt;Janeiro / Fevereiro 2027&lt;/a&gt;&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
@@ -245,6 +250,11 @@ Ingresso por 12 meses: 135,20 Euros com o desconto da parceria. &lt;/p&gt;
               &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
           &lt;/div&gt;
 
+  &lt;div class="field field--name-field-revista field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Revista&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/janeiro-fevereiro-2027" hreflang="pt-br"&gt;Janeiro / Fevereiro 2027&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
   &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
     &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
               &lt;div class="field__item"&gt;Sim&lt;/div&gt;
@@ -337,6 +347,11 @@ Ingresso por 12 meses: 135,20 Euros com o desconto da parceria. &lt;/p&gt;
               &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
           &lt;/div&gt;
 
+  &lt;div class="field field--name-field-revista field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Revista&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/janeiro-fevereiro-2027" hreflang="pt-br"&gt;Janeiro / Fevereiro 2027&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
   &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
     &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
               &lt;div class="field__item"&gt;Sim&lt;/div&gt;
@@ -345,6 +360,48 @@ Ingresso por 12 meses: 135,20 Euros com o desconto da parceria. &lt;/p&gt;
   <pubDate>Fri, 01 Jan 2027 19:05:25 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">285308 at http://concerto.com.br</guid>
+    </item>
+<item>
+  <title>Janeiro / Fevereiro 2027</title>
+  <link>http://concerto.com.br/content/janeiro-fevereiro-2027</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Janeiro / Fevereiro 2027&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/users/admin" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Redação CONCERTO&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sex, 01/01/2027 - 18:50&lt;/span&gt;
+
+  &lt;div class="field field--name-field-cover field--type-image field--label-above"&gt;
+    &lt;div class="field__label"&gt;Capa&lt;/div&gt;
+              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/01_2027.jpg" width="200" height="262" alt="" typeof="foaf:Image" /&gt;
+
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-revista-pdf field--type-file field--label-above"&gt;
+    &lt;div class="field__label"&gt;Arquivo Revista&lt;/div&gt;
+              &lt;div class="field__item"&gt;
+&lt;span class="file file--mime-application-pdf file--application-pdf"&gt; &lt;a href="http://concerto.com.br/system/files/revistas/CardFlipbook-janfev27.pdf" type="application/pdf; length=267014"&gt;CardFlipbook-janfev27.pdf&lt;/a&gt;&lt;/span&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-publish-date field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Data de publicação&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2027-01-01T12:00:00Z" class="datetime"&gt;sex, 01/01/2027 - 12:00&lt;/time&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+&lt;section class="field field--name-comment-node-concerto-revista field--type-comment field--label-hidden comment-wrapper"&gt;
+  
+  
+
+  
+&lt;/section&gt;
+
+  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
+    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
+              &lt;div class="field__item"&gt;Sim&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 01 Jan 2027 18:50:19 +0000</pubDate>
+    <dc:creator>Redação CONCERTO</dc:creator>
+    <guid isPermaLink="false">285280 at http://concerto.com.br</guid>
     </item>
 <item>
   <title>Dellarte lança temporada internacional </title>
@@ -408,6 +465,11 @@ Ingresso por 12 meses: 135,20 Euros com o desconto da parceria. &lt;/p&gt;
   &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
     &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
               &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-revista field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Revista&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/janeiro-fevereiro-2027" hreflang="pt-br"&gt;Janeiro / Fevereiro 2027&lt;/a&gt;&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
@@ -474,6 +536,11 @@ Ingresso por 12 meses: 135,20 Euros com o desconto da parceria. &lt;/p&gt;
   &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
     &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
               &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-revista field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Revista&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/janeiro-fevereiro-2027" hreflang="pt-br"&gt;Janeiro / Fevereiro 2027&lt;/a&gt;&lt;/div&gt;
           &lt;/div&gt;
 
   &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
@@ -546,6 +613,11 @@ Ingresso por 12 meses: 135,20 Euros com o desconto da parceria. &lt;/p&gt;
               &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
           &lt;/div&gt;
 
+  &lt;div class="field field--name-field-revista field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Revista&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/janeiro-fevereiro-2027" hreflang="pt-br"&gt;Janeiro / Fevereiro 2027&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
   &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
     &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
               &lt;div class="field__item"&gt;Sim&lt;/div&gt;
@@ -611,6 +683,11 @@ Ingresso por 12 meses: 135,20 Euros com o desconto da parceria. &lt;/p&gt;
               &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
           &lt;/div&gt;
 
+  &lt;div class="field field--name-field-revista field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field__label"&gt;Revista&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/content/janeiro-fevereiro-2027" hreflang="pt-br"&gt;Janeiro / Fevereiro 2027&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
   &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
     &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
               &lt;div class="field__item"&gt;Sim&lt;/div&gt;
@@ -619,68 +696,6 @@ Ingresso por 12 meses: 135,20 Euros com o desconto da parceria. &lt;/p&gt;
   <pubDate>Fri, 01 Jan 2027 15:54:17 +0000</pubDate>
     <dc:creator>Redação CONCERTO</dc:creator>
     <guid isPermaLink="false">285304 at http://concerto.com.br</guid>
-    </item>
-<item>
-  <title>Tom Jobim: cem anos </title>
-  <link>http://concerto.com.br/node/285302</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Tom Jobim: cem anos &lt;/span&gt;
-
-            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p data-pm-slice="0 0 []"&gt;&lt;strong&gt;No dia 25 de janeiro de 2027, será lembrado o centenário de nascimento do compositor&lt;/strong&gt; &lt;/p&gt;
-&lt;p&gt;No fim de 1958, eu tirava férias de meus estudos com Koell-reutter na Universidade da Bahia e passava uns dias na cidade de Franca, no interior de São Paulo, onde meus pais tinham grandes amigos. Passeando na praça central da cidade, comecei a ouvir os sons de um toca-discos numa loja. Era a voz estranha de um estranho cantor. Ouvi a música até o fim e fiquei eletrizado. Entrei na loja, comprei a “bolacha” de 78 rotações e não via a hora de chegar em casa para analisar com mais atenção aquele conjunto de novas informações que o disco de canção popular trazia. &lt;/p&gt;
-&lt;p&gt;O cantor chamava-se João Gilberto, a composição e o arranjo eram de um tal de Antônio Carlos Jobim. Era uma voz-não voz, quase um murmúrio; o jargão coloquial, jovem, descontraído e não trágico, dizendo “chega de saudade” e “vai minha tristeza”, escrito por um intelectual e grande poeta brasileiro, Vinicius de Moraes, não por um “letrista” de morro carioca. As harmonias não eram mais aquelas básicas, “primeira”, “segunda” e “terceira”, como as chamavam os violeiros populares que harmonizavam assim quase todas as canções antigas. Eram acordes “clusters”, ou “em cacho”, com harmonias carregadas vindas das influências do jazz, mas mescladas com nossas pronúncias musicais. Os sambas não eram mais “binários” (compasso 2/4), mas “quaternários” (4/4), e a estrutura rítmica do acompanhamento era inteiramente nova e sutil. O som orquestral era camerístico. Poucas frases instrumentais surgiam e desapareciam; tudo tranquilo, sóbrio, discreto e sofisticado.  &lt;/p&gt;
-&lt;p&gt;Compreenda-se, assim, meu susto, pois, na década de 1950, nosso cancioneirismo estava mergulhado num mar de lágrimas, num “ninguém me ama, ninguém me quer” atroz. Cantores vociferavam seus dramas acompanhados por violinadas furiosas de robustas orquestrações. Nosso samba, que havia se transformado em &lt;em&gt;samba-canção&lt;/em&gt;, estava mais para trágicos boleros centro-americanos que para o espírito do país à época, era do otimismo comandada por Juscelino.  &lt;/p&gt;
-&lt;p&gt;Essa verdadeira “implosão” da música popular que aqueles elementos apresentavam vinha se coadunar com a arte em geral da época. No jazz, Miles Davis implantava seu “cool jazz; na pintura, o movimento concretista, nascido no Brasil, eliminava o figurativo e se esbaldava em figuras abstratas; na escultura, abandonava-se o culto de imagens humanas e criavam-se figuras igualmente abstratas e às vezes geométricas; a poesia concreta eliminava o discurso linear, as frases, a rima, e colocava palavras, sílabas ou letras esparsas na página em branco; na música erudita, o dodecafonismo de Schönberg, renascido naquele pós-guerra, não se relacionava com nada que havia se codificado e se estruturado musicalmente da Renascença até nossos dias. A &lt;em&gt;nouvelle vague&lt;/em&gt; francesa fazia um cinema preto e branco, com poucos atores, poucas falas, pouca movimentação, conteúdos enxutos. Tudo rarefeito.  &lt;/p&gt;
-&lt;p&gt;Depois do sucesso de &lt;em&gt;Chega de saudade&lt;/em&gt;,&lt;em&gt; &lt;/em&gt;surgiram mais duas “bombas”: &lt;em&gt;Desafinado &lt;/em&gt;e &lt;em&gt;Samba de uma nota só, &lt;/em&gt;de Jobim e Newton Mendonça. Com melodia saltitante, incomum e bem-humorada, comentava que aquilo era uma “bossa-nova” muito natural; o &lt;em&gt;Samba de uma nota só&lt;/em&gt; introduzia a inteligência do samba, no momento em que o texto comentava a música, e esta, o texto.  &lt;/p&gt;
-&lt;p&gt;Seu contraste com a grande música popular da época era tal que as críticas e as ironias na imprensa se multiplicavam. Parece que esse deslocamento do bom samba dos morros e da Zona Norte para a Zona Sul do Rio desagradava a muita gente. Agora eram jovens bem-educados, universitários, moradores em lindos apartamentos à beira-mar, que não teriam direito de expor seus costumes via música inteiramente nova e sutil. Mas até figuras altamente intelectualizadas como Vinicius deixavam seu “Ah, mulher, estrela a refulgir”, de uma canção antiga, para escrever num samba “bossa-nova” assim: “Ela é carioca, olha o jeitinho dela…”. &lt;/p&gt;
-&lt;p&gt;Em 1962, porém, aquele sambinha de meninos da Zona Sul, aquela bossa nova, liderada por um Jobim que estudara com o dodecafonista Koellreutter, promove uma revolução universal. Semelhante ao que ocorrera com Carmen Miranda, quando um empresário de Nova York passando pelo Rio a viu cantar e a levou para a Broadway, outro empresário da mesma cidade ao passar por aqui e ouvir a música de Jobim organizou um show no Carnegie Hall com representantes do novo estilo. João e Jobim arrasaram e permaneceram nos Estados Unidos. Em pouco tempo, aquele estilo contagiou os maiores músicos daquele país e do mundo. Todos os grandes cantores e cantoras de jazz gravaram álbuns com músicas de Jobim, e o astro pop mor, a maior voz daquele país no século, Frank Sinatra, gravou um disco inteiro com música de Tom e, em seguida, desceu de seu pedestal para fazer dueto com o não cantor Jobim e suas músicas num show de TV, hoje ainda disponível pelo YouTube. &lt;/p&gt;
-&lt;p&gt;Os cantores do país com os maiores cancioneiristas da primeira metade do século, como Gershwin, Cole Porter, Irving Berlin, Jerome Kern, Richard Rogers e outros, não titubearam em afirmar que uma das grandes surpresa da segunda metade do século foi um melodista da América do Sul. &lt;/p&gt;
-&lt;p&gt;Tive a felicidade de conviver em alguns momentos com Jobim desde quando ele explodiu com sua música. Regi algumas vezes sua &lt;em&gt;Brasília: Sinfonia da Alvorada&lt;/em&gt; e curti bons papos com essa figura que, além de músico excepcional, era um ser humano de doçura e inteligência fora do comum. Certa vez, ele chegou a me pedir umas dicas sobre regência. “Meu maestro”, dizia ele, em pronuncia bem carioca, “você poderia me dar umas dicas de regência? Às vezes tenho a impressão de que os músicos não entendem meus gestos”. “Tudo bem, Tom!”, respondi. “Quando e onde podemos nos encontrar?” Ao que ele me disse: “No Veloso” (bar da rua Prudente de Moraes que ele frequentava e onde nasceu a música &lt;em&gt;Garota de Ipanema&lt;/em&gt;).&lt;em&gt; &lt;/em&gt;Eu lhe disse: “Tom, você não precisa elevar os braços para fazer música. Com o indicador, toque as teclas de um piano e vai compor as mais belas melodias do mundo”.&lt;em&gt; &lt;/em&gt; &lt;/p&gt;
-&lt;p&gt;Aliás, quando esteve no Brasil, um importante cidadão americano, saxofonista amador, fez duas observações que encheram o coração dos brasileiros de orgulho: o verdadeiro “pai” da aviação, disse ele, foi Santos Dumont; e o autor das mais belas melodias da segunda metade do século XX foi Antônio Carlos Jobim... Esse americano era Bill Clinton. &lt;/p&gt;
-&lt;p&gt;P. S.: No dia 17 de dezembro de 1966, publiquei um artigo de seis páginas no antigo suplemento literário do &lt;em&gt;Estadão&lt;/em&gt; com o título “Balanço da bossa nova”. Ele pode ser lido &lt;a href="https://acervo.estadao.com.br/pagina/#!/19661217-28120-nac-0037-lit-1-not" target="_blank" title="link site"&gt;&lt;span style="color:#7f0000;"&gt;&lt;u&gt;&lt;strong&gt;neste link&lt;/strong&gt;&lt;/u&gt;&lt;/span&gt;&lt;/a&gt;.  &lt;/p&gt;
-&lt;figure role="group" class="caption caption-img"&gt;
-&lt;img alt="(Reprodução)" data-entity-type="file" data-entity-uuid="3e2975e0-91e2-4800-845b-eaeb7fcdc8e9" src="http://concerto.com.br/sites/default/files/inline-images/w-lopacabana.jpg" /&gt;
-&lt;figcaption&gt;(Reprodução)&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="http://concerto.com.br/user/14856" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;Júlio Medaglia&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;sex, 01/01/2027 - 14:49&lt;/span&gt;
-
-  &lt;div class="field field--name-field-category field--type-entity-reference field--label-above"&gt;
-    &lt;div class="field__label"&gt;Categoria&lt;/div&gt;
-              &lt;div class="field__item"&gt;&lt;a href="http://concerto.com.br/categorias/musica-classica" hreflang="pt-br"&gt;Música Clássica&lt;/a&gt;&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured-image field--type-image field--label-above"&gt;
-    &lt;div class="field__label"&gt;Imagem de destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;  &lt;img src="http://concerto.com.br/sites/default/files/w-lopacabana.jpg" width="900" height="600" alt="" typeof="foaf:Image" /&gt;
-
-&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-featured field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Marcar como destaque&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-hat field--type-string field--label-above"&gt;
-    &lt;div class="field__label"&gt;Chapéu&lt;/div&gt;
-              &lt;div class="field__item"&gt;Atrás da Pauta&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-subhome-exclusive field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo da Subhome&lt;/div&gt;
-              &lt;div class="field__item"&gt;Desliga&lt;/div&gt;
-          &lt;/div&gt;
-
-  &lt;div class="field field--name-field-exclusivo-assinantes field--type-boolean field--label-above"&gt;
-    &lt;div class="field__label"&gt;Exclusivo para Assinantes&lt;/div&gt;
-              &lt;div class="field__item"&gt;Sim&lt;/div&gt;
-          &lt;/div&gt;
-</description>
-  <pubDate>Fri, 01 Jan 2027 14:49:18 +0000</pubDate>
-    <dc:creator>Júlio Medaglia</dc:creator>
-    <guid isPermaLink="false">285302 at http://concerto.com.br</guid>
     </item>
 
   </channel>

@@ -198,9 +198,9 @@
     "name": "kmm-blog",
     "source_url": "https://kmm.com.br/feed/",
     "output": "feeds/kmm-blog.xml",
-    "items": 0,
-    "ok": false,
-    "notes": "fetch failed: HTTPError: HTTP Error 403: Forbidden",
+    "items": 10,
+    "ok": true,
+    "notes": "mirrored 10 native items",
     "kind": "native-mirror"
   },
   {
@@ -288,9 +288,9 @@
     "name": "buonny-blog",
     "source_url": "https://buonny.com.br/feed/",
     "output": "feeds/buonny-blog.xml",
-    "items": 0,
-    "ok": false,
-    "notes": "fetch failed: HTTPError: HTTP Error 403: Forbidden",
+    "items": 10,
+    "ok": true,
+    "notes": "mirrored 10 native items",
     "kind": "native-mirror"
   },
   {
@@ -693,9 +693,9 @@
     "name": "sest-senat",
     "source_url": "https://www.sestsenat.org.br/noticias",
     "output": "feeds/sest-senat.xml",
-    "items": 0,
-    "ok": false,
-    "notes": "no event items found",
+    "items": 40,
+    "ok": true,
+    "notes": "scraped 40 events",
     "kind": "venue-scrape"
   },
   {
