@@ -702,9 +702,9 @@
     "name": "cly-blog",
     "source_url": "https://cly-blog.blogspot.com/",
     "output": "feeds/cly-blog.xml",
-    "items": 5,
+    "items": 43,
     "ok": true,
-    "notes": "scraped 5 events",
+    "notes": "scraped 43 events",
     "kind": "venue-scrape"
   },
   {

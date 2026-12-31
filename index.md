@@ -1,6 +1,6 @@
 # RSS feeds index
 
-Generated: 2026-12-31 01:10 UTC
+Generated: 2026-12-31 09:36 UTC
 
 ## Native feeds (not scraped)
 
@@ -174,8 +174,8 @@ Generated: 2026-12-31 01:10 UTC
   notes: no event items found
 - **sest-senat** [OK] items=40 → `feeds/sest-senat.xml`  source: https://www.sestsenat.org.br/noticias  
   notes: scraped 40 events
-- **cly-blog** [OK] items=5 → `feeds/cly-blog.xml`  source: https://cly-blog.blogspot.com/  
-  notes: scraped 5 events
+- **cly-blog** [OK] items=43 → `feeds/cly-blog.xml`  source: https://cly-blog.blogspot.com/  
+  notes: scraped 43 events
 - **itl-noticias** [OK] items=50 → `feeds/itl-noticias.xml`  source: https://itl.org.br/noticias/  
   notes: scraped 50 events
 - **cnt-noticias** [FAIL] items=0 → `feeds/cnt-noticias.xml`  source: https://www.cnt.org.br/  
