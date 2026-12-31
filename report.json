@@ -360,9 +360,9 @@
     "name": "arena-b3",
     "source_url": "https://site.bileto.sympla.com.br/arenab3/",
     "output": "feeds/arena-b3.xml",
-    "items": 4,
+    "items": 5,
     "ok": true,
-    "notes": "scraped 4 events",
+    "notes": "scraped 5 events",
     "kind": "venue-scrape"
   },
   {
@@ -423,9 +423,9 @@
     "name": "komplexo-tempo",
     "source_url": "https://komplexotempo.com.br/agenda-de-eventos/",
     "output": "feeds/komplexo-tempo.xml",
-    "items": 14,
+    "items": 15,
     "ok": true,
-    "notes": "scraped 14 events",
+    "notes": "scraped 15 events",
     "kind": "venue-scrape"
   },
   {
@@ -702,9 +702,9 @@
     "name": "cly-blog",
     "source_url": "https://cly-blog.blogspot.com/",
     "output": "feeds/cly-blog.xml",
-    "items": 43,
+    "items": 5,
     "ok": true,
-    "notes": "scraped 43 events",
+    "notes": "scraped 5 events",
     "kind": "venue-scrape"
   },
   {
